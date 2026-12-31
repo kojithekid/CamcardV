@@ -1,5 +1,20 @@
 {
-  "private": {"versionCode": 22, "versionName": "3.6", "apkUrl": "https://drive.usercontent.google.com/download?id=18wPsR2MJVnwYg9sPENRcpul9UvbET1RL&export=download&confirm=t", "notes": "更新題庫同檢查更新掣放主畫面，邊個撳都得。"},
-  "public": {"versionCode": 6, "versionName": "1.5", "apkUrl": "https://drive.usercontent.google.com/download?id=1dEKjMJCU1q5NN6YlxIPrbbbZhe8ne_uu&export=download&confirm=t", "notes": "更新題庫同檢查更新掣放主畫面，邊個撳都得。"},
-  "cloud": {"versionCode": 6, "versionName": "1.5-cloud", "apkUrl": "https://drive.usercontent.google.com/download?id=1DhaLGEdfNJriDZCTpqaOEs3PRTmmkZJM&export=download&confirm=t", "notes": "更新題庫同檢查更新掣放主畫面，邊個撳都得。"}
+  "private": {
+    "versionCode": 23,
+    "versionName": "3.7",
+    "apkUrl": "https://drive.usercontent.google.com/download?id=18wPsR2MJVnwYg9sPENRcpul9UvbET1RL&export=download&confirm=t",
+    "notes": "錯題重學輕量化：3步、每步1.5秒、今日學過同概念直接重答。"
+  },
+  "public": {
+    "versionCode": 7,
+    "versionName": "1.6",
+    "apkUrl": "https://drive.usercontent.google.com/download?id=1dEKjMJCU1q5NN6YlxIPrbbbZhe8ne_uu&export=download&confirm=t",
+    "notes": "錯題重學輕量化：3步、每步1.5秒、今日學過同概念直接重答。"
+  },
+  "cloud": {
+    "versionCode": 7,
+    "versionName": "1.6-cloud",
+    "apkUrl": "https://drive.usercontent.google.com/download?id=1DhaLGEdfNJriDZCTpqaOEs3PRTmmkZJM&export=download&confirm=t",
+    "notes": "錯題重學輕量化：3步、每步1.5秒、今日學過同概念直接重答。"
+  }
 }
