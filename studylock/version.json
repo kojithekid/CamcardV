@@ -1,20 +1,20 @@
 {
   "private": {
-    "versionCode": 23,
-    "versionName": "3.7",
+    "versionCode": 24,
+    "versionName": "3.8",
     "apkUrl": "https://drive.usercontent.google.com/download?id=18wPsR2MJVnwYg9sPENRcpul9UvbET1RL&export=download&confirm=t",
-    "notes": "錯題重學輕量化：3步、每步1.5秒、今日學過同概念直接重答。"
+    "notes": "錯題重學：3步、每步等1秒、今日學過同概念直接重答。"
   },
   "public": {
-    "versionCode": 7,
-    "versionName": "1.6",
+    "versionCode": 8,
+    "versionName": "1.7",
     "apkUrl": "https://drive.usercontent.google.com/download?id=1dEKjMJCU1q5NN6YlxIPrbbbZhe8ne_uu&export=download&confirm=t",
-    "notes": "錯題重學輕量化：3步、每步1.5秒、今日學過同概念直接重答。"
+    "notes": "錯題重學：3步、每步等1秒、今日學過同概念直接重答。"
   },
   "cloud": {
-    "versionCode": 7,
-    "versionName": "1.6-cloud",
+    "versionCode": 8,
+    "versionName": "1.7-cloud",
     "apkUrl": "https://drive.usercontent.google.com/download?id=1DhaLGEdfNJriDZCTpqaOEs3PRTmmkZJM&export=download&confirm=t",
-    "notes": "錯題重學輕量化：3步、每步1.5秒、今日學過同概念直接重答。"
+    "notes": "錯題重學：3步、每步等1秒、今日學過同概念直接重答。"
   }
 }
