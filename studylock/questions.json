@@ -1,5 +1,18 @@
 {
- "version": 8,
+ "version": 9,
+ "config": {
+  "examMode": true,
+  "examRatio": 0.7,
+  "subjectBalance": true,
+  "rewardOn": true,
+  "rewardMinutes": 5,
+  "relearnOn": true,
+  "baseLevel": 2,
+  "intervalMin": 5,
+  "passMark": 8,
+  "cooldownMin": 5,
+  "_note": "Backend settings: edit values + bump bank version + push; phones apply on sync, no APK update. Parent changes on phone override these until reset in parent settings."
+ },
  "questions": [
   {
    "id": "cn-l1-01",
