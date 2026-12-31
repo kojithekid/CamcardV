@@ -1,0 +1,5 @@
+{
+  "private": {"versionCode": 21, "versionName": "3.5", "apkUrl": "https://drive.usercontent.google.com/download?id=18wPsR2MJVnwYg9sPENRcpul9UvbET1RL&export=download&confirm=t", "notes": "自動偵測新版：有更新會自動下載，撳一次安裝。"},
+  "public": {"versionCode": 5, "versionName": "1.4", "apkUrl": "https://drive.usercontent.google.com/download?id=1dEKjMJCU1q5NN6YlxIPrbbbZhe8ne_uu&export=download&confirm=t", "notes": "自動偵測新版：有更新會自動下載，撳一次安裝。"},
+  "cloud": {"versionCode": 5, "versionName": "1.4-cloud", "apkUrl": "https://drive.usercontent.google.com/download?id=1DhaLGEdfNJriDZCTpqaOEs3PRTmmkZJM&export=download&confirm=t", "notes": "自動偵測新版：有更新會自動下載，撳一次安裝。"}
+}
