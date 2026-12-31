@@ -1,7 +1,7 @@
 {
- "version": 3,
+ "version": 4,
  "updated": "2026-12-31",
- "note": "1800 questions incl 300 exam science Ch1-6",
+ "note": "1800 questions incl 300 exam science Ch1-6 v4: exam Science subject split from 常識.",
  "questions": [
   {
    "id": "cn-l1-01",
@@ -21005,7 +21005,7 @@
   },
   {
    "id": "exam-ch1-01",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Which part takes air into the body first when we breathe in (呼吸)?",
@@ -21020,7 +21020,7 @@
   },
   {
    "id": "exam-ch1-02",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "What is the main job of the nose hairs and mucus (鼻毛和黏液)?",
@@ -21035,7 +21035,7 @@
   },
   {
    "id": "exam-ch1-03",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Air passes from the nose to which part next?",
@@ -21050,7 +21050,7 @@
   },
   {
    "id": "exam-ch1-04",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Which tube carries air from the throat to the lungs?",
@@ -21065,7 +21065,7 @@
   },
   {
    "id": "exam-ch1-05",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "The trachea splits into two tubes called ____.",
@@ -21080,7 +21080,7 @@
   },
   {
    "id": "exam-ch1-06",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Where does gas exchange (氣體交換) mainly happen?",
@@ -21095,7 +21095,7 @@
   },
   {
    "id": "exam-ch1-07",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which gas do we take in for the body to release energy?",
@@ -21110,7 +21110,7 @@
   },
   {
    "id": "exam-ch1-08",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Which gas do we breathe out more of as waste?",
@@ -21125,7 +21125,7 @@
   },
   {
    "id": "exam-ch1-09",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "When we breathe in, the diaphragm (橫膈膜) ____.",
@@ -21140,7 +21140,7 @@
   },
   {
    "id": "exam-ch1-10",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "When we breathe out, the chest cavity (胸腔) becomes ____.",
@@ -21155,7 +21155,7 @@
   },
   {
    "id": "exam-ch1-11",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "When we breathe in, ribs move ____ and chest expands.",
@@ -21170,7 +21170,7 @@
   },
   {
    "id": "exam-ch1-12",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Why does breathing rate increase during running?",
@@ -21185,7 +21185,7 @@
   },
   {
    "id": "exam-ch1-13",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "After vigorous exercise, we should ____.",
@@ -21200,7 +21200,7 @@
   },
   {
    "id": "exam-ch1-14",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which is NOT a way to protect the respiratory system?",
@@ -21215,7 +21215,7 @@
   },
   {
    "id": "exam-ch1-15",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Wearing a mask (口罩) in a dusty place helps to ____.",
@@ -21230,7 +21230,7 @@
   },
   {
    "id": "exam-ch1-16",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Second-hand smoke (二手煙) is harmful because it ____.",
@@ -21245,7 +21245,7 @@
   },
   {
    "id": "exam-ch1-17",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "A child coughs a lot in a room full of incense smoke. Best action?",
@@ -21260,7 +21260,7 @@
   },
   {
    "id": "exam-ch1-18",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "What is the correct order of air passage?",
@@ -21275,7 +21275,7 @@
   },
   {
    "id": "exam-ch1-19",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Tiny air sacs in lungs are called ____.",
@@ -21290,7 +21290,7 @@
   },
   {
    "id": "exam-ch1-20",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Why are alveoli walls very thin?",
@@ -21305,7 +21305,7 @@
   },
   {
    "id": "exam-ch1-21",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Digestion (消化) means ____.",
@@ -21320,7 +21320,7 @@
   },
   {
    "id": "exam-ch1-22",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Digestion begins in the ____.",
@@ -21335,7 +21335,7 @@
   },
   {
    "id": "exam-ch1-23",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Teeth help digestion by ____.",
@@ -21350,7 +21350,7 @@
   },
   {
    "id": "exam-ch1-24",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Saliva (唾液) in mouth helps to ____.",
@@ -21365,7 +21365,7 @@
   },
   {
    "id": "exam-ch1-25",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "After mouth, swallowed food goes through ____.",
@@ -21380,7 +21380,7 @@
   },
   {
    "id": "exam-ch1-26",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which tube carries food to the stomach?",
@@ -21395,7 +21395,7 @@
   },
   {
    "id": "exam-ch1-27",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Peristalsis (蠕動) is ____.",
@@ -21410,7 +21410,7 @@
   },
   {
    "id": "exam-ch1-28",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Why can we swallow food even lying down a little?",
@@ -21425,7 +21425,7 @@
   },
   {
    "id": "exam-ch1-29",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Stomach (胃) mainly ____.",
@@ -21440,7 +21440,7 @@
   },
   {
    "id": "exam-ch1-30",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Gastric juice (胃液) helps to ____.",
@@ -21455,7 +21455,7 @@
   },
   {
    "id": "exam-ch1-31",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Food in stomach becomes a soupy mixture called ____.",
@@ -21470,7 +21470,7 @@
   },
   {
    "id": "exam-ch1-32",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Most nutrients are absorbed in ____.",
@@ -21485,7 +21485,7 @@
   },
   {
    "id": "exam-ch1-33",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Villi (絨毛) in small intestine help by ____.",
@@ -21500,7 +21500,7 @@
   },
   {
    "id": "exam-ch1-34",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which juice helps digest fats and comes from liver?",
@@ -21515,7 +21515,7 @@
   },
   {
    "id": "exam-ch1-35",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Pancreatic juice (胰液) mainly ____.",
@@ -21530,7 +21530,7 @@
   },
   {
    "id": "exam-ch1-36",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Large intestine (大腸) mainly ____.",
@@ -21545,7 +21545,7 @@
   },
   {
    "id": "exam-ch1-37",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Faeces (糞便) leave body through ____.",
@@ -21560,7 +21560,7 @@
   },
   {
    "id": "exam-ch1-38",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Correct order of digestion tract:",
@@ -21575,7 +21575,7 @@
   },
   {
    "id": "exam-ch1-39",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "If large intestine absorbs too little water, result may be ____.",
@@ -21590,7 +21590,7 @@
   },
   {
    "id": "exam-ch1-40",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "If faeces stay too long and too much water absorbed, result may be ____.",
@@ -21605,7 +21605,7 @@
   },
   {
    "id": "exam-ch1-41",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Which habit protects digestive system?",
@@ -21620,7 +21620,7 @@
   },
   {
    "id": "exam-ch1-42",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which is NOT good for digestion?",
@@ -21635,7 +21635,7 @@
   },
   {
    "id": "exam-ch1-43",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Fibre (纖維) in vegetables helps to ____.",
@@ -21650,7 +21650,7 @@
   },
   {
    "id": "exam-ch1-44",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Washing hands before eating prevents ____.",
@@ -21665,7 +21665,7 @@
   },
   {
    "id": "exam-ch1-45",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "A student eats lunch very fast and gets stomach ache. Likely reason?",
@@ -21680,7 +21680,7 @@
   },
   {
    "id": "exam-ch1-46",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which organ is NOT part of digestive system?",
@@ -21695,7 +21695,7 @@
   },
   {
    "id": "exam-ch1-47",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which organ is NOT part of respiratory system?",
@@ -21710,7 +21710,7 @@
   },
   {
    "id": "exam-ch1-48",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Choking happens when food enters ____ instead of oesophagus.",
@@ -21725,7 +21725,7 @@
   },
   {
    "id": "exam-ch1-49",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Regular exercise helps breathing because it ____.",
@@ -21740,7 +21740,7 @@
   },
   {
    "id": "exam-ch1-50",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Compare inhaled and exhaled air: exhaled air has ____.",
@@ -21755,7 +21755,7 @@
   },
   {
    "id": "exam-ch2-01",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Which male part produces sperm (精子)?",
@@ -21770,7 +21770,7 @@
   },
   {
    "id": "exam-ch2-02",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Scrotum (陰囊) is a sac that ____.",
@@ -21785,7 +21785,7 @@
   },
   {
    "id": "exam-ch2-03",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Sperm duct (輸精管) carries ____.",
@@ -21800,7 +21800,7 @@
   },
   {
    "id": "exam-ch2-04",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Male urethra (尿道) carries ____.",
@@ -21815,7 +21815,7 @@
   },
   {
    "id": "exam-ch2-05",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Penis (陰莖) is part of male ____ system.",
@@ -21830,7 +21830,7 @@
   },
   {
    "id": "exam-ch2-06",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Which female part produces eggs (卵子)?",
@@ -21845,7 +21845,7 @@
   },
   {
    "id": "exam-ch2-07",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Oviduct / fallopian tube (輸卵管) carries ____.",
@@ -21860,7 +21860,7 @@
   },
   {
    "id": "exam-ch2-08",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Uterus (子宮) is where ____.",
@@ -21875,7 +21875,7 @@
   },
   {
    "id": "exam-ch2-09",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Vagina (陰道) is ____.",
@@ -21890,7 +21890,7 @@
   },
   {
    "id": "exam-ch2-10",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Sperm (精子) is ____.",
@@ -21905,7 +21905,7 @@
   },
   {
    "id": "exam-ch2-11",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Egg / ovum (卵子) is ____.",
@@ -21920,7 +21920,7 @@
   },
   {
    "id": "exam-ch2-12",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Fertilisation (受精) happens when ____.",
@@ -21935,7 +21935,7 @@
   },
   {
    "id": "exam-ch2-13",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Hormones (荷爾蒙/激素) are ____.",
@@ -21950,7 +21950,7 @@
   },
   {
    "id": "exam-ch2-14",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Growth stage from birth to about 1 year is ____.",
@@ -21965,7 +21965,7 @@
   },
   {
    "id": "exam-ch2-15",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Stage roughly 1-12 years before puberty is ____.",
@@ -21980,7 +21980,7 @@
   },
   {
    "id": "exam-ch2-16",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Adolescence (青春期) is when ____.",
@@ -21995,7 +21995,7 @@
   },
   {
    "id": "exam-ch2-17",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Adulthood (成年期) generally means ____.",
@@ -22010,7 +22010,7 @@
   },
   {
    "id": "exam-ch2-18",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Late adulthood / old age (老年期) often includes ____.",
@@ -22025,7 +22025,7 @@
   },
   {
    "id": "exam-ch2-19",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Correct order of life stages:",
@@ -22040,7 +22040,7 @@
   },
   {
    "id": "exam-ch2-20",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Puberty (青春期發育) usually starts around ages ____.",
@@ -22055,7 +22055,7 @@
   },
   {
    "id": "exam-ch2-21",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which is a male puberty change?",
@@ -22070,7 +22070,7 @@
   },
   {
    "id": "exam-ch2-22",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which is a female puberty change?",
@@ -22085,7 +22085,7 @@
   },
   {
    "id": "exam-ch2-23",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Both boys and girls in puberty may ____.",
@@ -22100,7 +22100,7 @@
   },
   {
    "id": "exam-ch2-24",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Wet dreams (夢遺) in boys are ____.",
@@ -22115,7 +22115,7 @@
   },
   {
    "id": "exam-ch2-25",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Menstruation (月經) is ____.",
@@ -22130,7 +22130,7 @@
   },
   {
    "id": "exam-ch2-26",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Menstrual cycle (月經週期) is usually about ____.",
@@ -22145,7 +22145,7 @@
   },
   {
    "id": "exam-ch2-27",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "During menstrual cycle, ovulation (排卵) means ____.",
@@ -22160,7 +22160,7 @@
   },
   {
    "id": "exam-ch2-28",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "If egg is not fertilised, what happens?",
@@ -22175,7 +22175,7 @@
   },
   {
    "id": "exam-ch2-29",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Girls should change sanitary pads ____.",
@@ -22190,7 +22190,7 @@
   },
   {
    "id": "exam-ch2-30",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Psychological changes in puberty may include ____.",
@@ -22205,7 +22205,7 @@
   },
   {
    "id": "exam-ch2-31",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "A teenager feels embarrassed about body changes. Best attitude?",
@@ -22220,7 +22220,7 @@
   },
   {
    "id": "exam-ch2-32",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which factor is inherited (遺傳)?",
@@ -22235,7 +22235,7 @@
   },
   {
    "id": "exam-ch2-33",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Good nutrition (營養) helps growth by ____.",
@@ -22250,7 +22250,7 @@
   },
   {
    "id": "exam-ch2-34",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Enough sleep (睡眠) helps teenagers to ____.",
@@ -22265,7 +22265,7 @@
   },
   {
    "id": "exam-ch2-35",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Regular exercise (運動) helps development by ____.",
@@ -22280,7 +22280,7 @@
   },
   {
    "id": "exam-ch2-36",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Which combination best supports healthy development?",
@@ -22295,7 +22295,7 @@
   },
   {
    "id": "exam-ch2-37",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Calcium (鈣) is especially important for ____.",
@@ -22310,7 +22310,7 @@
   },
   {
    "id": "exam-ch2-38",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Protein (蛋白質) is important for ____.",
@@ -22325,7 +22325,7 @@
   },
   {
    "id": "exam-ch2-39",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Two children same age grow at different rates mainly because ____.",
@@ -22340,7 +22340,7 @@
   },
   {
    "id": "exam-ch2-40",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Positive attitude to puberty means ____.",
@@ -22355,7 +22355,7 @@
   },
   {
    "id": "exam-ch2-41",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which is NOT a puberty change?",
@@ -22370,7 +22370,7 @@
   },
   {
    "id": "exam-ch2-42",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Acne in puberty is often due to ____.",
@@ -22385,7 +22385,7 @@
   },
   {
    "id": "exam-ch2-43",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Why do boys' shoulders broaden in puberty?",
@@ -22400,7 +22400,7 @@
   },
   {
    "id": "exam-ch2-44",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Why may girls start puberty earlier than boys on average?",
@@ -22415,7 +22415,7 @@
   },
   {
    "id": "exam-ch2-45",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Keeping reproductive organs clean helps prevent ____.",
@@ -22430,7 +22430,7 @@
   },
   {
    "id": "exam-ch2-46",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Private body parts should be ____.",
@@ -22445,7 +22445,7 @@
   },
   {
    "id": "exam-ch2-47",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "A girl has period pain. Sensible help includes ____.",
@@ -22460,7 +22460,7 @@
   },
   {
    "id": "exam-ch2-48",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Semen (精液) contains ____.",
@@ -22475,7 +22475,7 @@
   },
   {
    "id": "exam-ch2-49",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Which pair is correctly matched?",
@@ -22490,7 +22490,7 @@
   },
   {
    "id": "exam-ch2-50",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Which statement about development is correct?",
@@ -22505,7 +22505,7 @@
   },
   {
    "id": "exam-ch3-01",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "About how much of the air is nitrogen (氮氣)?",
@@ -22520,7 +22520,7 @@
   },
   {
    "id": "exam-ch3-02",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "About how much of the air is oxygen (氧氣)?",
@@ -22535,7 +22535,7 @@
   },
   {
    "id": "exam-ch3-03",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "How much carbon dioxide (二氧化碳) is normally in air?",
@@ -22550,7 +22550,7 @@
   },
   {
    "id": "exam-ch3-04",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which gas is the most plentiful in air?",
@@ -22565,7 +22565,7 @@
   },
   {
    "id": "exam-ch3-05",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "A balloon becomes bigger when you blow into it. What does this show?",
@@ -22580,7 +22580,7 @@
   },
   {
    "id": "exam-ch3-06",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "An upside-down glass is pushed straight into water. Why does some air stay inside the glass?",
@@ -22595,7 +22595,7 @@
   },
   {
    "id": "exam-ch3-07",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Two identical balloons are balanced. One is then filled with air. What usually happens?",
@@ -22610,7 +22610,7 @@
   },
   {
    "id": "exam-ch3-08",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "What is atmospheric pressure (大氣壓力)?",
@@ -22625,7 +22625,7 @@
   },
   {
    "id": "exam-ch3-09",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Why does a drink carton cave in when you suck out the drink and air?",
@@ -22640,7 +22640,7 @@
   },
   {
    "id": "exam-ch3-10",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "When you drink through a straw, what mainly pushes the drink up?",
@@ -22655,7 +22655,7 @@
   },
   {
    "id": "exam-ch3-11",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Why does a suction cup (吸盤) stick to smooth glass?",
@@ -22670,7 +22670,7 @@
   },
   {
    "id": "exam-ch3-12",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Why do clothes become flatter in a vacuum storage bag (真空袋)?",
@@ -22685,7 +22685,7 @@
   },
   {
    "id": "exam-ch3-13",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Why is food often vacuum-packed (真空包裝)?",
@@ -22700,7 +22700,7 @@
   },
   {
    "id": "exam-ch3-14",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "What is a vacuum (真空)?",
@@ -22715,7 +22715,7 @@
   },
   {
    "id": "exam-ch3-15",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "How does an air cannon (空氣炮) knock over a paper cup?",
@@ -22730,7 +22730,7 @@
   },
   {
    "id": "exam-ch3-16",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "What is wind (風)?",
@@ -22745,7 +22745,7 @@
   },
   {
    "id": "exam-ch3-17",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Why does warm air rise?",
@@ -22760,7 +22760,7 @@
   },
   {
    "id": "exam-ch3-18",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "When warm air rises above a place, what often happens next?",
@@ -22775,7 +22775,7 @@
   },
   {
    "id": "exam-ch3-19",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "On a sunny day, why does a sea breeze often blow from the sea to the land?",
@@ -22790,7 +22790,7 @@
   },
   {
    "id": "exam-ch3-20",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "At night, a land breeze may blow from land to sea because...",
@@ -22805,7 +22805,7 @@
   },
   {
    "id": "exam-ch3-21",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "A balloon over a flask gets bigger when the flask is warmed. Why?",
@@ -22820,7 +22820,7 @@
   },
   {
    "id": "exam-ch3-22",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "The same balloon shrinks when the flask is cooled. Why?",
@@ -22835,7 +22835,7 @@
   },
   {
    "id": "exam-ch3-23",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Why should bicycle tyres not be pumped too hard on a very hot day?",
@@ -22850,7 +22850,7 @@
   },
   {
    "id": "exam-ch3-24",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "A capped syringe of air can be pushed in a little. What does this show?",
@@ -22865,7 +22865,7 @@
   },
   {
    "id": "exam-ch3-25",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Why is water much harder to compress than air?",
@@ -22880,7 +22880,7 @@
   },
   {
    "id": "exam-ch3-26",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Bubbles rise when a fizzy drink is opened. The bubbles are mainly...",
@@ -22895,7 +22895,7 @@
   },
   {
    "id": "exam-ch3-27",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Why does a large parachute slow a falling person?",
@@ -22910,7 +22910,7 @@
   },
   {
    "id": "exam-ch3-28",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "An 'empty' bottle is really filled with...",
@@ -22925,7 +22925,7 @@
   },
   {
    "id": "exam-ch3-29",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Water glugs into a bottle and bubbles come out. What is escaping?",
@@ -22940,7 +22940,7 @@
   },
   {
    "id": "exam-ch3-30",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Two hollow hemispheres with air removed are very hard to pull apart. Why?",
@@ -22955,7 +22955,7 @@
   },
   {
    "id": "exam-ch3-31",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Why does a suction cup fall off a rough wall more easily?",
@@ -22970,7 +22970,7 @@
   },
   {
    "id": "exam-ch3-32",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "How does a vacuum cleaner pick up dust?",
@@ -22985,7 +22985,7 @@
   },
   {
    "id": "exam-ch3-33",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Why is air pressure lower on a high mountain?",
@@ -23000,7 +23000,7 @@
   },
   {
    "id": "exam-ch3-34",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Why may your ears pop in a plane that is climbing?",
@@ -23015,7 +23015,7 @@
   },
   {
    "id": "exam-ch3-35",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "A weather balloon expands as it rises high into the sky because...",
@@ -23030,7 +23030,7 @@
   },
   {
    "id": "exam-ch3-36",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "How does a hot-air balloon rise?",
@@ -23045,7 +23045,7 @@
   },
   {
    "id": "exam-ch3-37",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Cold air is usually...",
@@ -23060,7 +23060,7 @@
   },
   {
    "id": "exam-ch3-38",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "A convection current (對流) in air happens when...",
@@ -23075,7 +23075,7 @@
   },
   {
    "id": "exam-ch3-39",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "What energy does a wind turbine use?",
@@ -23090,7 +23090,7 @@
   },
   {
    "id": "exam-ch3-40",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Atmospheric pressure pushes on an object...",
@@ -23105,7 +23105,7 @@
   },
   {
    "id": "exam-ch3-41",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "A sealed snack packet puffs up on a mountain. The best explanation is...",
@@ -23120,7 +23120,7 @@
   },
   {
    "id": "exam-ch3-42",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "A vacuum-sealed jar lid is hard to open until air is let in. Why?",
@@ -23135,7 +23135,7 @@
   },
   {
    "id": "exam-ch3-43",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Which gas in air is needed for a candle to keep burning?",
@@ -23150,7 +23150,7 @@
   },
   {
    "id": "exam-ch3-44",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which gas do green plants take from air for photosynthesis (光合作用)?",
@@ -23165,7 +23165,7 @@
   },
   {
    "id": "exam-ch3-45",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Air is best described as...",
@@ -23180,7 +23180,7 @@
   },
   {
    "id": "exam-ch3-46",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Which of these can also be found in air?",
@@ -23195,7 +23195,7 @@
   },
   {
    "id": "exam-ch3-47",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Which statement about air is NOT true?",
@@ -23210,7 +23210,7 @@
   },
   {
    "id": "exam-ch3-48",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "A candle under a jar goes out mainly because...",
@@ -23225,7 +23225,7 @@
   },
   {
    "id": "exam-ch3-49",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Mei feels a breeze near an open window on a warm day. The breeze is caused by...",
@@ -23240,7 +23240,7 @@
   },
   {
    "id": "exam-ch3-50",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Which pair correctly matches a gas with its share of air?",
@@ -23255,7 +23255,7 @@
   },
   {
    "id": "exam-ch4-01",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "What is a reversible change (可逆變化)?",
@@ -23270,7 +23270,7 @@
   },
   {
    "id": "exam-ch4-02",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "What is an irreversible change (不可逆變化)?",
@@ -23285,7 +23285,7 @@
   },
   {
    "id": "exam-ch4-03",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Ice melting (熔化) into water is...",
@@ -23300,7 +23300,7 @@
   },
   {
    "id": "exam-ch4-04",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Water freezing (凝固) into ice happens when water is...",
@@ -23315,7 +23315,7 @@
   },
   {
    "id": "exam-ch4-05",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Evaporation (蒸發) is when...",
@@ -23330,7 +23330,7 @@
   },
   {
    "id": "exam-ch4-06",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Condensation (凝結) is when...",
@@ -23345,7 +23345,7 @@
   },
   {
    "id": "exam-ch4-07",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Dew on grass in the morning forms mainly by...",
@@ -23360,7 +23360,7 @@
   },
   {
    "id": "exam-ch4-08",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which order is correct in the water cycle (水循環)?",
@@ -23375,7 +23375,7 @@
   },
   {
    "id": "exam-ch4-09",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "In the water cycle, precipitation (降水) means...",
@@ -23390,7 +23390,7 @@
   },
   {
    "id": "exam-ch4-10",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "What provides most of the energy for the water cycle?",
@@ -23405,7 +23405,7 @@
   },
   {
    "id": "exam-ch4-11",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Wet clothes dry faster on a windy, sunny day because evaporation is faster when it is...",
@@ -23420,7 +23420,7 @@
   },
   {
    "id": "exam-ch4-12",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "A bathroom mirror fogs up during a hot shower because...",
@@ -23435,7 +23435,7 @@
   },
   {
    "id": "exam-ch4-13",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Gold jewellery (金飾) can be made by melting gold and pouring it into a mould. This shape change is...",
@@ -23450,7 +23450,7 @@
   },
   {
    "id": "exam-ch4-14",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Recycling metals (回收金屬) usually involves...",
@@ -23465,7 +23465,7 @@
   },
   {
    "id": "exam-ch4-15",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Burning charcoal (木炭) is an irreversible change because...",
@@ -23480,7 +23480,7 @@
   },
   {
    "id": "exam-ch4-16",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "When dead plants rot (腐爛), they...",
@@ -23495,7 +23495,7 @@
   },
   {
    "id": "exam-ch4-17",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Rotting is best described as...",
@@ -23510,7 +23510,7 @@
   },
   {
    "id": "exam-ch4-18",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Iron rusts (生鏽) when it is exposed to...",
@@ -23525,7 +23525,7 @@
   },
   {
    "id": "exam-ch4-19",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Rust is usually...",
@@ -23540,7 +23540,7 @@
   },
   {
    "id": "exam-ch4-20",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "An iron nail in boiled water covered with oil rusts very little because the oil...",
@@ -23555,7 +23555,7 @@
   },
   {
    "id": "exam-ch4-21",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "An iron nail kept in dry air with a drying agent rusts very little because...",
@@ -23570,7 +23570,7 @@
   },
   {
    "id": "exam-ch4-22",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "What is corrosion (腐蝕)?",
@@ -23585,7 +23585,7 @@
   },
   {
    "id": "exam-ch4-23",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Acid rain (酸雨) damages marble (大理石) statues by...",
@@ -23600,7 +23600,7 @@
   },
   {
    "id": "exam-ch4-24",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Damage to a marble statue by acid rain is...",
@@ -23615,7 +23615,7 @@
   },
   {
    "id": "exam-ch4-25",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Painting an iron gate helps prevent rust because paint...",
@@ -23630,7 +23630,7 @@
   },
   {
    "id": "exam-ch4-26",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Why is oil or grease put on a bicycle chain?",
@@ -23645,7 +23645,7 @@
   },
   {
    "id": "exam-ch4-27",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Covering iron with plastic coating prevents rust by...",
@@ -23660,7 +23660,7 @@
   },
   {
    "id": "exam-ch4-28",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Why does stainless steel (不鏽鋼) resist rust better than ordinary iron?",
@@ -23675,7 +23675,7 @@
   },
   {
    "id": "exam-ch4-29",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Galvanising iron means coating it with...",
@@ -23690,7 +23690,7 @@
   },
   {
    "id": "exam-ch4-30",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Which place would make an iron railing rust fastest?",
@@ -23705,7 +23705,7 @@
   },
   {
    "id": "exam-ch4-31",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "If paint on an iron gate is scratched, rust may start there because...",
@@ -23720,7 +23720,7 @@
   },
   {
    "id": "exam-ch4-32",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Salt dissolved in water can be recovered by...",
@@ -23735,7 +23735,7 @@
   },
   {
    "id": "exam-ch4-33",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Sand mixed with water can be separated by...",
@@ -23750,7 +23750,7 @@
   },
   {
    "id": "exam-ch4-34",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Cooking an egg is...",
@@ -23765,7 +23765,7 @@
   },
   {
    "id": "exam-ch4-35",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Baking cake batter into a cake is irreversible because...",
@@ -23780,7 +23780,7 @@
   },
   {
    "id": "exam-ch4-36",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Milk turning sour is caused mainly by...",
@@ -23795,7 +23795,7 @@
   },
   {
    "id": "exam-ch4-37",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
    "exam": true,
    "question": "Melting chocolate and letting it harden again is...",
@@ -23810,7 +23810,7 @@
   },
   {
    "id": "exam-ch4-38",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "A burning candle shows both kinds of change. Which pair is correct?",
@@ -23825,7 +23825,7 @@
   },
   {
    "id": "exam-ch4-39",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Wet clay can be reshaped, but fired pottery cannot be reshaped with water because firing is...",
@@ -23840,7 +23840,7 @@
   },
   {
    "id": "exam-ch4-40",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Recycling aluminium cans saves energy because...",
@@ -23855,7 +23855,7 @@
   },
   {
    "id": "exam-ch4-41",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Composting vegetable scraps is useful because rotting...",
@@ -23870,7 +23870,7 @@
   },
   {
    "id": "exam-ch4-42",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Acid rain forms when rainwater mixes with polluting gases such as...",
@@ -23885,7 +23885,7 @@
   },
   {
    "id": "exam-ch4-43",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Copper roofs sometimes turn green over time. This is an example of...",
@@ -23900,7 +23900,7 @@
   },
   {
    "id": "exam-ch4-44",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Silver jewellery turning black is called tarnishing. It is...",
@@ -23915,7 +23915,7 @@
   },
   {
    "id": "exam-ch4-45",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Keeping tools dry after use helps prevent rust because rusting needs...",
@@ -23930,7 +23930,7 @@
   },
   {
    "id": "exam-ch4-46",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "Putting food in a fridge slows rotting but does not reverse it because cold...",
@@ -23945,7 +23945,7 @@
   },
   {
    "id": "exam-ch4-47",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Which change is NOT reversible?",
@@ -23960,7 +23960,7 @@
   },
   {
    "id": "exam-ch4-48",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Which set contains only reversible changes?",
@@ -23975,7 +23975,7 @@
   },
   {
    "id": "exam-ch4-49",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
    "exam": true,
    "question": "A student leaves an iron nail outdoors and it becomes rough and reddish-brown. What happened?",
@@ -23990,7 +23990,7 @@
   },
   {
    "id": "exam-ch4-50",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
    "exam": true,
    "question": "Why is recycling metal better than throwing it away?",
@@ -24015,7 +24015,7 @@
     "Machines used in a laboratory"
    ],
    "question": "What are microorganisms (微生物)?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🦠"
   },
   {
@@ -24030,7 +24030,7 @@
     "A ruler"
    ],
    "question": "Which instrument helps us observe microorganisms clearly?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🔬"
   },
   {
@@ -24045,7 +24045,7 @@
     "Goldfish"
    ],
    "question": "Which of the following is a type of microorganism?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🦠"
   },
   {
@@ -24060,7 +24060,7 @@
     "Insects"
    ],
    "question": "Which group includes viruses, bacteria, fungi and algae?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🧫"
   },
   {
@@ -24075,7 +24075,7 @@
     "Air bubbles turning into plants"
    ],
    "question": "Mia looks at pond water under a microscope and sees many tiny moving organisms. What is she most likely observing?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "💧"
   },
   {
@@ -24090,7 +24090,7 @@
     "Bacteria"
    ],
    "question": "Yeast (酵母) belongs to which group?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🍞"
   },
   {
@@ -24105,7 +24105,7 @@
     "It turns flour into water"
    ],
    "question": "How does yeast help bread rise?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🍞"
   },
   {
@@ -24120,7 +24120,7 @@
     "The dough absorbs sunlight like a plant"
    ],
    "question": "A baker adds yeast to dough and leaves it in a warm place. The dough becomes bigger. Why?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🥖"
   },
   {
@@ -24135,7 +24135,7 @@
     "Consumers only"
    ],
    "question": "Algae (藻類) in water can make their own food like plants. They are called what in a food chain?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌿"
   },
   {
@@ -24150,7 +24150,7 @@
     "They pollute the water"
    ],
    "question": "Small fish eat algae, and bigger fish eat small fish. What is the role of algae here?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🐟"
   },
   {
@@ -24165,7 +24165,7 @@
     "Stop all growth in soil"
    ],
    "question": "What do decomposers (分解者) do?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🍄"
   },
   {
@@ -24180,7 +24180,7 @@
     "Pneumococcus only"
    ],
    "question": "Which microorganisms are important decomposers?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🍄"
   },
   {
@@ -24195,7 +24195,7 @@
     "Leaves walking away"
    ],
    "question": "Fallen leaves in a forest slowly disappear into the soil. Which process is mainly responsible?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🍂"
   },
   {
@@ -24210,7 +24210,7 @@
     "They make soil turn into plastic"
    ],
    "question": "Why are decomposers important in the nutrient cycle (營養循環)?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "♻️"
   },
   {
@@ -24225,7 +24225,7 @@
     "Animals would stop needing food"
    ],
    "question": "If all decomposers suddenly disappeared, what would most likely happen?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌲"
   },
   {
@@ -24240,7 +24240,7 @@
     "Grilled corn"
    ],
    "question": "Which food is made with the help of microorganisms?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🥛"
   },
   {
@@ -24255,7 +24255,7 @@
     "Mining metals"
    ],
    "question": "Cheese, yoghurt and bread making show that microorganisms can be used in what?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🧀"
   },
   {
@@ -24270,7 +24270,7 @@
     "Breaking down sewage"
    ],
    "question": "Which is NOT a use of helpful microorganisms?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🦠"
   },
   {
@@ -24285,7 +24285,7 @@
     "They colour sewage blue"
    ],
    "question": "How can microorganisms help treat sewage (污水)?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🚰"
   },
   {
@@ -24300,7 +24300,7 @@
     "Chlorine gas"
    ],
    "question": "Food waste (廚餘) can be broken down by microorganisms to produce what useful gas?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🍌"
   },
   {
@@ -24315,7 +24315,7 @@
     "Pollute rivers more"
    ],
    "question": "At a food waste treatment plant, microorganisms break down leftovers. This helps to...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "♻️"
   },
   {
@@ -24330,7 +24330,7 @@
     "Dead plant cells"
    ],
    "question": "What are probiotics (益生菌)?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🥛"
   },
   {
@@ -24345,7 +24345,7 @@
     "Fungi on mouldy bread"
    ],
    "question": "Bifidobacteria (雙歧桿菌) are an example of what?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🦠"
   },
   {
@@ -24360,7 +24360,7 @@
     "In the eyes"
    ],
    "question": "Where do helpful bifidobacteria mainly live in our body?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🧍"
   },
   {
@@ -24375,7 +24375,7 @@
     "It kills all bacteria in his body"
    ],
    "question": "Ken drinks a probiotic drink every day. What is a likely benefit?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🥤"
   },
   {
@@ -24390,7 +24390,7 @@
     "Air becoming milk"
    ],
    "question": "Milk left out for a long time smells sour and goes bad. This is mainly caused by...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🥛"
   },
   {
@@ -24405,7 +24405,7 @@
     "Sugar crystals"
    ],
    "question": "What is mould (霉菌) on old bread?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🍞"
   },
   {
@@ -24420,7 +24420,7 @@
     "In complete dryness with no moisture"
    ],
    "question": "Which condition helps mould grow fastest on bread?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌡️"
   },
   {
@@ -24435,7 +24435,7 @@
     "Mould is a probiotic in all foods"
    ],
    "question": "Why should we NOT eat mouldy food?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "⚠️"
   },
   {
@@ -24450,7 +24450,7 @@
     "Stop rain from falling"
    ],
    "question": "Farmers find spots and rot on their crops caused by fungi. This shows microorganisms can...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌾"
   },
   {
@@ -24465,7 +24465,7 @@
     "Stronger bones overnight"
    ],
    "question": "Some microorganisms can cause what in humans?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🤒"
   },
   {
@@ -24480,7 +24480,7 @@
     "Algae to grow"
    ],
    "question": "Pneumococcus (肺炎鏈球菌) is a bacterium that can cause...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🫁"
   },
   {
@@ -24495,7 +24495,7 @@
     "Helping digestion as probiotics"
    ],
    "question": "Which is a harmful effect of microorganisms?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🤢"
   },
   {
@@ -24510,7 +24510,7 @@
     "Food never goes bad"
    ],
    "question": "A farmer's vegetables rot before harvest and a child's lunch goes mouldy. What do both cases show?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🥬"
   },
   {
@@ -24525,7 +24525,7 @@
     "Cleaning floors"
    ],
    "question": "What are antibiotics (抗生素) used for?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "💊"
   },
   {
@@ -24540,7 +24540,7 @@
     "They are the same as vitamins"
    ],
    "question": "Why must antibiotics be prescribed by a doctor (醫生處方)?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "👩‍⚕️"
   },
   {
@@ -24555,7 +24555,7 @@
     "Share a friend's antibiotics"
    ],
    "question": "Tom has a common cold caused by a virus and wants antibiotics. What should he do?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🤧"
   },
   {
@@ -24570,7 +24570,7 @@
     "Viruses turn into bacteria"
    ],
    "question": "What is drug resistance (抗藥性)?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "💊"
   },
   {
@@ -24585,7 +24585,7 @@
     "Taking the correct dose on time"
    ],
    "question": "Which improper use can lead to drug resistance?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "⚠️"
   },
   {
@@ -24600,7 +24600,7 @@
     "Doctors no longer need medicine"
    ],
    "question": "Why is drug resistance dangerous?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🏥"
   },
   {
@@ -24615,7 +24615,7 @@
     "Keep leftovers for next time"
    ],
    "question": "Which action helps prevent drug resistance?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "✅"
   },
   {
@@ -24630,7 +24630,7 @@
     "Fungi used in bread"
    ],
    "question": "Viruses (病毒) are...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🦠"
   },
   {
@@ -24645,7 +24645,7 @@
     "Microorganisms are not living things at all"
    ],
    "question": "Which statement about microorganisms is correct?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🧫"
   },
   {
@@ -24660,7 +24660,7 @@
     "Fish learn to breathe air"
    ],
    "question": "Algae grow too much in a pond and cover the surface. This may harm fish because...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🐠"
   },
   {
@@ -24675,7 +24675,7 @@
     "Metal spoon"
    ],
    "question": "Which of these is made using fungi?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🍞"
   },
   {
@@ -24690,7 +24690,7 @@
     "Grow algae on hands"
    ],
    "question": "Washing hands before eating helps to...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🧼"
   },
   {
@@ -24705,7 +24705,7 @@
     "A magnifying glass for stars"
    ],
    "question": "A scientist wants to study bacteria from soil. What should she use first to see them?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🔬"
   },
   {
@@ -24720,7 +24720,7 @@
     "Fungi and bacteria can be decomposers"
    ],
    "question": "Which is NOT true about decomposers?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🍄"
   },
   {
@@ -24735,7 +24735,7 @@
     "Stop decomposition"
    ],
    "question": "Sewage treatment and food waste treatment both use microorganisms to...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "♻️"
   },
   {
@@ -24750,7 +24750,7 @@
     "His gut bacteria will all become yeast"
    ],
    "question": "Ben takes antibiotics for two days, feels better, and stops without asking the doctor. What is the risk?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "💊"
   },
   {
@@ -24765,7 +24765,7 @@
     "Birds singing softly"
    ],
    "question": "What is noise pollution (噪音污染)?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🔊"
   },
   {
@@ -24780,7 +24780,7 @@
     "Rain falling"
    ],
    "question": "Which is a source of air pollution (空氣污染)?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🏭"
   },
   {
@@ -24795,7 +24795,7 @@
     "Soil becoming fertile safely"
    ],
    "question": "Dumping chemicals into a river causes what?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌊"
   },
   {
@@ -24810,7 +24810,7 @@
     "Less landfill waste"
    ],
    "question": "Throwing plastic bottles and cans everywhere causes what problem?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🗑️"
   },
   {
@@ -24825,7 +24825,7 @@
     "To count workers"
    ],
    "question": "A construction site creates a lot of dust. Workers test the dust level. Why?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🏗️"
   },
   {
@@ -24840,7 +24840,7 @@
     "How many fish are in the sea"
    ],
    "question": "Dust testing (塵埃測試) mainly helps us check...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌫️"
   },
   {
@@ -24855,7 +24855,7 @@
     "Underground rocks only"
    ],
    "question": "Smart lamp posts (智慧燈柱) in Hong Kong can help monitor...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "💡"
   },
   {
@@ -24870,7 +24870,7 @@
     "They make streets noisier"
    ],
    "question": "How can smart lamp posts help environmental protection?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🏙️"
   },
   {
@@ -24885,7 +24885,7 @@
     "They are used as lamps"
    ],
    "question": "Why are zebrafish (斑馬魚) used to monitor water quality?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🐠"
   },
   {
@@ -24900,7 +24900,7 @@
     "Noise has increased"
    ],
    "question": "If zebrafish in a monitoring tank behave abnormally, what might it suggest?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🐟"
   },
   {
@@ -24915,7 +24915,7 @@
     "Fish under water"
    ],
    "question": "What do acoustic cameras (聲學攝影機) help detect?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "📷"
   },
   {
@@ -24930,7 +24930,7 @@
     "It can grow trees"
    ],
    "question": "A street is very noisy at night. How can an acoustic camera help?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🔊"
   },
   {
@@ -24945,7 +24945,7 @@
     "Dump food in rivers"
    ],
    "question": "Smart food waste bins (智能廚餘回收桶) encourage people to...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🍌"
   },
   {
@@ -24960,7 +24960,7 @@
     "Petrol for cars directly"
    ],
    "question": "Food waste collected can be turned into biogas to generate...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "⚡"
   },
   {
@@ -24975,7 +24975,7 @@
     "Food waste → noise → electricity"
    ],
    "question": "Which sequence is correct?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "♻️"
   },
   {
@@ -24990,7 +24990,7 @@
     "Catching fish"
    ],
    "question": "Satellites (衛星) can help monitor red tides (紅潮) by...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🛰️"
   },
   {
@@ -25005,7 +25005,7 @@
     "Sunset reflected on sand only"
    ],
    "question": "What is a red tide?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌊"
   },
   {
@@ -25020,7 +25020,7 @@
     "It increases pollution"
    ],
    "question": "Why is early satellite warning of red tides useful?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🐠"
   },
   {
@@ -25035,7 +25035,7 @@
     "Stopping all development forever"
    ],
    "question": "What is sustainable development (可持續發展)?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌱"
   },
   {
@@ -25050,7 +25050,7 @@
     "Wasting water every day"
    ],
    "question": "Which action best shows sustainable development?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "☀️"
   },
   {
@@ -25065,7 +25065,7 @@
     "Cities become empty"
    ],
    "question": "Over-urbanisation (過度城市化) means...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🏙️"
   },
   {
@@ -25080,7 +25080,7 @@
     "Less waste produced"
    ],
    "question": "Which is a problem caused by over-urbanisation?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🚗"
   },
   {
@@ -25095,7 +25095,7 @@
     "Riding bicycles"
    ],
    "question": "Climate change (氣候變化) is mainly linked to...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌡️"
   },
   {
@@ -25110,7 +25110,7 @@
     "More ice at the North Pole always"
    ],
    "question": "Which is an effect of climate change?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌊"
   },
   {
@@ -25125,7 +25125,7 @@
     "A type of pollution"
    ],
    "question": "What is biodiversity (生物多樣性)?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🦋"
   },
   {
@@ -25140,7 +25140,7 @@
     "It increases pollution"
    ],
    "question": "Why is protecting biodiversity important?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌿"
   },
   {
@@ -25155,7 +25155,7 @@
     "A market selling fish"
    ],
    "question": "What is a fishing moratorium (休漁期)?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🎣"
   },
   {
@@ -25170,7 +25170,7 @@
     "It removes all fish"
    ],
    "question": "How does a fishing moratorium help sustainable development?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🐟"
   },
   {
@@ -25185,7 +25185,7 @@
     "Using a private jet for short trips"
    ],
    "question": "Which is green transport (綠色交通)?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🚇"
   },
   {
@@ -25200,7 +25200,7 @@
     "Need more roads"
    ],
    "question": "Cycling and walking for short trips help the environment because they...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🚲"
   },
   {
@@ -25215,7 +25215,7 @@
     "Make more noise"
    ],
    "question": "Electric vehicles are greener mainly because they...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🚗"
   },
   {
@@ -25230,7 +25230,7 @@
     "Produce plastic waste"
    ],
    "question": "Wetlands (濕地) are important because they...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🦆"
   },
   {
@@ -25245,7 +25245,7 @@
     "Ski resort"
    ],
    "question": "Mai Po in Hong Kong is famous as a...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🦢"
   },
   {
@@ -25260,7 +25260,7 @@
     "A factory"
    ],
    "question": "What is a wildlife habitat (野生生物棲息地)?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌳"
   },
   {
@@ -25275,7 +25275,7 @@
     "Animals needing no food"
    ],
    "question": "Destroying wildlife habitats most likely leads to...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🐼"
   },
   {
@@ -25290,7 +25290,7 @@
     "Polluting rivers for development"
    ],
    "question": "Ecological security (生態安全) means...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌍"
   },
   {
@@ -25305,7 +25305,7 @@
     "Cutting trees without replanting"
    ],
    "question": "Which action supports ecological security?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌲"
   },
   {
@@ -25320,7 +25320,7 @@
     "Wearing plastic only"
    ],
    "question": "Green living (綠色生活) in clothing means...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "👕"
   },
   {
@@ -25335,7 +25335,7 @@
     "Using many disposable containers"
    ],
    "question": "Green living in food means...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🥗"
   },
   {
@@ -25350,7 +25350,7 @@
     "Wasting water when brushing teeth"
    ],
    "question": "Green living at home includes...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🏠"
   },
   {
@@ -25365,7 +25365,7 @@
     "Flying for short distances"
    ],
    "question": "Green living in transport includes...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🚌"
   },
   {
@@ -25380,7 +25380,7 @@
     "Turning off lights when leaving"
    ],
    "question": "Which is NOT an example of green living?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "♻️"
   },
   {
@@ -25395,7 +25395,7 @@
     "Use more resources"
    ],
    "question": "Amy brings her own water bottle and lunch box. This helps to...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🍱"
   },
   {
@@ -25410,7 +25410,7 @@
     "Increasing pollution on purpose"
    ],
    "question": "A city builds more parks, protects wetlands and promotes electric buses. This shows...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🏙️"
   },
   {
@@ -25425,7 +25425,7 @@
     "Solid waste pollution only"
    ],
    "question": "Which pollution is most directly linked to construction dust?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌫️"
   },
   {
@@ -25440,7 +25440,7 @@
     "All three are only for traffic"
    ],
    "question": "Match the technology to its use: zebrafish, acoustic camera, satellite. Which is correct?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🔬"
   },
   {
@@ -25455,7 +25455,7 @@
     "It stops sustainable development"
    ],
    "question": "Why should we separate waste for recycling?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "♻️"
   },
   {
@@ -25470,7 +25470,7 @@
     "Stop supporting birds forever in one day"
    ],
    "question": "If sea levels rise due to climate change, coastal wetlands may...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌊"
   },
   {
@@ -25485,7 +25485,7 @@
     "Cutting all trees in a forest"
    ],
    "question": "Which habit best protects biodiversity?",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🦋"
   },
   {
@@ -25500,7 +25500,7 @@
     "Ignoring ecological security"
    ],
    "question": "Ben chooses public transport, recycles food waste, saves electricity and reuses clothes. His lifestyle is an example of...",
-   "subject": "常識",
+   "subject": "Science",
    "visual": "🌱"
   }
  ]
