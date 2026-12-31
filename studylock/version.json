@@ -1,20 +1,20 @@
 {
   "private": {
-    "versionCode": 24,
-    "versionName": "3.8",
+    "versionCode": 26,
+    "versionName": "3.10",
     "apkUrl": "https://drive.usercontent.google.com/download?id=18wPsR2MJVnwYg9sPENRcpul9UvbET1RL&export=download&confirm=t",
-    "notes": "錯題重學：3步、每步等1秒、今日學過同概念直接重答。"
+    "notes": "錯題重學3步每步1秒；難度衰減：30分鐘冇玩降1級。"
   },
   "public": {
-    "versionCode": 8,
-    "versionName": "1.7",
+    "versionCode": 10,
+    "versionName": "1.9",
     "apkUrl": "https://drive.usercontent.google.com/download?id=1dEKjMJCU1q5NN6YlxIPrbbbZhe8ne_uu&export=download&confirm=t",
-    "notes": "錯題重學：3步、每步等1秒、今日學過同概念直接重答。"
+    "notes": "錯題重學3步每步1秒；難度衰減：30分鐘冇玩降1級。"
   },
   "cloud": {
-    "versionCode": 8,
-    "versionName": "1.7-cloud",
+    "versionCode": 10,
+    "versionName": "1.9-cloud",
     "apkUrl": "https://drive.usercontent.google.com/download?id=1DhaLGEdfNJriDZCTpqaOEs3PRTmmkZJM&export=download&confirm=t",
-    "notes": "錯題重學：3步、每步等1秒、今日學過同概念直接重答。"
+    "notes": "錯題重學3步每步1秒；難度衰減：30分鐘冇玩降1級。"
   }
 }
