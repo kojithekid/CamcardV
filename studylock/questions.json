@@ -1,0 +1,4207 @@
+{
+ "version": 1,
+ "updated": "2026-12-31",
+ "note": "StudyLock online question bank. options[0] is correct; app shuffles. Backend update: edit questions, bump version, push to GitHub; phones sync automatically.",
+ "questions": [
+  {
+   "id": "cn-l1-01",
+   "subject": "中文",
+   "level": 1,
+   "question": "「他做事一絲不苟，老師十分放心。」一絲不苟的意思是？",
+   "options": [
+    "非常認真仔細",
+    "動作很快",
+    "喜歡整潔",
+    "從不說話"
+   ],
+   "visual": "🔍📝✅",
+   "explanation": "一絲不苟指做事認真，連細節也不馬虎。"
+  },
+  {
+   "id": "cn-l1-02",
+   "subject": "中文",
+   "level": 1,
+   "question": "下列哪個量詞最適合填入：「一___清泉從山間流出」？",
+   "options": [
+    "股",
+    "條",
+    "片",
+    "座"
+   ],
+   "visual": "⛰️💧🌿",
+   "explanation": "形容水流可用「一股清泉」。"
+  },
+  {
+   "id": "cn-l1-03",
+   "subject": "中文",
+   "level": 1,
+   "question": "「迫不及待」的近義詞是？",
+   "options": [
+    "急不可耐",
+    "慢條斯理",
+    "無動於衷",
+    "心平氣和"
+   ],
+   "visual": "⏰🏃💨",
+   "explanation": "兩者都形容非常急切，等不及。"
+  },
+  {
+   "id": "cn-l1-04",
+   "subject": "中文",
+   "level": 1,
+   "question": "哪一句標點符號運用正確？",
+   "options": [
+    "媽媽問：「你吃飯了嗎？」",
+    "媽媽問：「你吃飯了嗎。」",
+    "媽媽問，你吃飯了嗎？」",
+    "媽媽問：「你吃飯了嗎？」？"
+   ],
+   "visual": "👩🍚❓",
+   "explanation": "直接引述問句，問號應放在引號內。"
+  },
+  {
+   "id": "cn-l1-05",
+   "subject": "中文",
+   "level": 1,
+   "question": "「他不但聰明，___十分勤奮。」應填哪個關聯詞？",
+   "options": [
+    "而且",
+    "但是",
+    "因為",
+    "如果"
+   ],
+   "visual": "🧠📚💪",
+   "explanation": "「不但……而且……」表示遞進關係。"
+  },
+  {
+   "id": "cn-l1-06",
+   "subject": "中文",
+   "level": 1,
+   "question": "下列哪個詞語沒有錯別字？",
+   "options": [
+    "再接再厲",
+    "再接再勵",
+    "迫不急待",
+    "名列前矛"
+   ],
+   "visual": "✏️📖✅",
+   "explanation": "正確寫法是「再接再厲」，其餘均有錯別字。"
+  },
+  {
+   "id": "cn-l1-07",
+   "subject": "中文",
+   "level": 1,
+   "question": "「夜幕低垂，街燈亮起。」這句主要描寫甚麼？",
+   "options": [
+    "夜晚來臨的景象",
+    "清晨的陽光",
+    "下雨的街道",
+    "熱鬧的市場"
+   ],
+   "visual": "🌙💡🏙️",
+   "explanation": "夜幕低垂和街燈亮起都指向夜晚。"
+  },
+  {
+   "id": "cn-l1-08",
+   "subject": "中文",
+   "level": 1,
+   "question": "「謙虛」的反義詞是？",
+   "options": [
+    "驕傲",
+    "誠實",
+    "勇敢",
+    "善良"
+   ],
+   "visual": "🙇🏆😤",
+   "explanation": "謙虛與驕傲意思相反。"
+  },
+  {
+   "id": "cn-l1-09",
+   "subject": "中文",
+   "level": 1,
+   "question": "下列哪個是比喻句？",
+   "options": [
+    "月亮像一隻銀盤掛在天上。",
+    "月亮今晚特別圓。",
+    "我抬頭看見月亮。",
+    "月亮照亮了小路。"
+   ],
+   "visual": "🌕🍽️✨",
+   "explanation": "把月亮比作銀盤，用了「像」作比喻。"
+  },
+  {
+   "id": "cn-l1-10",
+   "subject": "中文",
+   "level": 1,
+   "question": "「他把書放在桌子上。」句中「放」是甚麼詞性？",
+   "options": [
+    "動詞",
+    "名詞",
+    "形容詞",
+    "副詞"
+   ],
+   "visual": "📚🪑👋",
+   "explanation": "「放」表示動作，是動詞。"
+  },
+  {
+   "id": "cn-l1-11",
+   "subject": "中文",
+   "level": 1,
+   "question": "「守株待兔」比喻甚麼？",
+   "options": [
+    "不主動努力，只想僥倖成功",
+    "耐心等待朋友",
+    "守護森林動物",
+    "做事很有計劃"
+   ],
+   "visual": "🌳🐰⏳",
+   "explanation": "守株待兔比喻死守經驗，不知變通，只盼僥倖。"
+  },
+  {
+   "id": "cn-l1-12",
+   "subject": "中文",
+   "level": 1,
+   "question": "「這場比賽十分___，觀眾都屏息觀看。」最適合填？",
+   "options": [
+    "精彩",
+    "精美",
+    "精明",
+    "精緻"
+   ],
+   "visual": "🏟️👀🎉",
+   "explanation": "比賽可用「精彩」形容。"
+  },
+  {
+   "id": "cn-l1-13",
+   "subject": "中文",
+   "level": 1,
+   "question": "下列哪組詞語讀音完全相同？",
+   "options": [
+    "清淨／清靜",
+    "清淨／清潔",
+    "安靜／安慰",
+    "平靜／平常"
+   ],
+   "visual": "🔊📖👂",
+   "explanation": "清淨與清靜都讀 cing1 zing6。"
+  },
+  {
+   "id": "cn-l1-14",
+   "subject": "中文",
+   "level": 1,
+   "question": "把「小貓追著蝴蝶跑」改成被動句，正確的是？",
+   "options": [
+    "蝴蝶被小貓追著跑。",
+    "小貓被蝴蝶追著跑。",
+    "蝴蝶把小貓追著跑。",
+    "小貓把蝴蝶追著跑了嗎？"
+   ],
+   "visual": "🐱🦋🏃",
+   "explanation": "被動句中受事者「蝴蝶」作主語。"
+  },
+  {
+   "id": "cn-l1-15",
+   "subject": "中文",
+   "level": 1,
+   "question": "「春風吹綠了大地」用了甚麼修辭手法？",
+   "options": [
+    "擬人",
+    "排比",
+    "誇張",
+    "設問"
+   ],
+   "visual": "🌬️🌱🌍",
+   "explanation": "把春風寫得像人一樣能「吹綠」，是擬人。"
+  },
+  {
+   "id": "cn-l2-01",
+   "subject": "中文",
+   "level": 2,
+   "question": "「他對這件事的來龍去脈一清二楚。」來龍去脈指？",
+   "options": [
+    "事情的起因和發展經過",
+    "龍的形狀",
+    "河流的方向",
+    "事情的結局"
+   ],
+   "visual": "🐉🧩🔍",
+   "explanation": "來龍去脈比喻事情的來歷和發展過程。"
+  },
+  {
+   "id": "cn-l2-02",
+   "subject": "中文",
+   "level": 2,
+   "question": "下列哪句沒有語病？",
+   "options": [
+    "經過努力，他的成績明顯提高了。",
+    "經過努力，使他的成績明顯提高了。",
+    "他的成績經過努力明顯的提高了水平。",
+    "努力使成績明顯提高了他。"
+   ],
+   "visual": "📈📚✅",
+   "explanation": "其餘句子有主語缺失或成分多餘等問題。"
+  },
+  {
+   "id": "cn-l2-03",
+   "subject": "中文",
+   "level": 2,
+   "question": "「雖然天氣寒冷，___他仍堅持晨跑。」應填？",
+   "options": [
+    "但是",
+    "所以",
+    "而且",
+    "於是"
+   ],
+   "visual": "🥶🏃🌅",
+   "explanation": "「雖然……但是……」表示轉折。"
+  },
+  {
+   "id": "cn-l2-04",
+   "subject": "中文",
+   "level": 2,
+   "question": "「畫蛇添足」的意思是？",
+   "options": [
+    "做了多餘的事，反而弄巧反拙",
+    "畫畫技術高超",
+    "形容蛇很長",
+    "做事畫蛇一樣慢"
+   ],
+   "visual": "🐍🎨🦶",
+   "explanation": "畫蛇添足比喻多此一舉，反而壞事。"
+  },
+  {
+   "id": "cn-l2-05",
+   "subject": "中文",
+   "level": 2,
+   "question": "「他說話吞吞吐吐，好像有難言之隱。」吞吞吐吐形容？",
+   "options": [
+    "說話遲疑，不爽快",
+    "吃東西很快",
+    "說話聲音很大",
+    "說話很有條理"
+   ],
+   "visual": "🗣️😬🤐",
+   "explanation": "吞吞吐吐指說話有顧慮，不直截了當。"
+  },
+  {
+   "id": "cn-l2-06",
+   "subject": "中文",
+   "level": 2,
+   "question": "下列詞語中，哪個的感情色彩是貶義？",
+   "options": [
+    "自私自利",
+    "大公無私",
+    "助人為樂",
+    "捨己為人"
+   ],
+   "visual": "😤🤝❤️",
+   "explanation": "自私自利含貶義，其餘為褒義。"
+  },
+  {
+   "id": "cn-l2-07",
+   "subject": "中文",
+   "level": 2,
+   "question": "「圖書館裡鴉雀無聲」用了甚麼手法形容安靜？",
+   "options": [
+    "以鴉雀無聲襯托極靜",
+    "排比",
+    "反問",
+    "對偶"
+   ],
+   "visual": "📚🤫🐦",
+   "explanation": "連鳥叫聲也沒有，突出安靜。"
+  },
+  {
+   "id": "cn-l2-08",
+   "subject": "中文",
+   "level": 2,
+   "question": "選出正確的成語填空：「他學習___，成績一直名列前茅。」",
+   "options": [
+    "孜孜不倦",
+    "半途而廢",
+    "三心二意",
+    "得過且過"
+   ],
+   "visual": "📖💡🏆",
+   "explanation": "孜孜不倦指勤奮學習不知疲倦。"
+  },
+  {
+   "id": "cn-l2-09",
+   "subject": "中文",
+   "level": 2,
+   "question": "「這本書我已經看了三遍了。」句中「三遍」表示？",
+   "options": [
+    "動作的次數",
+    "書的數量",
+    "時間長短",
+    "程度深淺"
+   ],
+   "visual": "📚🔁3️⃣",
+   "explanation": "「遍」是動量詞，表示次數。"
+  },
+  {
+   "id": "cn-l2-10",
+   "subject": "中文",
+   "level": 2,
+   "question": "下列哪句是設問句？",
+   "options": [
+    "誰不想取得好成績呢？當然人人都想。",
+    "你明天去學校嗎？",
+    "這真是太好了！",
+    "請把門關上。"
+   ],
+   "visual": "❓💡🗣️",
+   "explanation": "設問是自問自答，先提出問題再回答。"
+  },
+  {
+   "id": "cn-l2-11",
+   "subject": "中文",
+   "level": 2,
+   "question": "「亡羊補牢」告訴我們？",
+   "options": [
+    "出了問題及時補救，還不算晚",
+    "羊丟了就不用管",
+    "要養很多羊",
+    "補牢比養羊重要"
+   ],
+   "visual": "🐑🔨🏠",
+   "explanation": "亡羊補牢比喻犯錯後及時改正。"
+  },
+  {
+   "id": "cn-l2-12",
+   "subject": "中文",
+   "level": 2,
+   "question": "「他___地走進教室，生怕打擾同學。」最適合填？",
+   "options": [
+    "輕手輕腳",
+    "大搖大擺",
+    "興高采烈",
+    "匆匆忙忙"
+   ],
+   "visual": "🚶🤫🏫",
+   "explanation": "輕手輕腳符合怕打擾別人的情境。"
+  },
+  {
+   "id": "cn-l2-13",
+   "subject": "中文",
+   "level": 2,
+   "question": "「春眠不覺曉，處處聞啼鳥。」作者是？",
+   "options": [
+    "孟浩然",
+    "李白",
+    "杜甫",
+    "王維"
+   ],
+   "visual": "🌸🐦🌅",
+   "explanation": "《春曉》是唐代孟浩然的作品。"
+  },
+  {
+   "id": "cn-l2-14",
+   "subject": "中文",
+   "level": 2,
+   "question": "下列哪個字與「晴」的部首相同？",
+   "options": [
+    "暖",
+    "清",
+    "情",
+    "請"
+   ],
+   "visual": "☀️🔤📖",
+   "explanation": "晴和暖同屬日部，其餘屬水、忄、言部。"
+  },
+  {
+   "id": "cn-l2-15",
+   "subject": "中文",
+   "level": 2,
+   "question": "短文：「小明每天放學後先做功課，才玩遊戲。媽媽說他懂得安排時間。」這段主要說明小明？",
+   "options": [
+    "做事有計劃，先後分明",
+    "喜歡玩遊戲",
+    "功課很多",
+    "媽媽很嚴厲"
+   ],
+   "visual": "📝🎮⏰",
+   "explanation": "先功課後遊戲，顯示他懂得安排時間。"
+  },
+  {
+   "id": "cn-l3-01",
+   "subject": "中文",
+   "level": 3,
+   "question": "「他胸有成竹地走上講台。」胸有成竹比喻？",
+   "options": [
+    "做事前已有把握和計劃",
+    "胸前有竹子圖案",
+    "喜歡竹子",
+    "說話聲音響亮"
+   ],
+   "visual": "🎋🎤😌",
+   "explanation": "胸有成竹指事前已有通盤考慮，很有把握。"
+  },
+  {
+   "id": "cn-l3-02",
+   "subject": "中文",
+   "level": 3,
+   "question": "下列哪句運用了排比？",
+   "options": [
+    "理想是燈，照亮夜行的路；理想是路，引你走向黎明。",
+    "理想很重要，我們要努力。",
+    "他的理想像星星一樣閃亮。",
+    "你有理想嗎？我有。"
+   ],
+   "visual": "💡🛣️🌅",
+   "explanation": "兩個結構相同、意思相關的句子並列，是排比。"
+  },
+  {
+   "id": "cn-l3-03",
+   "subject": "中文",
+   "level": 3,
+   "question": "「這篇文章言簡意賅，值得一讀。」言簡意賅指？",
+   "options": [
+    "文字簡練，意思完整",
+    "說話很多",
+    "意思含糊",
+    "文章很長"
+   ],
+   "visual": "📄✂️💡",
+   "explanation": "言簡意賅指語言簡潔而意思完備。"
+  },
+  {
+   "id": "cn-l3-04",
+   "subject": "中文",
+   "level": 3,
+   "question": "選出沒有錯別字的一項：",
+   "options": [
+    "鍥而不捨",
+    "契而不捨",
+    "再接再勵",
+    "甘敗下風"
+   ],
+   "visual": "💪✏️✅",
+   "explanation": "正確是鍥而不捨、再接再厲、甘拜下風。"
+  },
+  {
+   "id": "cn-l3-05",
+   "subject": "中文",
+   "level": 3,
+   "question": "「與其臨淵羨魚，不如退而結網。」這句勸人？",
+   "options": [
+    "與其空想，不如實際行動",
+    "不要到河邊去",
+    "羨慕別人沒有用處只因魚不好",
+    "結網比捕魚快樂"
+   ],
+   "visual": "🐟🕸️💪",
+   "explanation": "比喻與其空想，不如腳踏實地去做。"
+  },
+  {
+   "id": "cn-l3-06",
+   "subject": "中文",
+   "level": 3,
+   "question": "「他___是班長，___是足球隊隊長。」最適合填？",
+   "options": [
+    "既……又……",
+    "因為……所以……",
+    "雖然……但是……",
+    "如果……就……"
+   ],
+   "visual": "👦⚽🏫",
+   "explanation": "既……又……表示同時具備兩種身分。"
+  },
+  {
+   "id": "cn-l3-07",
+   "subject": "中文",
+   "level": 3,
+   "question": "短文：「雨停了，彩虹掛在天邊。孩子們跑出屋外，指著天空歡呼。」作者主要運用了哪種描寫？",
+   "options": [
+    "景物描寫與動作描寫",
+    "心理描寫",
+    "外貌描寫",
+    "語言描寫"
+   ],
+   "visual": "🌈👧🏃",
+   "explanation": "寫彩虹是景物描寫，寫跑出歡呼是動作描寫。"
+  },
+  {
+   "id": "cn-l3-08",
+   "subject": "中文",
+   "level": 3,
+   "question": "「鍥而不捨，金石可鏤」出自《荀子》，強調？",
+   "options": [
+    "堅持不懈就能成功",
+    "金石很堅硬",
+    "雕刻技術重要",
+    "不要放棄金石"
+   ],
+   "visual": "🪨🔨💪",
+   "explanation": "只要堅持，連金石也能雕刻，比喻恆心。"
+  },
+  {
+   "id": "cn-l3-09",
+   "subject": "中文",
+   "level": 3,
+   "question": "下列哪句有語病？",
+   "options": [
+    "這本書的內容和插圖都很精美。",
+    "通過這次活動，我學到了很多。",
+    "他不但會游泳，而且會潛水。",
+    "為了健康，他每天堅持運動。"
+   ],
+   "visual": "📚⚠️🔍",
+   "explanation": "內容不能用「精美」形容，搭配不當。"
+  },
+  {
+   "id": "cn-l3-10",
+   "subject": "中文",
+   "level": 3,
+   "question": "「滴水穿石」與下列哪個成語意思最接近？",
+   "options": [
+    "持之以恆",
+    "一蹴而就",
+    "半途而廢",
+    "急於求成"
+   ],
+   "visual": "💧🪨⏳",
+   "explanation": "兩者都強調長期堅持。"
+  },
+  {
+   "id": "cn-l3-11",
+   "subject": "中文",
+   "level": 3,
+   "question": "「他說得頭頭是道，大家都信服了。」頭頭是道指？",
+   "options": [
+    "說話有條理，句句在理",
+    "頭很大",
+    "說話很快",
+    "喜歡說教"
+   ],
+   "visual": "🗣️🧠✅",
+   "explanation": "頭頭是道形容說話條理分明。"
+  },
+  {
+   "id": "cn-l3-12",
+   "subject": "中文",
+   "level": 3,
+   "question": "「明月松間照，清泉石上流。」描繪的意境是？",
+   "options": [
+    "清幽寧靜的山林夜景",
+    "熱鬧的城市",
+    "狂風暴雨",
+    "豐收的田野"
+   ],
+   "visual": "🌙🌲💧",
+   "explanation": "明月、松林、清泉構成清幽意境。"
+  },
+  {
+   "id": "cn-l3-13",
+   "subject": "中文",
+   "level": 3,
+   "question": "下列詞語中，「然」字用法與「欣然」相同的是？",
+   "options": [
+    "欣然接受／黯然離去中的「黯然」",
+    "自然",
+    "然後",
+    "雖然"
+   ],
+   "visual": "😊🔤📖",
+   "explanation": "欣然、黯然的「然」都是形容詞詞尾，表示……的樣子。"
+  },
+  {
+   "id": "cn-l3-14",
+   "subject": "中文",
+   "level": 3,
+   "question": "把句子排序最通順：「①他終於到達山頂 ②清晨他背起背包出發 ③沿途欣賞風景 ④雖然疲累但很滿足」",
+   "options": [
+    "②③①④",
+    "①②③④",
+    "②①③④",
+    "③②①④"
+   ],
+   "visual": "🎒⛰️🏆",
+   "explanation": "先出發，沿途看景，再到山頂，最後感受。"
+  },
+  {
+   "id": "cn-l3-15",
+   "subject": "中文",
+   "level": 3,
+   "question": "「他對朋友推心置腹，從不隱瞞。」推心置腹指？",
+   "options": [
+    "真誠待人，毫無保留",
+    "把心放在肚子上",
+    "喜歡推朋友",
+    "說話很直接傷人"
+   ],
+   "visual": "❤️🤝🗣️",
+   "explanation": "推心置腹比喻真心待人。"
+  },
+  {
+   "id": "cn-l4-01",
+   "subject": "中文",
+   "level": 4,
+   "question": "「不入虎穴，焉得虎子」比喻？",
+   "options": [
+    "不冒險就不能取得成功",
+    "老虎很危險不要接近",
+    "虎子很可愛",
+    "進洞要小心"
+   ],
+   "visual": "🐯🕳️🏆",
+   "explanation": "比喻不經歷艱險，就不能取得成功。"
+  },
+  {
+   "id": "cn-l4-02",
+   "subject": "中文",
+   "level": 4,
+   "question": "下列哪句是反問句？",
+   "options": [
+    "難道我們不應該珍惜時間嗎？",
+    "我們應該珍惜時間。",
+    "你珍惜時間嗎？",
+    "請珍惜時間！"
+   ],
+   "visual": "⏰❓💡",
+   "explanation": "反問句用疑問形式表達肯定意思。"
+  },
+  {
+   "id": "cn-l4-03",
+   "subject": "中文",
+   "level": 4,
+   "question": "「這件工作看似簡單，實則___，稍有不慎便會出錯。」最適合填？",
+   "options": [
+    "錯綜複雜",
+    "一目了然",
+    "輕而易舉",
+    "有條不紊"
+   ],
+   "visual": "🧩⚠️🔍",
+   "explanation": "與簡單相反且易出錯，應用錯綜複雜。"
+  },
+  {
+   "id": "cn-l4-04",
+   "subject": "中文",
+   "level": 4,
+   "question": "「司馬光砸缸」故事主要讚揚司馬光？",
+   "options": [
+    "遇事沉著，機智果斷",
+    "力氣很大",
+    "喜歡玩水",
+    "不怕大人責罵"
+   ],
+   "visual": "🏺👦💡",
+   "explanation": "他臨危不亂，想出砸缸救人的方法。"
+  },
+  {
+   "id": "cn-l4-05",
+   "subject": "中文",
+   "level": 4,
+   "question": "「他寫作時引經據典，文章很有說服力。」引經據典指？",
+   "options": [
+    "引用經典著作中的話作依據",
+    "引用很多書名",
+    "抄襲別人的文章",
+    "寫字很工整"
+   ],
+   "visual": "📚✍️💡",
+   "explanation": "引經據典指引用權威資料支持論點。"
+  },
+  {
+   "id": "cn-l4-06",
+   "subject": "中文",
+   "level": 4,
+   "question": "下列哪組是近義詞？",
+   "options": [
+    "聚精會神／全神貫注",
+    "聚精會神／心不在焉",
+    "全神貫注／三心二意",
+    "專心致志／粗心大意"
+   ],
+   "visual": "🎯👀📖",
+   "explanation": "聚精會神與全神貫注都指非常專心。"
+  },
+  {
+   "id": "cn-l4-07",
+   "subject": "中文",
+   "level": 4,
+   "question": "短文：「老槐樹下，爺爺搖著蒲扇，講起年輕時的故事，眼睛閃著光。」這段主要運用？",
+   "options": [
+    "動作與神態描寫",
+    "景物描寫為主",
+    "心理描寫",
+    "對話描寫"
+   ],
+   "visual": "🌳👴🪭",
+   "explanation": "搖扇、眼睛閃光是動作和神態描寫。"
+  },
+  {
+   "id": "cn-l4-08",
+   "subject": "中文",
+   "level": 4,
+   "question": "「螳螂捕蟬，黃雀在後」比喻？",
+   "options": [
+    "只顧眼前利益，不顧後患",
+    "螳螂和黃雀是朋友",
+    "捕獵要耐心",
+    "黃雀比螳螂聰明"
+   ],
+   "visual": "🦗🐦🌿",
+   "explanation": "比喻目光短淺，只見利而不見害。"
+  },
+  {
+   "id": "cn-l4-09",
+   "subject": "中文",
+   "level": 4,
+   "question": "選出標點正確的一句：",
+   "options": [
+    "他買了蘋果、香蕉和橙子。",
+    "他買了蘋果，香蕉，和橙子。",
+    "他買了《蘋果》、《香蕉》和《橙子》。",
+    "他買了蘋果；香蕉；和橙子。"
+   ],
+   "visual": "🍎🍌🍊",
+   "explanation": "並列詞語之間用頓號。"
+  },
+  {
+   "id": "cn-l4-10",
+   "subject": "中文",
+   "level": 4,
+   "question": "「他的演講深入淺出，連小學生也聽得懂。」深入淺出指？",
+   "options": [
+    "內容深刻，表達通俗易懂",
+    "走路很深",
+    "說話很淺",
+    "文章很長"
+   ],
+   "visual": "🎤💡👧",
+   "explanation": "深入淺出指用淺顯語言講深刻道理。"
+  },
+  {
+   "id": "cn-l4-11",
+   "subject": "中文",
+   "level": 4,
+   "question": "下列哪句沒有運用誇張？",
+   "options": [
+    "他跑得比風還快。",
+    "教室裡靜得連針掉下也聽得見。",
+    "他每天步行上學。",
+    "這座山高得直入雲霄。"
+   ],
+   "visual": "🏃🌬️⛰️",
+   "explanation": "每天步行上學是平實敘述，無誇張。"
+  },
+  {
+   "id": "cn-l4-12",
+   "subject": "中文",
+   "level": 4,
+   "question": "「學而不思則罔，思而不學則殆」出自《論語》，強調？",
+   "options": [
+    "學習與思考要結合",
+    "只學習不思考也可以",
+    "思考比學習重要得多",
+    "不要學習"
+   ],
+   "visual": "📖🤔💡",
+   "explanation": "只學不思會迷惑，只思不學會危殆。"
+  },
+  {
+   "id": "cn-l4-13",
+   "subject": "中文",
+   "level": 4,
+   "question": "「他做事總是深思熟慮，從不___。」最適合填？",
+   "options": [
+    "輕舉妄動",
+    "深謀遠慮",
+    "三思而行",
+    "小心翼翼"
+   ],
+   "visual": "🤔⚠️🚶",
+   "explanation": "與深思熟慮相反的是輕舉妄動。"
+  },
+  {
+   "id": "cn-l4-14",
+   "subject": "中文",
+   "level": 4,
+   "question": "「春蠶到死絲方盡，蠟炬成灰淚始乾」讚頌？",
+   "options": [
+    "無私奉獻的精神",
+    "春蠶和蠟燭的美",
+    "愛情的忠貞只限於蠶",
+    "夜晚讀書的辛苦"
+   ],
+   "visual": "🐛🕯️❤️",
+   "explanation": "詩句常被用來讚頌教師等無私奉獻者。"
+  },
+  {
+   "id": "cn-l4-15",
+   "subject": "中文",
+   "level": 4,
+   "question": "閱讀：「圖書館新設了自修區，座位增加了，開放時間也延長了，因此前來溫習的學生明顯增多。」句中因果關係是？",
+   "options": [
+    "設施改善是因，學生增多是果",
+    "學生增多是因，設施改善是果",
+    "兩者無關",
+    "開放時間延長是果"
+   ],
+   "visual": "📚🪑⏰",
+   "explanation": "「因此」前是原因，後是結果。"
+  },
+  {
+   "id": "cn-l5-01",
+   "subject": "中文",
+   "level": 5,
+   "question": "文言文：「溫故而知新，可以為師矣。」意思是？",
+   "options": [
+    "溫習舊知識並從中領悟新體會，就可為人師表",
+    "只學新知識才能當老師",
+    "溫習很無聊",
+    "老師要知道所有新事"
+   ],
+   "visual": "📖🔁👩‍🏫",
+   "explanation": "出自《論語》，強調溫故知新。"
+  },
+  {
+   "id": "cn-l5-02",
+   "subject": "中文",
+   "level": 5,
+   "question": "「塞翁失馬，焉知非福」蘊含的哲理是？",
+   "options": [
+    "禍福可以互相轉化，要以平常心看待得失",
+    "丟了馬一定是好事",
+    "老人不應養馬",
+    "福氣來自馬匹"
+   ],
+   "visual": "🐴👴🍀",
+   "explanation": "比喻壞事在一定條件下可變成好事。"
+  },
+  {
+   "id": "cn-l5-03",
+   "subject": "中文",
+   "level": 5,
+   "question": "文言文：「學而不厭，誨人不倦。」誨人不倦指？",
+   "options": [
+    "教導別人不知疲倦",
+    "學習不滿足",
+    "教人很累",
+    "不喜歡教人"
+   ],
+   "visual": "👩‍🏫📚💪",
+   "explanation": "誨是教導，倦是疲倦。"
+  },
+  {
+   "id": "cn-l5-04",
+   "subject": "中文",
+   "level": 5,
+   "question": "下列哪句有邏輯語病？",
+   "options": [
+    "他不但成績好，而且品德也好，真是德才兼備的好學生和運動員。",
+    "他成績好，品德也好。",
+    "他是德才兼備的好學生。",
+    "他既是好學生，又是運動員。"
+   ],
+   "visual": "⚠️🧠🔍",
+   "explanation": "前文未提運動，突然加上運動員，邏輯不連貫。"
+  },
+  {
+   "id": "cn-l5-05",
+   "subject": "中文",
+   "level": 5,
+   "question": "「破釜沉舟」典故與哪位歷史人物有關？",
+   "options": [
+    "項羽",
+    "劉邦",
+    "諸葛亮",
+    "岳飛"
+   ],
+   "visual": "⚔️🚣🔥",
+   "explanation": "項羽渡河後破釜沉舟，決一死戰。"
+  },
+  {
+   "id": "cn-l5-06",
+   "subject": "中文",
+   "level": 5,
+   "question": "「落霞與孤鶩齊飛，秋水共長天一色。」這句的修辭特點是？",
+   "options": [
+    "對偶工整，意境開闊",
+    "排比",
+    "反問",
+    "誇張為主"
+   ],
+   "visual": "🌅🦢💧",
+   "explanation": "落霞對秋水，孤鶩對長天，對偶工整。"
+  },
+  {
+   "id": "cn-l5-07",
+   "subject": "中文",
+   "level": 5,
+   "question": "文言文：「知之為知之，不知為不知，是知也。」強調？",
+   "options": [
+    "誠實面對自己的知識，不懂裝懂",
+    "知道越多越好",
+    "不要承認不懂",
+    "老師甚麼都知道"
+   ],
+   "visual": "🧠✅🤔",
+   "explanation": "出自《論語》，強調求知的誠實態度。"
+  },
+  {
+   "id": "cn-l5-08",
+   "subject": "中文",
+   "level": 5,
+   "question": "「他這番話含沙射影，表面談天氣，實際批評某人。」含沙射影指？",
+   "options": [
+    "暗中諷刺攻擊別人",
+    "說話含糊",
+    "射箭技術好",
+    "影子很長"
+   ],
+   "visual": "🏹🗣️🎯",
+   "explanation": "含沙射影比喻暗中誹謗或諷刺。"
+  },
+  {
+   "id": "cn-l5-09",
+   "subject": "中文",
+   "level": 5,
+   "question": "閱讀推論：「他把獎盃放在書櫃最底層，上面蓋著舊報紙，每次客人來訪，他總把話題引向別處。」最合理的推論是？",
+   "options": [
+    "他不願張揚自己的成就",
+    "他討厭獎盃",
+    "書櫃太滿",
+    "客人喜歡報紙"
+   ],
+   "visual": "🏆📰🤫",
+   "explanation": "把獎盃藏起並轉移話題，顯示低調。"
+  },
+  {
+   "id": "cn-l5-10",
+   "subject": "中文",
+   "level": 5,
+   "question": "「紙上談兵」典故的主角是？",
+   "options": [
+    "趙括",
+    "孫子",
+    "韓信",
+    "廉頗"
+   ],
+   "visual": "📜⚔️🗣️",
+   "explanation": "趙括只懂兵書，實戰大敗，成紙上談兵典故。"
+  },
+  {
+   "id": "cn-l5-11",
+   "subject": "中文",
+   "level": 5,
+   "question": "下列哪句修辭辨析正確？",
+   "options": [
+    "「時間是金錢」是比喻",
+    "「時間像流水」是擬人",
+    "「風兒唱歌」是比喻",
+    "「他跑得像兔子」是誇張而非比喻"
+   ],
+   "visual": "⏰💰🌊",
+   "explanation": "時間是金錢用「是」作暗喻，屬比喻。"
+  },
+  {
+   "id": "cn-l5-12",
+   "subject": "中文",
+   "level": 5,
+   "question": "文言文：「三人行，必有我師焉。」意思是？",
+   "options": [
+    "與人同行，其中必有值得我學習的人",
+    "三個人中必有一位老師",
+    "走路要三個人一起",
+    "老師喜歡走路"
+   ],
+   "visual": "🚶🚶🚶",
+   "explanation": "出自《論語》，勸人虛心向他人學習。"
+  },
+  {
+   "id": "cn-l5-13",
+   "subject": "中文",
+   "level": 5,
+   "question": "「這計劃看似完美，卻是空中樓閣，根本無法實行。」空中樓閣比喻？",
+   "options": [
+    "脫離實際的幻想或計劃",
+    "高樓大廈",
+    "美麗的建築",
+    "雲上的宮殿"
+   ],
+   "visual": "🏰☁️💭",
+   "explanation": "空中樓閣比喻虛幻不實的事物。"
+  },
+  {
+   "id": "cn-l5-14",
+   "subject": "中文",
+   "level": 5,
+   "question": "選出語意最連貫的一句：",
+   "options": [
+    "儘管證據不足，我們仍不能輕易下結論。",
+    "儘管證據充足，我們仍不能輕易下結論，所以證據不足。",
+    "因為證據不足，所以結論十分可靠。",
+    "證據越少，結論越準確。"
+   ],
+   "visual": "🔍⚖️🧠",
+   "explanation": "證據不足時不應輕易下結論，邏輯合理。"
+  },
+  {
+   "id": "cn-l5-15",
+   "subject": "中文",
+   "level": 5,
+   "question": "「臥薪嘗膽」形容？",
+   "options": [
+    "刻苦自勵，發奮圖強以雪恥",
+    "喜歡睡在柴上",
+    "品嘗苦味食物",
+    "生活貧困無奈"
+   ],
+   "visual": "🪵👅💪",
+   "explanation": "越王勾踐臥薪嘗膽，喻發奮圖強。"
+  },
+  {
+   "id": "en-l1-01",
+   "subject": "English",
+   "level": 1,
+   "question": "Choose the correct sentence about living in Hong Kong.",
+   "options": [
+    "She has lived in Hong Kong since 2020.",
+    "She has live in Hong Kong since 2020.",
+    "She have lived in Hong Kong since 2020.",
+    "She living in Hong Kong since 2020."
+   ],
+   "visual": "🏙️🏠📅",
+   "explanation": "Present perfect: has + past participle lived, with since + point in time."
+  },
+  {
+   "id": "en-l1-02",
+   "subject": "English",
+   "level": 1,
+   "question": "Tom is ___ than his brother.",
+   "options": [
+    "taller",
+    "more tall",
+    "tallest",
+    "most tall"
+   ],
+   "visual": "👦📏👦",
+   "explanation": "Comparative of tall is taller."
+  },
+  {
+   "id": "en-l1-03",
+   "subject": "English",
+   "level": 1,
+   "question": "I ___ my homework before dinner yesterday.",
+   "options": [
+    "finished",
+    "finish",
+    "finishes",
+    "finishing"
+   ],
+   "visual": "📝🍽️⏰",
+   "explanation": "Yesterday requires past tense finished."
+  },
+  {
+   "id": "en-l1-04",
+   "subject": "English",
+   "level": 1,
+   "question": "Which word means the opposite of 'ancient'?",
+   "options": [
+    "modern",
+    "old",
+    "antique",
+    "historic"
+   ],
+   "visual": "🏛️🏙️↔️",
+   "explanation": "Ancient means very old; modern is its opposite."
+  },
+  {
+   "id": "en-l1-05",
+   "subject": "English",
+   "level": 1,
+   "question": "There ___ many students in the hall now.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "be"
+   ],
+   "visual": "🏫👧👦",
+   "explanation": "Many students is plural, so use are."
+  },
+  {
+   "id": "en-l1-06",
+   "subject": "English",
+   "level": 1,
+   "question": "She put the book ___ the table.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "visual": "📚🪑👋",
+   "explanation": "On the table is the correct preposition for a surface."
+  },
+  {
+   "id": "en-l1-07",
+   "subject": "English",
+   "level": 1,
+   "question": "Choose the correct question.",
+   "options": [
+    "Where did you go last Sunday?",
+    "Where you went last Sunday?",
+    "Where did you went last Sunday?",
+    "Where do you went last Sunday?"
+   ],
+   "visual": "❓🗓️🚶",
+   "explanation": "Past question: did + base verb go."
+  },
+  {
+   "id": "en-l1-08",
+   "subject": "English",
+   "level": 1,
+   "question": "The cat is hiding ___ the sofa, so we cannot see it.",
+   "options": [
+    "behind",
+    "between",
+    "among",
+    "through"
+   ],
+   "visual": "🐱🛋️👀",
+   "explanation": "Behind the sofa explains why it cannot be seen."
+  },
+  {
+   "id": "en-l1-09",
+   "subject": "English",
+   "level": 1,
+   "question": "'Generous' means ___ .",
+   "options": [
+    "willing to give to others",
+    "very angry",
+    "afraid of people",
+    "always late"
+   ],
+   "visual": "🎁❤️🤝",
+   "explanation": "Generous means willing to give or share."
+  },
+  {
+   "id": "en-l1-10",
+   "subject": "English",
+   "level": 1,
+   "question": "We must ___ our hands before eating.",
+   "options": [
+    "wash",
+    "washes",
+    "washed",
+    "washing"
+   ],
+   "visual": "🧼👐🍽️",
+   "explanation": "After must, use the base verb wash."
+  },
+  {
+   "id": "en-l1-11",
+   "subject": "English",
+   "level": 1,
+   "question": "Reading: 'Mia missed the bus, so she ran to school and arrived just in time.' Why did Mia run?",
+   "options": [
+    "Because she missed the bus",
+    "Because she liked running",
+    "Because school was closed",
+    "Because the bus was fast"
+   ],
+   "visual": "🚌🏃🏫",
+   "explanation": "So shows result; missing the bus caused her to run."
+  },
+  {
+   "id": "en-l1-12",
+   "subject": "English",
+   "level": 1,
+   "question": "Which sentence about Tom and Ben is correct?",
+   "options": [
+    "Neither Tom nor Ben is here.",
+    "Neither Tom nor Ben are here.",
+    "Neither Tom or Ben is here.",
+    "Neither Tom and Ben is here."
+   ],
+   "visual": "👦👦❌",
+   "explanation": "Neither...nor with singular subjects takes is."
+  },
+  {
+   "id": "en-l1-13",
+   "subject": "English",
+   "level": 1,
+   "question": "He is interested ___ science.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "for"
+   ],
+   "visual": "🔬🧠✨",
+   "explanation": "Interested in is the fixed collocation."
+  },
+  {
+   "id": "en-l1-14",
+   "subject": "English",
+   "level": 1,
+   "question": "Choose the best word: 'The soup is too hot. Please wait ___ it cools down.'",
+   "options": [
+    "until",
+    "since",
+    "because",
+    "unless"
+   ],
+   "visual": "🍲🔥⏳",
+   "explanation": "Wait until it cools down shows time."
+  },
+  {
+   "id": "en-l1-15",
+   "subject": "English",
+   "level": 1,
+   "question": "Which sentence uses the past continuous correctly?",
+   "options": [
+    "I was reading when Mum called.",
+    "I was read when Mum called.",
+    "I am reading yesterday.",
+    "I reading when Mum called."
+   ],
+   "visual": "📖📞⏰",
+   "explanation": "Was + verb-ing is past continuous."
+  },
+  {
+   "id": "en-l2-01",
+   "subject": "English",
+   "level": 2,
+   "question": "If it rains tomorrow, we ___ at home.",
+   "options": [
+    "will stay",
+    "would stay",
+    "stayed",
+    "stay yesterday"
+   ],
+   "visual": "🌧️🏠📅",
+   "explanation": "First conditional: If + present, will + verb."
+  },
+  {
+   "id": "en-l2-02",
+   "subject": "English",
+   "level": 2,
+   "question": "The movie was so ___ that everyone laughed.",
+   "options": [
+    "funny",
+    "fun",
+    "funnily",
+    "funniest"
+   ],
+   "visual": "🎬😂🍿",
+   "explanation": "After was so, use adjective funny."
+  },
+  {
+   "id": "en-l2-03",
+   "subject": "English",
+   "level": 2,
+   "question": "She has ___ finished her project.",
+   "options": [
+    "already",
+    "yet",
+    "ever",
+    "never yesterday"
+   ],
+   "visual": "✅📁⏰",
+   "explanation": "Already is used in positive present perfect sentences."
+  },
+  {
+   "id": "en-l2-04",
+   "subject": "English",
+   "level": 2,
+   "question": "'Reluctant' is closest in meaning to ___ .",
+   "options": [
+    "unwilling",
+    "excited",
+    "confident",
+    "careless"
+   ],
+   "visual": "😬🚶↩️",
+   "explanation": "Reluctant means unwilling or hesitant."
+  },
+  {
+   "id": "en-l2-05",
+   "subject": "English",
+   "level": 2,
+   "question": "Choose the correct passive sentence.",
+   "options": [
+    "The window was broken by the ball.",
+    "The window broke by the ball.",
+    "The window is break by the ball.",
+    "The ball was broken the window."
+   ],
+   "visual": "🪟⚽💥",
+   "explanation": "Passive: was + past participle broken."
+  },
+  {
+   "id": "en-l2-06",
+   "subject": "English",
+   "level": 2,
+   "question": "He speaks English ___ than I do.",
+   "options": [
+    "more fluently",
+    "fluentlier",
+    "most fluent",
+    "more fluentest"
+   ],
+   "visual": "🗣️🇬🇧📈",
+   "explanation": "Adverb comparative: more fluently."
+  },
+  {
+   "id": "en-l2-07",
+   "subject": "English",
+   "level": 2,
+   "question": "Reading: 'Although the test was difficult, Leo did not give up.' This shows Leo was ___ .",
+   "options": [
+    "determined",
+    "lazy",
+    "confused",
+    "angry"
+   ],
+   "visual": "📝💪🏆",
+   "explanation": "Not giving up despite difficulty shows determination."
+  },
+  {
+   "id": "en-l2-08",
+   "subject": "English",
+   "level": 2,
+   "question": "I look forward ___ you soon.",
+   "options": [
+    "to seeing",
+    "to see",
+    "see",
+    "seeing to"
+   ],
+   "visual": "👀📅🤝",
+   "explanation": "Look forward to + verb-ing."
+  },
+  {
+   "id": "en-l2-09",
+   "subject": "English",
+   "level": 2,
+   "question": "Which word is a synonym of 'rapid'?",
+   "options": [
+    "swift",
+    "slow",
+    "weak",
+    "quiet"
+   ],
+   "visual": "⚡🏃💨",
+   "explanation": "Rapid and swift both mean fast."
+  },
+  {
+   "id": "en-l2-10",
+   "subject": "English",
+   "level": 2,
+   "question": "You ___ smoke in the hospital. It is forbidden.",
+   "options": [
+    "must not",
+    "need not",
+    "may not to",
+    "do not have"
+   ],
+   "visual": "🚭🏥⚠️",
+   "explanation": "Must not expresses prohibition."
+  },
+  {
+   "id": "en-l2-11",
+   "subject": "English",
+   "level": 2,
+   "question": "The boy ___ won the race is my cousin.",
+   "options": [
+    "who",
+    "which",
+    "whom book",
+    "whose dog"
+   ],
+   "visual": "🏃🏆👦",
+   "explanation": "Who refers to a person as subject."
+  },
+  {
+   "id": "en-l2-12",
+   "subject": "English",
+   "level": 2,
+   "question": "Choose the correct sentence about waiting.",
+   "options": [
+    "I have been waiting for an hour.",
+    "I am wait for an hour yesterday.",
+    "I have been wait for an hour.",
+    "I waiting since an hour."
+   ],
+   "visual": "⏳🪑🕐",
+   "explanation": "Present perfect continuous: have been waiting."
+  },
+  {
+   "id": "en-l2-13",
+   "subject": "English",
+   "level": 2,
+   "question": "She was tired, ___ she went to bed early.",
+   "options": [
+    "so",
+    "but",
+    "although",
+    "unless"
+   ],
+   "visual": "😴🛏️🌙",
+   "explanation": "So shows result."
+  },
+  {
+   "id": "en-l2-14",
+   "subject": "English",
+   "level": 2,
+   "question": "'Break down' in 'The car broke down on the highway' means ___ .",
+   "options": [
+    "stopped working",
+    "broke into pieces by hand",
+    "went faster",
+    "turned around"
+   ],
+   "visual": "🚗🛣️🔧",
+   "explanation": "Break down means a machine stops working."
+  },
+  {
+   "id": "en-l2-15",
+   "subject": "English",
+   "level": 2,
+   "question": "How ___ sugar do we need for the cake?",
+   "options": [
+    "much",
+    "many",
+    "few",
+    "several"
+   ],
+   "visual": "🍰🥄⚖️",
+   "explanation": "Sugar is uncountable, so use much."
+  },
+  {
+   "id": "en-l3-01",
+   "subject": "English",
+   "level": 3,
+   "question": "By the time we arrived, the film ___ .",
+   "options": [
+    "had already started",
+    "has already start",
+    "starts yesterday",
+    "starting"
+   ],
+   "visual": "🎬⏰🏃",
+   "explanation": "Past perfect had started for earlier past action."
+  },
+  {
+   "id": "en-l3-02",
+   "subject": "English",
+   "level": 3,
+   "question": "She asked me where ___ .",
+   "options": [
+    "I lived",
+    "do I live",
+    "I do live yesterday",
+    "live I"
+   ],
+   "visual": "❓🏠🗣️",
+   "explanation": "Reported question uses statement word order."
+  },
+  {
+   "id": "en-l3-03",
+   "subject": "English",
+   "level": 3,
+   "question": "'Scarce' in 'Water is scarce in the desert' means ___ .",
+   "options": [
+    "in short supply",
+    "very clean",
+    "dangerous",
+    "deep"
+   ],
+   "visual": "🏜️💧⚠️",
+   "explanation": "Scarce means not enough available."
+  },
+  {
+   "id": "en-l3-04",
+   "subject": "English",
+   "level": 3,
+   "question": "Choose the correct sentence beginning with 'Hardly'.",
+   "options": [
+    "Hardly had he sat down when the phone rang.",
+    "Hardly he had sat down when the phone rang.",
+    "Hardly had he sat down than the phone rang.",
+    "Hardly did he sat down when the phone rang."
+   ],
+   "visual": "🪑📞⚡",
+   "explanation": "Hardly had + subject + past participle... when..."
+  },
+  {
+   "id": "en-l3-05",
+   "subject": "English",
+   "level": 3,
+   "question": "Reading inference: 'Nina kept glancing at the clock and tapping her foot.' She was probably ___ .",
+   "options": [
+    "impatient or nervous",
+    "sleepy and relaxed",
+    "proud of herself",
+    "hungry"
+   ],
+   "visual": "🕐👣😬",
+   "explanation": "Glancing at clock and tapping foot suggest impatience."
+  },
+  {
+   "id": "en-l3-06",
+   "subject": "English",
+   "level": 3,
+   "question": "We need to ___ a decision before Friday.",
+   "options": [
+    "make",
+    "do",
+    "take up",
+    "put off a"
+   ],
+   "visual": "🤔📅✅",
+   "explanation": "Make a decision is the collocation."
+  },
+  {
+   "id": "en-l3-07",
+   "subject": "English",
+   "level": 3,
+   "question": "If I ___ you, I would apologise.",
+   "options": [
+    "were",
+    "was to be yesterday",
+    "am",
+    "will be"
+   ],
+   "visual": "🤝💭🗣️",
+   "explanation": "Second conditional: If I were you."
+  },
+  {
+   "id": "en-l3-08",
+   "subject": "English",
+   "level": 3,
+   "question": "'Put up with' means ___ .",
+   "options": [
+    "tolerate",
+    "build",
+    "postpone",
+    "raise"
+   ],
+   "visual": "😤🏠💪",
+   "explanation": "Put up with means tolerate something unpleasant."
+  },
+  {
+   "id": "en-l3-09",
+   "subject": "English",
+   "level": 3,
+   "question": "The report, ___ was published yesterday, surprised everyone.",
+   "options": [
+    "which",
+    "who",
+    "whose",
+    "whom"
+   ],
+   "visual": "📄📅😮",
+   "explanation": "Which refers to a thing, the report."
+  },
+  {
+   "id": "en-l3-10",
+   "subject": "English",
+   "level": 3,
+   "question": "Choose the best connector: '___ the rain, the match continued.'",
+   "options": [
+    "Despite",
+    "Although",
+    "Because",
+    "Unless"
+   ],
+   "visual": "🌧️⚽▶️",
+   "explanation": "Despite + noun phrase."
+  },
+  {
+   "id": "en-l3-11",
+   "subject": "English",
+   "level": 3,
+   "question": "She denied ___ the money.",
+   "options": [
+    "taking",
+    "to take",
+    "take",
+    "took yesterday"
+   ],
+   "visual": "💰🙅🗣️",
+   "explanation": "Deny + verb-ing."
+  },
+  {
+   "id": "en-l3-12",
+   "subject": "English",
+   "level": 3,
+   "question": "'Vivid' description is one that is ___ .",
+   "options": [
+    "clear and lifelike",
+    "very short",
+    "hard to read",
+    "completely false"
+   ],
+   "visual": "🎨👀✨",
+   "explanation": "Vivid means producing clear, powerful images."
+  },
+  {
+   "id": "en-l3-13",
+   "subject": "English",
+   "level": 3,
+   "question": "Which sentence is correct?",
+   "options": [
+    "The number of students is increasing.",
+    "The number of students are increasing.",
+    "A number of students is increasing.",
+    "The number of student are increasing."
+   ],
+   "visual": "🏫📈👧",
+   "explanation": "The number of + plural noun takes singular verb."
+  },
+  {
+   "id": "en-l3-14",
+   "subject": "English",
+   "level": 3,
+   "question": "He succeeded ___ passing the exam.",
+   "options": [
+    "in",
+    "on",
+    "at to",
+    "for"
+   ],
+   "visual": "📝🏆✅",
+   "explanation": "Succeed in + verb-ing."
+  },
+  {
+   "id": "en-l3-15",
+   "subject": "English",
+   "level": 3,
+   "question": "Reading: 'The library extended its hours; consequently, more students could study there after school.' Consequently means ___ .",
+   "options": [
+    "as a result",
+    "in contrast",
+    "for example",
+    "in the past"
+   ],
+   "visual": "📚⏰📈",
+   "explanation": "Consequently introduces a result."
+  },
+  {
+   "id": "en-l4-01",
+   "subject": "English",
+   "level": 4,
+   "question": "Had she studied harder, she ___ the scholarship.",
+   "options": [
+    "would have won",
+    "will win",
+    "wins yesterday",
+    "would win tomorrow only"
+   ],
+   "visual": "📚🏆💭",
+   "explanation": "Third conditional inverted: Had she studied..., would have won."
+  },
+  {
+   "id": "en-l4-02",
+   "subject": "English",
+   "level": 4,
+   "question": "He suggested ___ earlier to avoid traffic.",
+   "options": [
+    "leaving",
+    "to leave",
+    "leave yesterday",
+    "left"
+   ],
+   "visual": "🚗⏰💡",
+   "explanation": "Suggest + verb-ing."
+  },
+  {
+   "id": "en-l4-03",
+   "subject": "English",
+   "level": 4,
+   "question": "'Inevitably' is closest to ___ .",
+   "options": [
+    "certainly to happen",
+    "possibly",
+    "rarely",
+    "accidentally"
+   ],
+   "visual": "🔮✅⏳",
+   "explanation": "Inevitably means unavoidable, certain to happen."
+  },
+  {
+   "id": "en-l4-04",
+   "subject": "English",
+   "level": 4,
+   "question": "Choose the correct reported speech: 'I will help you tomorrow,' she said.",
+   "options": [
+    "She said she would help me the next day.",
+    "She said she will help me tomorrow yesterday.",
+    "She said she would helped me the next day.",
+    "She said I will help you tomorrow."
+   ],
+   "visual": "🗣️🤝📅",
+   "explanation": "Will becomes would, tomorrow becomes the next day."
+  },
+  {
+   "id": "en-l4-05",
+   "subject": "English",
+   "level": 4,
+   "question": "The experiment failed ___ a lack of funding.",
+   "options": [
+    "due to",
+    "despite",
+    "instead",
+    "unless"
+   ],
+   "visual": "🔬💰❌",
+   "explanation": "Due to + noun phrase shows cause."
+  },
+  {
+   "id": "en-l4-06",
+   "subject": "English",
+   "level": 4,
+   "question": "'Come up with' an idea means ___ .",
+   "options": [
+    "think of",
+    "arrive with",
+    "climb with",
+    "agree with"
+   ],
+   "visual": "💡🧠✨",
+   "explanation": "Come up with means invent or think of."
+  },
+  {
+   "id": "en-l4-07",
+   "subject": "English",
+   "level": 4,
+   "question": "Reading inference: 'The shopkeeper lowered prices, yet customers still stayed away.' The word yet shows ___ .",
+   "options": [
+    "contrast with expectation",
+    "cause",
+    "example",
+    "time order"
+   ],
+   "visual": "🏷️🛍️↔️",
+   "explanation": "Yet introduces an unexpected contrast."
+  },
+  {
+   "id": "en-l4-08",
+   "subject": "English",
+   "level": 4,
+   "question": "Not only ___ late, but he also forgot his books.",
+   "options": [
+    "was he",
+    "he was",
+    "did he was",
+    "he is yesterday"
+   ],
+   "visual": "⏰📚😬",
+   "explanation": "Not only at start requires inversion: was he."
+  },
+  {
+   "id": "en-l4-09",
+   "subject": "English",
+   "level": 4,
+   "question": "She is accustomed ___ up early.",
+   "options": [
+    "to getting",
+    "to get",
+    "get",
+    "getting to"
+   ],
+   "visual": "🌅⏰💪",
+   "explanation": "Be accustomed to + verb-ing."
+  },
+  {
+   "id": "en-l4-10",
+   "subject": "English",
+   "level": 4,
+   "question": "'Ambiguous' means ___ .",
+   "options": [
+    "open to more than one meaning",
+    "very clear",
+    "extremely loud",
+    "completely wrong"
+   ],
+   "visual": "❓🔀💭",
+   "explanation": "Ambiguous means unclear, with multiple meanings."
+  },
+  {
+   "id": "en-l4-11",
+   "subject": "English",
+   "level": 4,
+   "question": "Choose the sentence with correct parallelism.",
+   "options": [
+    "She likes reading, writing and drawing.",
+    "She likes reading, to write and draws.",
+    "She likes read, writing and to draw.",
+    "She likes reading, writes and drawing."
+   ],
+   "visual": "📖✍️🎨",
+   "explanation": "Parallel verb-ing forms: reading, writing, drawing."
+  },
+  {
+   "id": "en-l4-12",
+   "subject": "English",
+   "level": 4,
+   "question": "The medicine should be taken ___ meals.",
+   "options": [
+    "after",
+    "among",
+    "between of",
+    "throughout of"
+   ],
+   "visual": "💊🍽️⏰",
+   "explanation": "After meals is natural and grammatical here."
+  },
+  {
+   "id": "en-l4-13",
+   "subject": "English",
+   "level": 4,
+   "question": "'Run out of' time means ___ .",
+   "options": [
+    "have no time left",
+    "run outside quickly",
+    "waste time running",
+    "finish early"
+   ],
+   "visual": "⏰🏃❌",
+   "explanation": "Run out of means use up completely."
+  },
+  {
+   "id": "en-l4-14",
+   "subject": "English",
+   "level": 4,
+   "question": "Which sentence about the boys' lockers is correct?",
+   "options": [
+    "Each of the boys has a locker.",
+    "Each of the boys have a locker.",
+    "Each of the boy have lockers.",
+    "Each boys has a locker."
+   ],
+   "visual": "👦🗄️✅",
+   "explanation": "Each is singular, so has."
+  },
+  {
+   "id": "en-l4-15",
+   "subject": "English",
+   "level": 4,
+   "question": "Reading: 'Unlike his brother, who loved crowds, Sam preferred quiet corners with a book.' Sam is best described as ___ .",
+   "options": [
+    "introverted",
+    "outgoing",
+    "careless",
+    "competitive"
+   ],
+   "visual": "📖🤫👦",
+   "explanation": "Preferring quiet corners suggests introversion."
+  },
+  {
+   "id": "en-l5-01",
+   "subject": "English",
+   "level": 5,
+   "question": "Were it not for your help, I ___ in serious trouble now.",
+   "options": [
+    "would be",
+    "will be yesterday",
+    "am being",
+    "would have been yesterday only"
+   ],
+   "visual": "🤝💭⚠️",
+   "explanation": "Were it not for... is a conditional about present result: would be."
+  },
+  {
+   "id": "en-l5-02",
+   "subject": "English",
+   "level": 5,
+   "question": "She was accused ___ cheating in the exam.",
+   "options": [
+    "of",
+    "for to",
+    "with of",
+    "about to"
+   ],
+   "visual": "📝⚠️🗣️",
+   "explanation": "Accuse someone of + verb-ing."
+  },
+  {
+   "id": "en-l5-03",
+   "subject": "English",
+   "level": 5,
+   "question": "'Meticulous' is closest in meaning to ___ .",
+   "options": [
+    "extremely careful about details",
+    "very fast",
+    "rather careless",
+    "highly emotional"
+   ],
+   "visual": "🔍📝✅",
+   "explanation": "Meticulous means showing great attention to detail."
+  },
+  {
+   "id": "en-l5-04",
+   "subject": "English",
+   "level": 5,
+   "question": "Choose the correct sentence beginning with 'Little'.",
+   "options": [
+    "Little did we know that the trip would change our lives.",
+    "Little we did know that the trip would change our lives.",
+    "Little did we knew that the trip would change our lives.",
+    "Little did we know that the trip will changed our lives."
+   ],
+   "visual": "✈️💭✨",
+   "explanation": "Little did + subject + base verb know, with inversion."
+  },
+  {
+   "id": "en-l5-05",
+   "subject": "English",
+   "level": 5,
+   "question": "Reading inference: 'He praised the plan in public, but privately warned that its costs had been understated.' His real attitude was ___ .",
+   "options": [
+    "sceptical",
+    "fully confident",
+    "indifferent",
+    "enthusiastic without doubt"
+   ],
+   "visual": "🗣️💰🤔",
+   "explanation": "Private warning about understated costs shows scepticism."
+  },
+  {
+   "id": "en-l5-06",
+   "subject": "English",
+   "level": 5,
+   "question": "'Get over' an illness means ___ .",
+   "options": [
+    "recover from",
+    "climb over",
+    "forget to take",
+    "become worse"
+   ],
+   "visual": "🤒💪🌿",
+   "explanation": "Get over means recover from illness or difficulty."
+  },
+  {
+   "id": "en-l5-07",
+   "subject": "English",
+   "level": 5,
+   "question": "The committee recommended that the rule ___ immediately.",
+   "options": [
+    "be changed",
+    "is changed yesterday",
+    "changes yesterday",
+    "to change"
+   ],
+   "visual": "📜👥⚖️",
+   "explanation": "Recommend that + subject + base verb be changed (subjunctive)."
+  },
+  {
+   "id": "en-l5-08",
+   "subject": "English",
+   "level": 5,
+   "question": "'Reluctantly, she conceded the point.' Conceded means ___ .",
+   "options": [
+    "admitted unwillingly",
+    "denied firmly",
+    "explained clearly",
+    "repeated loudly"
+   ],
+   "visual": "😬✅🗣️",
+   "explanation": "Concede means admit something is true, often unwillingly."
+  },
+  {
+   "id": "en-l5-09",
+   "subject": "English",
+   "level": 5,
+   "question": "Choose the best sentence.",
+   "options": [
+    "Having finished the report, she sent it to her manager.",
+    "Having finish the report, she sent it to her manager.",
+    "Finished the report, she sends it yesterday.",
+    "Having finished the report, it sent her manager."
+   ],
+   "visual": "📄✅📧",
+   "explanation": "Having + past participle shows earlier completed action."
+  },
+  {
+   "id": "en-l5-10",
+   "subject": "English",
+   "level": 5,
+   "question": "He is said ___ abroad when the incident happened.",
+   "options": [
+    "to have been",
+    "to be yesterday",
+    "being to",
+    "have to been"
+   ],
+   "visual": "✈️🗣️⏰",
+   "explanation": "Is said to have been refers to past time."
+  },
+  {
+   "id": "en-l5-11",
+   "subject": "English",
+   "level": 5,
+   "question": "'Put off' the meeting means ___ .",
+   "options": [
+    "postpone it",
+    "cancel it forever",
+    "start it early",
+    "record it"
+   ],
+   "visual": "📅⏳↩️",
+   "explanation": "Put off means postpone."
+  },
+  {
+   "id": "en-l5-12",
+   "subject": "English",
+   "level": 5,
+   "question": "Reading: 'The novel's ending is deliberately open, leaving readers to decide the hero's fate.' Deliberately means ___ .",
+   "options": [
+    "on purpose",
+    "by accident",
+    "very quickly",
+    "with difficulty"
+   ],
+   "visual": "📖💭🎯",
+   "explanation": "Deliberately means intentionally, on purpose."
+  },
+  {
+   "id": "en-l5-13",
+   "subject": "English",
+   "level": 5,
+   "question": "Which sentence is grammatically correct?",
+   "options": [
+    "Scarcely had the concert begun before the lights went out.",
+    "Scarcely the concert had begun before the lights went out.",
+    "Scarcely had the concert began before the lights went out.",
+    "Scarcely did the concert begun before the lights went out."
+   ],
+   "visual": "🎵💡⚡",
+   "explanation": "Scarcely had + subject + past participle begun... before..."
+  },
+  {
+   "id": "en-l5-14",
+   "subject": "English",
+   "level": 5,
+   "question": "If you had told me earlier, I ___ you.",
+   "options": [
+    "could have helped",
+    "can help yesterday",
+    "will helped",
+    "could help tomorrow only"
+   ],
+   "visual": "💭🤝⏰",
+   "explanation": "Third conditional: could have + past participle."
+  },
+  {
+   "id": "en-l5-15",
+   "subject": "English",
+   "level": 5,
+   "question": "'Break the ice' at a party means ___ .",
+   "options": [
+    "help people relax and start talking",
+    "break frozen water",
+    "end the party",
+    "make people argue"
+   ],
+   "visual": "🧊🎉🗣️",
+   "explanation": "Break the ice is an idiom for easing initial social awkwardness."
+  },
+  {
+   "id": "ma-l1-01",
+   "subject": "數學",
+   "level": 1,
+   "question": "48 + 37 = ?",
+   "options": [
+    "85",
+    "75",
+    "86",
+    "95"
+   ],
+   "visual": "🧮➕🔢",
+   "explanation": "48+37=85，個位8+7=15進1，十位4+3+1=8。"
+  },
+  {
+   "id": "ma-l1-02",
+   "subject": "數學",
+   "level": 1,
+   "question": "125 − 68 = ?",
+   "options": [
+    "57",
+    "67",
+    "53",
+    "63"
+   ],
+   "visual": "🧮➖🔢",
+   "explanation": "125−68=57，可用68+57=125驗算。"
+  },
+  {
+   "id": "ma-l1-03",
+   "subject": "數學",
+   "level": 1,
+   "question": "24 × 6 = ?",
+   "options": [
+    "144",
+    "124",
+    "136",
+    "164"
+   ],
+   "visual": "✖🧮🔢",
+   "explanation": "24×6=(20×6)+(4×6)=120+24=144。"
+  },
+  {
+   "id": "ma-l1-04",
+   "subject": "數學",
+   "level": 1,
+   "question": "96 ÷ 8 = ?",
+   "options": [
+    "12",
+    "11",
+    "13",
+    "16"
+   ],
+   "visual": "➗🧮🔢",
+   "explanation": "8×12=96，所以96÷8=12。"
+  },
+  {
+   "id": "ma-l1-05",
+   "subject": "數學",
+   "level": 1,
+   "question": "20的3/4是多少？",
+   "options": [
+    "15",
+    "10",
+    "12",
+    "16"
+   ],
+   "visual": "🍕🔢✂",
+   "explanation": "20÷4×3=15。"
+  },
+  {
+   "id": "ma-l1-06",
+   "subject": "數學",
+   "level": 1,
+   "question": "2.5 + 1.75 = ?",
+   "options": [
+    "4.25",
+    "3.25",
+    "4.15",
+    "4.35"
+   ],
+   "visual": "🔢➕🧮",
+   "explanation": "2.50+1.75=4.25，小數點要對齊。"
+  },
+  {
+   "id": "ma-l1-07",
+   "subject": "數學",
+   "level": 1,
+   "question": "長方形長8 cm、闊5 cm，周界是多少？",
+   "options": [
+    "26 cm",
+    "13 cm",
+    "40 cm",
+    "30 cm"
+   ],
+   "visual": "📐⬜📏",
+   "explanation": "周界=(8+5)×2=26 cm。"
+  },
+  {
+   "id": "ma-l1-08",
+   "subject": "數學",
+   "level": 1,
+   "question": "正方形邊長9 cm，面積是多少？",
+   "options": [
+    "81 cm²",
+    "36 cm²",
+    "18 cm²",
+    "72 cm²"
+   ],
+   "visual": "⬜📏🧮",
+   "explanation": "面積=9×9=81 cm²。"
+  },
+  {
+   "id": "ma-l1-09",
+   "subject": "數學",
+   "level": 1,
+   "question": "1小時20分鐘等於多少分鐘？",
+   "options": [
+    "80分鐘",
+    "70分鐘",
+    "90分鐘",
+    "120分鐘"
+   ],
+   "visual": "⏰🕐⌛",
+   "explanation": "1小時=60分鐘，60+20=80分鐘。"
+  },
+  {
+   "id": "ma-l1-10",
+   "subject": "數學",
+   "level": 1,
+   "question": "有$50，買3件每件$12的文具，應找回多少？",
+   "options": [
+    "$14",
+    "$12",
+    "$16",
+    "$38"
+   ],
+   "visual": "💰🛒✏",
+   "explanation": "3×12=36，50−36=14，所以找回$14。"
+  },
+  {
+   "id": "ma-l1-11",
+   "subject": "數學",
+   "level": 1,
+   "question": "347四捨五入至最接近的十位是多少？",
+   "options": [
+    "350",
+    "340",
+    "345",
+    "400"
+   ],
+   "visual": "🔢🎯🧮",
+   "explanation": "個位是7，要進位，所以347≈350。"
+  },
+  {
+   "id": "ma-l1-12",
+   "subject": "數學",
+   "level": 1,
+   "question": "下列哪個分數最大？",
+   "options": [
+    "3/4",
+    "1/2",
+    "2/5",
+    "3/8"
+   ],
+   "visual": "🍰🔢⚖",
+   "explanation": "3/4=0.75，比1/2=0.5、2/5=0.4、3/8=0.375都大。"
+  },
+  {
+   "id": "ma-l1-13",
+   "subject": "數學",
+   "level": 1,
+   "question": "7.3 − 2.8 = ?",
+   "options": [
+    "4.5",
+    "4.1",
+    "5.5",
+    "4.9"
+   ],
+   "visual": "🔢➖🧮",
+   "explanation": "7.3−2.8=4.5。"
+  },
+  {
+   "id": "ma-l1-14",
+   "subject": "數學",
+   "level": 1,
+   "question": "數列3, 6, 12, 24, … 下一個數是多少？",
+   "options": [
+    "48",
+    "30",
+    "36",
+    "42"
+   ],
+   "visual": "🔢➡🧮",
+   "explanation": "每個數乘2：24×2=48。"
+  },
+  {
+   "id": "ma-l1-15",
+   "subject": "數學",
+   "level": 1,
+   "question": "一個直角是多少度？",
+   "options": [
+    "90°",
+    "45°",
+    "180°",
+    "360°"
+   ],
+   "visual": "📐🔺📏",
+   "explanation": "直角等於90°，例如正方形的角。"
+  },
+  {
+   "id": "ma-l2-01",
+   "subject": "數學",
+   "level": 2,
+   "question": "2/3 + 1/6 = ?",
+   "options": [
+    "5/6",
+    "3/9",
+    "1/2",
+    "7/6"
+   ],
+   "visual": "🍕➕🔢",
+   "explanation": "2/3=4/6，4/6+1/6=5/6。"
+  },
+  {
+   "id": "ma-l2-02",
+   "subject": "數學",
+   "level": 2,
+   "question": "45的3/5是多少？",
+   "options": [
+    "27",
+    "15",
+    "25",
+    "30"
+   ],
+   "visual": "🍎🔢✂",
+   "explanation": "45÷5×3=27。"
+  },
+  {
+   "id": "ma-l2-03",
+   "subject": "數學",
+   "level": 2,
+   "question": "1.2 × 3 = ?",
+   "options": [
+    "3.6",
+    "3.06",
+    "36",
+    "0.36"
+   ],
+   "visual": "🔢✖🧮",
+   "explanation": "12×3=36，再放回一位小數，得3.6。"
+  },
+  {
+   "id": "ma-l2-04",
+   "subject": "數學",
+   "level": 2,
+   "question": "150的20%是多少？",
+   "options": [
+    "30",
+    "20",
+    "25",
+    "45"
+   ],
+   "visual": "💯🔢🧮",
+   "explanation": "150×20/100=30。"
+  },
+  {
+   "id": "ma-l2-05",
+   "subject": "數學",
+   "level": 2,
+   "question": "三角形底10 cm、高6 cm，面積是多少？",
+   "options": [
+    "30 cm²",
+    "60 cm²",
+    "16 cm²",
+    "36 cm²"
+   ],
+   "visual": "🔺📏🧮",
+   "explanation": "面積=10×6÷2=30 cm²。"
+  },
+  {
+   "id": "ma-l2-06",
+   "subject": "數學",
+   "level": 2,
+   "question": "圓半徑7 cm，取π=3.14，周界是多少？",
+   "options": [
+    "43.96 cm",
+    "21.98 cm",
+    "153.86 cm",
+    "87.92 cm"
+   ],
+   "visual": "⭕📏🧮",
+   "explanation": "周界=2×3.14×7=43.96 cm。"
+  },
+  {
+   "id": "ma-l2-07",
+   "subject": "數學",
+   "level": 2,
+   "question": "1 1/2 + 2 1/4 = ?",
+   "options": [
+    "3 3/4",
+    "3 1/4",
+    "3 2/6",
+    "4 3/4"
+   ],
+   "visual": "🍰➕🔢",
+   "explanation": "整數1+2=3，分數1/2+1/4=3/4，合共3 3/4。"
+  },
+  {
+   "id": "ma-l2-08",
+   "subject": "數學",
+   "level": 2,
+   "question": "0.75化為百分數是多少？",
+   "options": [
+    "75%",
+    "7.5%",
+    "0.75%",
+    "750%"
+   ],
+   "visual": "💯🔢🔄",
+   "explanation": "0.75×100%=75%。"
+  },
+  {
+   "id": "ma-l2-09",
+   "subject": "數學",
+   "level": 2,
+   "question": "6和8的最小公倍數是多少？",
+   "options": [
+    "24",
+    "12",
+    "14",
+    "48"
+   ],
+   "visual": "🔢🧮🎯",
+   "explanation": "6的倍數：6,12,18,24；8的倍數：8,16,24，最小公倍數是24。"
+  },
+  {
+   "id": "ma-l2-10",
+   "subject": "數學",
+   "level": 2,
+   "question": "18和24的最大公因數是多少？",
+   "options": [
+    "6",
+    "3",
+    "9",
+    "12"
+   ],
+   "visual": "🔢🧮🔍",
+   "explanation": "18=2×3×3，24=2×2×2×3，最大公因數=2×3=6。"
+  },
+  {
+   "id": "ma-l2-11",
+   "subject": "數學",
+   "level": 2,
+   "question": "12、15、18的平均數是多少？",
+   "options": [
+    "15",
+    "14",
+    "16",
+    "45"
+   ],
+   "visual": "📊🔢🧮",
+   "explanation": "(12+15+18)÷3=45÷3=15。"
+  },
+  {
+   "id": "ma-l2-12",
+   "subject": "數學",
+   "level": 2,
+   "question": "長方體長4 cm、闊3 cm、高2 cm，體積是多少？",
+   "options": [
+    "24 cm³",
+    "9 cm³",
+    "12 cm³",
+    "26 cm³"
+   ],
+   "visual": "📦📏🧮",
+   "explanation": "體積=4×3×2=24 cm³。"
+  },
+  {
+   "id": "ma-l2-13",
+   "subject": "數學",
+   "level": 2,
+   "question": "汽車2小時行60 km，平均速率是多少？",
+   "options": [
+    "30 km/h",
+    "20 km/h",
+    "40 km/h",
+    "120 km/h"
+   ],
+   "visual": "🚗🛣⏰",
+   "explanation": "速率=60÷2=30 km/h。"
+  },
+  {
+   "id": "ma-l2-14",
+   "subject": "數學",
+   "level": 2,
+   "question": "把12 : 18化為最簡整數比。",
+   "options": [
+    "2 : 3",
+    "3 : 2",
+    "6 : 9",
+    "4 : 6"
+   ],
+   "visual": "⚖🔢🧮",
+   "explanation": "兩邊同除以6：12÷6=2，18÷6=3，所以是2:3。"
+  },
+  {
+   "id": "ma-l2-15",
+   "subject": "數學",
+   "level": 2,
+   "question": "一件貨品原價$200，八折後售價是多少？",
+   "options": [
+    "$160",
+    "$180",
+    "$20",
+    "$220"
+   ],
+   "visual": "🏷💰🛒",
+   "explanation": "八折即原價80%：200×80%=160，所以售$160。"
+  },
+  {
+   "id": "ma-l3-01",
+   "subject": "數學",
+   "level": 3,
+   "question": "$240按3 : 5分給甲、乙，乙得多少？",
+   "options": [
+    "$150",
+    "$90",
+    "$120",
+    "$160"
+   ],
+   "visual": "💰⚖👥",
+   "explanation": "總份數3+5=8，每份240÷8=30，乙得5×30=$150。"
+  },
+  {
+   "id": "ma-l3-02",
+   "subject": "數學",
+   "level": 3,
+   "question": "汽車2.5小時行150 km，平均速率是多少？",
+   "options": [
+    "60 km/h",
+    "50 km/h",
+    "55 km/h",
+    "75 km/h"
+   ],
+   "visual": "🚗⏰🛣",
+   "explanation": "速率=150÷2.5=60 km/h。"
+  },
+  {
+   "id": "ma-l3-03",
+   "subject": "數學",
+   "level": 3,
+   "question": "圓柱體底半徑3 cm、高10 cm，取π=3.14，體積是多少？",
+   "options": [
+    "282.6 cm³",
+    "94.2 cm³",
+    "188.4 cm³",
+    "314 cm³"
+   ],
+   "visual": "🥫📏🧮",
+   "explanation": "體積=3.14×3²×10=3.14×90=282.6 cm³。"
+  },
+  {
+   "id": "ma-l3-04",
+   "subject": "數學",
+   "level": 3,
+   "question": "解方程：x + 7 = 19",
+   "options": [
+    "x = 12",
+    "x = 11",
+    "x = 26",
+    "x = 13"
+   ],
+   "visual": "🔤🧮🎯",
+   "explanation": "x=19−7=12。"
+  },
+  {
+   "id": "ma-l3-05",
+   "subject": "數學",
+   "level": 3,
+   "question": "解方程：3x = 45",
+   "options": [
+    "x = 15",
+    "x = 12",
+    "x = 42",
+    "x = 135"
+   ],
+   "visual": "🔤✖🧮",
+   "explanation": "x=45÷3=15。"
+  },
+  {
+   "id": "ma-l3-06",
+   "subject": "數學",
+   "level": 3,
+   "question": "價格由$80升至$100，增幅百分率是多少？",
+   "options": [
+    "25%",
+    "20%",
+    "15%",
+    "125%"
+   ],
+   "visual": "📈💰💯",
+   "explanation": "增加20，20÷80×100%=25%。"
+  },
+  {
+   "id": "ma-l3-07",
+   "subject": "數學",
+   "level": 3,
+   "question": "梯形上底6 cm、下底10 cm、高4 cm，面積是多少？",
+   "options": [
+    "32 cm²",
+    "40 cm²",
+    "64 cm²",
+    "20 cm²"
+   ],
+   "visual": "📐⬜📏",
+   "explanation": "面積=(6+10)×4÷2=32 cm²。"
+  },
+  {
+   "id": "ma-l3-08",
+   "subject": "數學",
+   "level": 3,
+   "question": "3/4 ÷ 1/2 = ?",
+   "options": [
+    "3/2",
+    "3/8",
+    "2/3",
+    "1/4"
+   ],
+   "visual": "🍕➗🔢",
+   "explanation": "3/4÷1/2=3/4×2=6/4=3/2。"
+  },
+  {
+   "id": "ma-l3-09",
+   "subject": "數學",
+   "level": 3,
+   "question": "4.8 ÷ 0.6 = ?",
+   "options": [
+    "8",
+    "0.8",
+    "6",
+    "80"
+   ],
+   "visual": "🔢➗🧮",
+   "explanation": "4.8÷0.6=48÷6=8。"
+  },
+  {
+   "id": "ma-l3-10",
+   "subject": "數學",
+   "level": 3,
+   "question": "地圖比例尺1 : 5000，地圖上3 cm代表實際多少？",
+   "options": [
+    "150 m",
+    "15 m",
+    "1500 m",
+    "50 m"
+   ],
+   "visual": "🗺📏🧭",
+   "explanation": "3×5000=15000 cm=150 m。"
+  },
+  {
+   "id": "ma-l3-11",
+   "subject": "數學",
+   "level": 3,
+   "question": "袋中有3個紅球、7個藍球，隨機抽一個，抽中紅球的概率是多少？",
+   "options": [
+    "3/10",
+    "3/7",
+    "7/10",
+    "1/3"
+   ],
+   "visual": "🔴🔵🎲",
+   "explanation": "總數10個，紅球3個，概率=3/10。"
+  },
+  {
+   "id": "ma-l3-12",
+   "subject": "數學",
+   "level": 3,
+   "question": "三角形兩角是50°和60°，第三角是多少？",
+   "options": [
+    "70°",
+    "60°",
+    "80°",
+    "110°"
+   ],
+   "visual": "🔺📐📏",
+   "explanation": "180−50−60=70°。"
+  },
+  {
+   "id": "ma-l3-13",
+   "subject": "數學",
+   "level": 3,
+   "question": "2.5 kg等於多少g？",
+   "options": [
+    "2500 g",
+    "250 g",
+    "25 g",
+    "2050 g"
+   ],
+   "visual": "⚖🍎🧮",
+   "explanation": "1 kg=1000 g，2.5×1000=2500 g。"
+  },
+  {
+   "id": "ma-l3-14",
+   "subject": "數學",
+   "level": 3,
+   "question": "本金$1000，年利率5%，單利息2年後利息是多少？",
+   "options": [
+    "$100",
+    "$50",
+    "$105",
+    "$200"
+   ],
+   "visual": "🏦💰📈",
+   "explanation": "利息=1000×5%×2=$100。"
+  },
+  {
+   "id": "ma-l3-15",
+   "subject": "數學",
+   "level": 3,
+   "question": "數列5, 9, 13, 17, … 第10項是多少？",
+   "options": [
+    "41",
+    "37",
+    "45",
+    "50"
+   ],
+   "visual": "🔢➡🧮",
+   "explanation": "每項加4，第10項=5+9×4=41。"
+  },
+  {
+   "id": "ma-l4-01",
+   "subject": "數學",
+   "level": 4,
+   "question": "−3 + 7 = ?",
+   "options": [
+    "4",
+    "−4",
+    "10",
+    "−10"
+   ],
+   "visual": "🌡🔢➕",
+   "explanation": "由−3向右移7格，到達4。"
+  },
+  {
+   "id": "ma-l4-02",
+   "subject": "數學",
+   "level": 4,
+   "question": "−5 − (−2) = ?",
+   "options": [
+    "−3",
+    "−7",
+    "3",
+    "7"
+   ],
+   "visual": "🌡🔢➖",
+   "explanation": "−5−(−2)=−5+2=−3。"
+  },
+  {
+   "id": "ma-l4-03",
+   "subject": "數學",
+   "level": 4,
+   "question": "解方程：2x + 3 = 17",
+   "options": [
+    "x = 7",
+    "x = 6",
+    "x = 8",
+    "x = 10"
+   ],
+   "visual": "🔤🧮🎯",
+   "explanation": "2x=14，x=7。"
+  },
+  {
+   "id": "ma-l4-04",
+   "subject": "數學",
+   "level": 4,
+   "question": "展開3(x − 4)。",
+   "options": [
+    "3x − 12",
+    "3x − 4",
+    "x − 12",
+    "3x + 12"
+   ],
+   "visual": "🔤✖🧮",
+   "explanation": "3×x−3×4=3x−12。"
+  },
+  {
+   "id": "ma-l4-05",
+   "subject": "數學",
+   "level": 4,
+   "question": "擲一粒公平骰子，擲出偶數的概率是多少？",
+   "options": [
+    "1/2",
+    "1/3",
+    "2/3",
+    "1/6"
+   ],
+   "visual": "🎲🔢🎯",
+   "explanation": "偶數有2、4、6共3個，概率=3/6=1/2。"
+  },
+  {
+   "id": "ma-l4-06",
+   "subject": "數學",
+   "level": 4,
+   "question": "一條直線上的角中，一個是65°，相鄰的角是多少？",
+   "options": [
+    "115°",
+    "25°",
+    "125°",
+    "295°"
+   ],
+   "visual": "📐📏➖",
+   "explanation": "直線上的角總和180°，180−65=115°。"
+  },
+  {
+   "id": "ma-l4-07",
+   "subject": "數學",
+   "level": 4,
+   "question": "點(2, −3)位於哪個象限？",
+   "options": [
+    "第四象限",
+    "第一象限",
+    "第二象限",
+    "第三象限"
+   ],
+   "visual": "📍🧭📐",
+   "explanation": "x為正、y為負，位於第四象限。"
+  },
+  {
+   "id": "ma-l4-08",
+   "subject": "數學",
+   "level": 4,
+   "question": "(−3) × 4 = ?",
+   "options": [
+    "−12",
+    "12",
+    "−7",
+    "7"
+   ],
+   "visual": "🔢✖🌡",
+   "explanation": "負數乘正數得負數：3×4=12，所以是−12。"
+  },
+  {
+   "id": "ma-l4-09",
+   "subject": "數學",
+   "level": 4,
+   "question": "化簡5a + 2a − 3a。",
+   "options": [
+    "4a",
+    "10a",
+    "4",
+    "a"
+   ],
+   "visual": "🔤➕🧮",
+   "explanation": "同類項相加減：(5+2−3)a=4a。"
+  },
+  {
+   "id": "ma-l4-10",
+   "subject": "數學",
+   "level": 4,
+   "question": "解方程：x/4 − 1 = 5",
+   "options": [
+    "x = 24",
+    "x = 16",
+    "x = 20",
+    "x = 6"
+   ],
+   "visual": "🔤➗🧮",
+   "explanation": "x/4=6，x=24。"
+  },
+  {
+   "id": "ma-l4-11",
+   "subject": "數學",
+   "level": 4,
+   "question": "三角形一個外角等於兩個不相鄰內角40°和70°之和，該外角是多少？",
+   "options": [
+    "110°",
+    "70°",
+    "90°",
+    "140°"
+   ],
+   "visual": "🔺📐📏",
+   "explanation": "外角=40+70=110°。"
+  },
+  {
+   "id": "ma-l4-12",
+   "subject": "數學",
+   "level": 4,
+   "question": "$100先加10%，再減10%，最後是多少？",
+   "options": [
+    "$99",
+    "$100",
+    "$101",
+    "$90"
+   ],
+   "visual": "💰📈📉",
+   "explanation": "100×1.1=110，110×0.9=99，所以是$99。"
+  },
+  {
+   "id": "ma-l4-13",
+   "subject": "數學",
+   "level": 4,
+   "question": "若a : b = 2 : 3，且a = 10，則b是多少？",
+   "options": [
+    "15",
+    "12",
+    "20",
+    "30"
+   ],
+   "visual": "⚖🔤🧮",
+   "explanation": "a由2變10即乘5，b=3×5=15。"
+  },
+  {
+   "id": "ma-l4-14",
+   "subject": "數學",
+   "level": 4,
+   "question": "直角三角形兩直角邊是6 cm和8 cm，斜邊長多少？",
+   "options": [
+    "10 cm",
+    "14 cm",
+    "12 cm",
+    "9 cm"
+   ],
+   "visual": "🔺📐📏",
+   "explanation": "斜邊=√(6²+8²)=√100=10 cm。"
+  },
+  {
+   "id": "ma-l4-15",
+   "subject": "數學",
+   "level": 4,
+   "question": "數據3, 5, 7, 9, 11的中位數是多少？",
+   "options": [
+    "7",
+    "5",
+    "9",
+    "35"
+   ],
+   "visual": "📊🔢🎯",
+   "explanation": "排列後中間的數是7。"
+  },
+  {
+   "id": "ma-l5-01",
+   "subject": "數學",
+   "level": 5,
+   "question": "若x + y = 20，x − y = 4，則x是多少？",
+   "options": [
+    "12",
+    "8",
+    "10",
+    "16"
+   ],
+   "visual": "🔤🧮🎯",
+   "explanation": "兩式相加：2x=24，x=12。"
+  },
+  {
+   "id": "ma-l5-02",
+   "subject": "數學",
+   "level": 5,
+   "question": "數列2, 6, 12, 20, … 下一個數是多少？",
+   "options": [
+    "30",
+    "28",
+    "32",
+    "26"
+   ],
+   "visual": "🔢➡🧠",
+   "explanation": "差依次是4、6、8，下一個差是10，20+10=30。"
+  },
+  {
+   "id": "ma-l5-03",
+   "subject": "數學",
+   "level": 5,
+   "question": "$1000以年利率10%複利息計算，2年後本利和是多少？",
+   "options": [
+    "$1210",
+    "$1200",
+    "$1100",
+    "$1220"
+   ],
+   "visual": "🏦📈💰",
+   "explanation": "1000×1.1²=1000×1.21=$1210。"
+  },
+  {
+   "id": "ma-l5-04",
+   "subject": "數學",
+   "level": 5,
+   "question": "兩條平行線被截線所截，一對同旁內角其中一個是110°，另一個是多少？",
+   "options": [
+    "70°",
+    "110°",
+    "90°",
+    "80°"
+   ],
+   "visual": "📐➖📏",
+   "explanation": "同旁內角互補：180−110=70°。"
+  },
+  {
+   "id": "ma-l5-05",
+   "subject": "數學",
+   "level": 5,
+   "question": "因式分解x² + 5x + 6。",
+   "options": [
+    "(x + 2)(x + 3)",
+    "(x + 1)(x + 6)",
+    "(x − 2)(x − 3)",
+    "(x + 5)(x + 1)"
+   ],
+   "visual": "🔤🧮🧠",
+   "explanation": "2+3=5、2×3=6，所以=(x+2)(x+3)。"
+  },
+  {
+   "id": "ma-l5-06",
+   "subject": "數學",
+   "level": 5,
+   "question": "解方程：2(x − 3) = x + 7",
+   "options": [
+    "x = 13",
+    "x = 4",
+    "x = 10",
+    "x = 1"
+   ],
+   "visual": "🔤🧮🎯",
+   "explanation": "2x−6=x+7，x=13。"
+  },
+  {
+   "id": "ma-l5-07",
+   "subject": "數學",
+   "level": 5,
+   "question": "同時擲兩枚公平硬幣，兩枚都是正面的概率是多少？",
+   "options": [
+    "1/4",
+    "1/2",
+    "1/3",
+    "3/4"
+   ],
+   "visual": "🪙🪙🎲",
+   "explanation": "共有4個等可能結果，只有1個是雙正面，概率=1/4。"
+  },
+  {
+   "id": "ma-l5-08",
+   "subject": "數學",
+   "level": 5,
+   "question": "一列火車長200 m，以20 m/s通過一條600 m長的隧道，由車頭入隧道至車尾離開需時多少？",
+   "options": [
+    "40秒",
+    "30秒",
+    "20秒",
+    "50秒"
+   ],
+   "visual": "🚆🚇⏰",
+   "explanation": "總距離=600+200=800 m，時間=800÷20=40秒。"
+  },
+  {
+   "id": "ma-l5-09",
+   "subject": "數學",
+   "level": 5,
+   "question": "一件貨品七五折後售$240，原價是多少？",
+   "options": [
+    "$320",
+    "$300",
+    "$180",
+    "$315"
+   ],
+   "visual": "🏷💰🧠",
+   "explanation": "原價×75%=240，原價=240÷0.75=$320。"
+  },
+  {
+   "id": "ma-l5-10",
+   "subject": "數學",
+   "level": 5,
+   "question": "甲、乙混合果汁比例是2 : 3，要製500 mL，乙需多少？",
+   "options": [
+    "300 mL",
+    "200 mL",
+    "250 mL",
+    "150 mL"
+   ],
+   "visual": "🧃⚖🥤",
+   "explanation": "總5份，每份100 mL，乙佔3份=300 mL。"
+  },
+  {
+   "id": "ma-l5-11",
+   "subject": "數學",
+   "level": 5,
+   "question": "正方體邊長5 cm，表面面積是多少？",
+   "options": [
+    "150 cm²",
+    "125 cm²",
+    "100 cm²",
+    "75 cm²"
+   ],
+   "visual": "🧊📏🧮",
+   "explanation": "每面25 cm²，6面共6×25=150 cm²。"
+  },
+  {
+   "id": "ma-l5-12",
+   "subject": "數學",
+   "level": 5,
+   "question": "五邊形內角和是多少？",
+   "options": [
+    "540°",
+    "360°",
+    "450°",
+    "720°"
+   ],
+   "visual": "⬟📐📏",
+   "explanation": "內角和=(5−2)×180=540°。"
+  },
+  {
+   "id": "ma-l5-13",
+   "subject": "數學",
+   "level": 5,
+   "question": "直線通過(0, 2)和(2, 6)，它的斜率是多少？",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "visual": "📈📍📐",
+   "explanation": "斜率=(6−2)÷(2−0)=2。"
+  },
+  {
+   "id": "ma-l5-14",
+   "subject": "數學",
+   "level": 5,
+   "question": "解不等式：3x < 18",
+   "options": [
+    "x < 6",
+    "x > 6",
+    "x < 15",
+    "x < 54"
+   ],
+   "visual": "🔤⚖🧮",
+   "explanation": "兩邊除以3：x<6。"
+  },
+  {
+   "id": "ma-l5-15",
+   "subject": "數學",
+   "level": 5,
+   "question": "甲單獨做一項工作需6小時，乙需3小時，兩人合作需時多少？",
+   "options": [
+    "2小時",
+    "4.5小時",
+    "3小時",
+    "1.5小時"
+   ],
+   "visual": "👷🛠⏰",
+   "explanation": "每小時完成1/6+1/3=1/2，所以需2小時。"
+  },
+  {
+   "id": "gs-l1-01",
+   "subject": "常識",
+   "level": 1,
+   "question": "香港特別行政區區旗上的花是什麼？",
+   "options": [
+    "洋紫荊",
+    "牡丹",
+    "蓮花",
+    "梅花"
+   ],
+   "visual": "🇭🇰🌸🏳",
+   "explanation": "香港區旗圖案是五星花蕊的洋紫荊。"
+  },
+  {
+   "id": "gs-l1-02",
+   "subject": "常識",
+   "level": 1,
+   "question": "分隔香港島和九龍半島的海港叫什麼？",
+   "options": [
+    "維多利亞港",
+    "吐露港",
+    "大鵬灣",
+    "后海灣"
+   ],
+   "visual": "🌊🚢🌆",
+   "explanation": "維多利亞港位於香港島與九龍半島之間。"
+  },
+  {
+   "id": "gs-l1-03",
+   "subject": "常識",
+   "level": 1,
+   "question": "在香港乘搭地鐵，主要用哪種交通卡付款？",
+   "options": [
+    "八達通",
+    "回鄉證",
+    "圖書證",
+    "學生證"
+   ],
+   "visual": "🚇💳🇭🇰",
+   "explanation": "八達通可用於地鐵、巴士等交通工具。"
+  },
+  {
+   "id": "gs-l1-04",
+   "subject": "常識",
+   "level": 1,
+   "question": "水在標準大氣壓下沸騰的溫度約是多少？",
+   "options": [
+    "100°C",
+    "0°C",
+    "50°C",
+    "80°C"
+   ],
+   "visual": "💧🔥🌡",
+   "explanation": "水在標準大氣壓下約100°C沸騰。"
+  },
+  {
+   "id": "gs-l1-05",
+   "subject": "常識",
+   "level": 1,
+   "question": "植物進行光合作用需要什麼？",
+   "options": [
+    "陽光",
+    "月光",
+    "風聲",
+    "沙粒"
+   ],
+   "visual": "🌱☀🍃",
+   "explanation": "植物利用陽光、水和二氧化碳進行光合作用。"
+  },
+  {
+   "id": "gs-l1-06",
+   "subject": "常識",
+   "level": 1,
+   "question": "人體哪個器官負責泵送血液？",
+   "options": [
+    "心臟",
+    "肺",
+    "胃",
+    "肝"
+   ],
+   "visual": "❤🩸👤",
+   "explanation": "心臟收縮，把血液泵送到全身。"
+  },
+  {
+   "id": "gs-l1-07",
+   "subject": "常識",
+   "level": 1,
+   "question": "地球圍繞哪個天體運行？",
+   "options": [
+    "太陽",
+    "月球",
+    "火星",
+    "北極星"
+   ],
+   "visual": "🌍☀🔭",
+   "explanation": "地球圍繞太陽公轉，約一年一周。"
+  },
+  {
+   "id": "gs-l1-08",
+   "subject": "常識",
+   "level": 1,
+   "question": "下列哪樣物品可以回收再造紙？",
+   "options": [
+    "舊報紙",
+    "碎玻璃樽蓋",
+    "用過的紙巾",
+    "電池"
+   ],
+   "visual": "♻📰🌳",
+   "explanation": "舊報紙可回收再造紙，減少砍伐樹木。"
+  },
+  {
+   "id": "gs-l1-09",
+   "subject": "常識",
+   "level": 1,
+   "question": "行人過路時，交通燈顯示紅色人像，應該怎樣做？",
+   "options": [
+    "停下等候",
+    "立即跑過",
+    "慢慢行過",
+    "閉眼行過"
+   ],
+   "visual": "🚦🚶🛑",
+   "explanation": "紅色人像表示不可橫過馬路，要停下等候。"
+  },
+  {
+   "id": "gs-l1-10",
+   "subject": "常識",
+   "level": 1,
+   "question": "香港使用的貨幣是什麼？",
+   "options": [
+    "港元",
+    "人民幣",
+    "日圓",
+    "美元"
+   ],
+   "visual": "💵🇭🇰💰",
+   "explanation": "香港法定貨幣是港元。"
+  },
+  {
+   "id": "gs-l1-11",
+   "subject": "常識",
+   "level": 1,
+   "question": "地球上最大的海洋是哪一個？",
+   "options": [
+    "太平洋",
+    "大西洋",
+    "印度洋",
+    "北冰洋"
+   ],
+   "visual": "🌊🌍🗺",
+   "explanation": "太平洋是地球上最大的海洋。"
+  },
+  {
+   "id": "gs-l1-12",
+   "subject": "常識",
+   "level": 1,
+   "question": "下列哪種動物是哺乳類？",
+   "options": [
+    "海豚",
+    "鯊魚",
+    "企鵝",
+    "海龜"
+   ],
+   "visual": "🐬🌊🐾",
+   "explanation": "海豚用肺呼吸、胎生並哺乳，屬於哺乳類。"
+  },
+  {
+   "id": "gs-l1-13",
+   "subject": "常識",
+   "level": 1,
+   "question": "磁鐵最容易吸引下列哪種物品？",
+   "options": [
+    "鐵釘",
+    "木尺",
+    "膠擦",
+    "紙張"
+   ],
+   "visual": "🧲🔩🧪",
+   "explanation": "磁鐵能吸引鐵、鈷、鎳等磁性物質。"
+  },
+  {
+   "id": "gs-l1-14",
+   "subject": "常識",
+   "level": 1,
+   "question": "香港最高的山峰是哪一座？",
+   "options": [
+    "大帽山",
+    "太平山",
+    "獅子山",
+    "鳳凰山"
+   ],
+   "visual": "⛰🇭🇰🥾",
+   "explanation": "大帽山高957米，是香港最高峰。"
+  },
+  {
+   "id": "gs-l1-15",
+   "subject": "常識",
+   "level": 1,
+   "question": "我們呼吸時主要吸入空氣中的哪種氣體？",
+   "options": [
+    "氧氣",
+    "二氧化碳",
+    "氮氣",
+    "氦氣"
+   ],
+   "visual": "🫁🌬👤",
+   "explanation": "人體呼吸需要氧氣進行細胞呼吸。"
+  },
+  {
+   "id": "gs-l2-01",
+   "subject": "常識",
+   "level": 2,
+   "question": "光合作用釋放出哪種氣體？",
+   "options": [
+    "氧氣",
+    "二氧化碳",
+    "氮氣",
+    "氫氣"
+   ],
+   "visual": "🌿☀🫧",
+   "explanation": "植物光合作用吸收二氧化碳，釋放氧氣。"
+  },
+  {
+   "id": "gs-l2-02",
+   "subject": "常識",
+   "level": 2,
+   "question": "香港共有多少個行政區？",
+   "options": [
+    "18個",
+    "10個",
+    "15個",
+    "20個"
+   ],
+   "visual": "🇭🇰🗺🏙",
+   "explanation": "香港分為18個行政區。"
+  },
+  {
+   "id": "gs-l2-03",
+   "subject": "常識",
+   "level": 2,
+   "question": "《基本法》是香港的什麼文件？",
+   "options": [
+    "憲制性文件",
+    "交通守則",
+    "學校校規",
+    "天氣報告"
+   ],
+   "visual": "📜🇭🇰⚖",
+   "explanation": "《基本法》是香港特別行政區的憲制性文件。"
+  },
+  {
+   "id": "gs-l2-04",
+   "subject": "常識",
+   "level": 2,
+   "question": "蘋果從樹上掉下來，主要是受什麼力影響？",
+   "options": [
+    "地心吸力",
+    "磁力",
+    "摩擦力",
+    "浮力"
+   ],
+   "visual": "🍎🌳⬇",
+   "explanation": "地心吸力把物體拉向地球中心。"
+  },
+  {
+   "id": "gs-l2-05",
+   "subject": "常識",
+   "level": 2,
+   "question": "水受熱變成水蒸氣，這個過程叫什麼？",
+   "options": [
+    "蒸發",
+    "凝結",
+    "凝固",
+    "沉澱"
+   ],
+   "visual": "💧☀☁",
+   "explanation": "液態水變成氣態水蒸氣叫蒸發。"
+  },
+  {
+   "id": "gs-l2-06",
+   "subject": "常識",
+   "level": 2,
+   "question": "食物鏈中，植物通常扮演什麼角色？",
+   "options": [
+    "生產者",
+    "消費者",
+    "分解者",
+    "獵食者"
+   ],
+   "visual": "🌱🐛🐦",
+   "explanation": "植物能製造食物，是食物鏈的生產者。"
+  },
+  {
+   "id": "gs-l2-07",
+   "subject": "常識",
+   "level": 2,
+   "question": "香港國際機場位於哪個島上？",
+   "options": [
+    "赤鱲角",
+    "大嶼山梅窩",
+    "長洲",
+    "南丫島"
+   ],
+   "visual": "✈🇭🇰🛫",
+   "explanation": "香港國際機場位於赤鱲角。"
+  },
+  {
+   "id": "gs-l2-08",
+   "subject": "常識",
+   "level": 2,
+   "question": "香港天文台發出八號風球，表示什麼？",
+   "options": [
+    "烈風或暴風影響香港",
+    "天氣晴朗",
+    "將會下雪",
+    "空氣污染嚴重"
+   ],
+   "visual": "🌀🌧🇭🇰",
+   "explanation": "八號熱帶氣旋警告信號表示烈風或暴風影響香港。"
+  },
+  {
+   "id": "gs-l2-09",
+   "subject": "常識",
+   "level": 2,
+   "question": "下列哪種物料是良好的導電體？",
+   "options": [
+    "銅",
+    "塑膠",
+    "橡膠",
+    "木材"
+   ],
+   "visual": "🔌⚡🧪",
+   "explanation": "銅導電性能好，常用作電線材料。"
+  },
+  {
+   "id": "gs-l2-10",
+   "subject": "常識",
+   "level": 2,
+   "question": "成年人全身大約有多少塊骨頭？",
+   "options": [
+    "206塊",
+    "106塊",
+    "306塊",
+    "86塊"
+   ],
+   "visual": "🦴👤🔬",
+   "explanation": "成年人一般有206塊骨頭。"
+  },
+  {
+   "id": "gs-l2-11",
+   "subject": "常識",
+   "level": 2,
+   "question": "太陽系中最大的行星是哪一顆？",
+   "options": [
+    "木星",
+    "土星",
+    "地球",
+    "火星"
+   ],
+   "visual": "🪐🔭☀",
+   "explanation": "木星是太陽系中最大的行星。"
+  },
+  {
+   "id": "gs-l2-12",
+   "subject": "常識",
+   "level": 2,
+   "question": "水蒸氣遇冷變成小水滴，這個過程叫什麼？",
+   "options": [
+    "凝結",
+    "蒸發",
+    "沸騰",
+    "熔化"
+   ],
+   "visual": "☁💧🌡",
+   "explanation": "氣態水遇冷變回液態叫凝結。"
+  },
+  {
+   "id": "gs-l2-13",
+   "subject": "常識",
+   "level": 2,
+   "question": "香港面積最大的島嶼是哪一個？",
+   "options": [
+    "大嶼山",
+    "香港島",
+    "長洲",
+    "南丫島"
+   ],
+   "visual": "🏝🇭🇰🗺",
+   "explanation": "大嶼山是香港面積最大的島嶼。"
+  },
+  {
+   "id": "gs-l2-14",
+   "subject": "常識",
+   "level": 2,
+   "question": "指南針的指針通常指向哪個方向？",
+   "options": [
+    "北方",
+    "南方",
+    "東方",
+    "西方"
+   ],
+   "visual": "🧭🧲🗺",
+   "explanation": "指南針磁針指向地球磁場的北方。"
+  },
+  {
+   "id": "gs-l2-15",
+   "subject": "常識",
+   "level": 2,
+   "question": "只吃植物的動物稱為什麼？",
+   "options": [
+    "草食性動物",
+    "肉食性動物",
+    "雜食性動物",
+    "寄生動物"
+   ],
+   "visual": "🐰🥕🌿",
+   "explanation": "以植物為食的動物是草食性動物。"
+  },
+  {
+   "id": "gs-l3-01",
+   "subject": "常識",
+   "level": 3,
+   "question": "香港在哪一年回歸祖國？",
+   "options": [
+    "1997年",
+    "1984年",
+    "1999年",
+    "2000年"
+   ],
+   "visual": "🇭🇰📜🎉",
+   "explanation": "香港於1997年7月1日回歸祖國。"
+  },
+  {
+   "id": "gs-l3-02",
+   "subject": "常識",
+   "level": 3,
+   "question": "「一國兩制」中，香港保持哪種制度？",
+   "options": [
+    "資本主義制度",
+    "封建制度",
+    "奴隸制度",
+    "計劃經濟制度"
+   ],
+   "visual": "🇭🇰⚖📜",
+   "explanation": "香港回歸後保持原有的資本主義制度和生活方式。"
+  },
+  {
+   "id": "gs-l3-03",
+   "subject": "常識",
+   "level": 3,
+   "question": "下列哪種氣體是主要的溫室氣體？",
+   "options": [
+    "二氧化碳",
+    "氧氣",
+    "氮氣",
+    "氬氣"
+   ],
+   "visual": "🌍🔥🏭",
+   "explanation": "二氧化碳能吸收熱輻射，是主要溫室氣體之一。"
+  },
+  {
+   "id": "gs-l3-04",
+   "subject": "常識",
+   "level": 3,
+   "question": "酸雨主要與排放哪類污染物有關？",
+   "options": [
+    "二氧化硫和氮氧化物",
+    "氧氣和水蒸氣",
+    "沙塵和花粉",
+    "鹽分和糖分"
+   ],
+   "visual": "🌧🏭🧪",
+   "explanation": "二氧化硫和氮氧化物溶於雨水，形成酸雨。"
+  },
+  {
+   "id": "gs-l3-05",
+   "subject": "常識",
+   "level": 3,
+   "question": "下列哪種能源屬於可再生能源？",
+   "options": [
+    "太陽能",
+    "煤",
+    "石油",
+    "天然氣"
+   ],
+   "visual": "☀🔋♻",
+   "explanation": "太陽能取之不盡，屬於可再生能源。"
+  },
+  {
+   "id": "gs-l3-06",
+   "subject": "常識",
+   "level": 3,
+   "question": "細胞中控制遺傳和活動的結構是什麼？",
+   "options": [
+    "細胞核",
+    "細胞壁",
+    "液泡",
+    "葉綠體"
+   ],
+   "visual": "🔬🧫🧬",
+   "explanation": "細胞核含有遺傳物質，控制細胞活動。"
+  },
+  {
+   "id": "gs-l3-07",
+   "subject": "常識",
+   "level": 3,
+   "question": "鞋底有紋路主要是為了增加什麼？",
+   "options": [
+    "摩擦力",
+    "浮力",
+    "磁力",
+    "彈力"
+   ],
+   "visual": "👟🚶🧪",
+   "explanation": "紋路增加鞋底與地面的摩擦力，防滑。"
+  },
+  {
+   "id": "gs-l3-08",
+   "subject": "常識",
+   "level": 3,
+   "question": "香港特別行政區行政長官每屆任期是多少年？",
+   "options": [
+    "5年",
+    "3年",
+    "4年",
+    "7年"
+   ],
+   "visual": "🇭🇰🏛📜",
+   "explanation": "行政長官每屆任期為5年。"
+  },
+  {
+   "id": "gs-l3-09",
+   "subject": "常識",
+   "level": 3,
+   "question": "香港位於哪個河流三角洲的東側？",
+   "options": [
+    "珠江三角洲",
+    "長江三角洲",
+    "黃河三角洲",
+    "湄公河三角洲"
+   ],
+   "visual": "🗺🌊🇭🇰",
+   "explanation": "香港位於珠江口東側，屬於珠江三角洲地區。"
+  },
+  {
+   "id": "gs-l3-10",
+   "subject": "常識",
+   "level": 3,
+   "question": "量度地震釋放能量的級別常用什麼？",
+   "options": [
+    "黎克特制",
+    "蒲福氏風級",
+    "分貝",
+    "酸鹼值"
+   ],
+   "visual": "🌍📳🔬",
+   "explanation": "黎克特制用來量度地震的震級。"
+  },
+  {
+   "id": "gs-l3-11",
+   "subject": "常識",
+   "level": 3,
+   "question": "血液中負責運送氧氣的是什麼？",
+   "options": [
+    "紅血球",
+    "白血球",
+    "血小板",
+    "血漿蛋白"
+   ],
+   "visual": "🩸🫁❤",
+   "explanation": "紅血球中的血紅蛋白負責運送氧氣。"
+  },
+  {
+   "id": "gs-l3-12",
+   "subject": "常識",
+   "level": 3,
+   "question": "抗生素主要用來治療由什麼引起的感染？",
+   "options": [
+    "細菌",
+    "病毒",
+    "真菌孢子",
+    "寄生蟲卵"
+   ],
+   "visual": "💊🦠🏥",
+   "explanation": "抗生素能殺死或抑制細菌，對病毒無效。"
+  },
+  {
+   "id": "gs-l3-13",
+   "subject": "常識",
+   "level": 3,
+   "question": "赤道把地球分成哪兩個半球？",
+   "options": [
+    "北半球和南半球",
+    "東半球和西半球",
+    "陸半球和水半球",
+    "日半球和夜半球"
+   ],
+   "visual": "🌍🧭🗺",
+   "explanation": "赤道以北是北半球，以南是南半球。"
+  },
+  {
+   "id": "gs-l3-14",
+   "subject": "常識",
+   "level": 3,
+   "question": "我們看到月亮發亮，主要是因為什麼？",
+   "options": [
+    "月亮反射太陽光",
+    "月亮自己燃燒",
+    "月亮反射地球的燈光",
+    "星星照亮月亮"
+   ],
+   "visual": "🌙☀🔭",
+   "explanation": "月亮本身不發光，我們看到的是它反射的太陽光。"
+  },
+  {
+   "id": "gs-l3-15",
+   "subject": "常識",
+   "level": 3,
+   "question": "下列哪樣是簡單機械中的槓桿例子？",
+   "options": [
+    "蹺蹺板",
+    "滑輪組",
+    "斜面",
+    "齒輪"
+   ],
+   "visual": "⚖🛝🔧",
+   "explanation": "蹺蹺板繞支點轉動，屬於槓桿。"
+  },
+  {
+   "id": "gs-l4-01",
+   "subject": "常識",
+   "level": 4,
+   "question": "光合作用的反應物是哪兩種物質？",
+   "options": [
+    "二氧化碳和水",
+    "氧氣和葡萄糖",
+    "氮氣和水",
+    "二氧化碳和氧氣"
+   ],
+   "visual": "🌿☀🧪",
+   "explanation": "光合作用：二氧化碳+水→葡萄糖+氧氣。"
+  },
+  {
+   "id": "gs-l4-02",
+   "subject": "常識",
+   "level": 4,
+   "question": "原子核由哪兩種粒子組成？",
+   "options": [
+    "質子和中子",
+    "電子和質子",
+    "電子和中子",
+    "光子和電子"
+   ],
+   "visual": "⚛🔬🧪",
+   "explanation": "原子核由質子和中子組成，電子在核外。"
+  },
+  {
+   "id": "gs-l4-03",
+   "subject": "常識",
+   "level": 4,
+   "question": "pH值小於7的溶液屬於什麼性？",
+   "options": [
+    "酸性",
+    "鹼性",
+    "中性",
+    "鹽性"
+   ],
+   "visual": "🧪🍋🔬",
+   "explanation": "pH<7為酸性，pH=7為中性，pH>7為鹼性。"
+  },
+  {
+   "id": "gs-l4-04",
+   "subject": "常識",
+   "level": 4,
+   "question": "地球表面的岩石圈分為多個什麼，不斷緩慢移動？",
+   "options": [
+    "板塊",
+    "大洲碎片",
+    "島嶼",
+    "山脈"
+   ],
+   "visual": "🌍🧩🌋",
+   "explanation": "板塊構造學說認為岩石圈分為多個板塊並緩慢移動。"
+  },
+  {
+   "id": "gs-l4-05",
+   "subject": "常識",
+   "level": 4,
+   "question": "香港屬於哪種氣候類型？",
+   "options": [
+    "亞熱帶季風氣候",
+    "熱帶雨林氣候",
+    "地中海氣候",
+    "極地氣候"
+   ],
+   "visual": "🇭🇰🌦🌡",
+   "explanation": "香港夏季炎熱多雨、冬季清涼乾燥，屬亞熱帶季風氣候。"
+  },
+  {
+   "id": "gs-l4-06",
+   "subject": "常識",
+   "level": 4,
+   "question": "第二次世界大戰在哪一年結束？",
+   "options": [
+    "1945年",
+    "1918年",
+    "1939年",
+    "1950年"
+   ],
+   "visual": "🌍📜🕊",
+   "explanation": "第二次世界大戰於1945年結束。"
+  },
+  {
+   "id": "gs-l4-07",
+   "subject": "常識",
+   "level": 4,
+   "question": "細胞中負責產生能量的結構是什麼？",
+   "options": [
+    "線粒體",
+    "細胞核",
+    "高爾基體",
+    "細胞膜"
+   ],
+   "visual": "🔬⚡🧫",
+   "explanation": "線粒體進行呼吸作用，釋放能量供細胞使用。"
+  },
+  {
+   "id": "gs-l4-08",
+   "subject": "常識",
+   "level": 4,
+   "question": "密度的計算公式是什麼？",
+   "options": [
+    "質量 ÷ 體積",
+    "體積 ÷ 質量",
+    "質量 × 體積",
+    "質量 + 體積"
+   ],
+   "visual": "⚖🧪📏",
+   "explanation": "密度=質量÷體積。"
+  },
+  {
+   "id": "gs-l4-09",
+   "subject": "常識",
+   "level": 4,
+   "question": "光在真空中的速率約為每秒多少公里？",
+   "options": [
+    "300,000公里",
+    "30,000公里",
+    "3,000公里",
+    "1,000,000公里"
+   ],
+   "visual": "💡🚀🔭",
+   "explanation": "光速約每秒30萬公里。"
+  },
+  {
+   "id": "gs-l4-10",
+   "subject": "常識",
+   "level": 4,
+   "question": "達爾文提出生物演化的主要機制是什麼？",
+   "options": [
+    "自然選擇",
+    "用進廢退",
+    "人工育種",
+    "基因突變定律"
+   ],
+   "visual": "🦒🌿🧬",
+   "explanation": "適者生存、自然選擇是達爾文演化論的核心。"
+  },
+  {
+   "id": "gs-l4-11",
+   "subject": "常識",
+   "level": 4,
+   "question": "大氣層中的臭氧層主要吸收什麼？",
+   "options": [
+    "紫外線",
+    "紅外線",
+    "可見光",
+    "無線電波"
+   ],
+   "visual": "🌍☀🛡",
+   "explanation": "臭氧層吸收大部分有害紫外線。"
+  },
+  {
+   "id": "gs-l4-12",
+   "subject": "常識",
+   "level": 4,
+   "question": "香港的緯度大約是多少？",
+   "options": [
+    "北緯22度",
+    "北緯32度",
+    "南緯22度",
+    "北緯12度"
+   ],
+   "visual": "🗺🧭🇭🇰",
+   "explanation": "香港約位於北緯22.3度、東經114.2度。"
+  },
+  {
+   "id": "gs-l4-13",
+   "subject": "常識",
+   "level": 4,
+   "question": "明朝遷都後，首都定在哪裏？",
+   "options": [
+    "北京",
+    "南京",
+    "西安",
+    "開封"
+   ],
+   "visual": "🏯📜🇨🇳",
+   "explanation": "明成祖遷都北京，此後北京為明朝首都。"
+  },
+  {
+   "id": "gs-l4-14",
+   "subject": "常識",
+   "level": 4,
+   "question": "電流的單位是什麼？",
+   "options": [
+    "安培",
+    "伏特",
+    "歐姆",
+    "瓦特"
+   ],
+   "visual": "⚡🔌🔬",
+   "explanation": "電流單位是安培(A)，電壓是伏特，電阻是歐姆。"
+  },
+  {
+   "id": "gs-l4-15",
+   "subject": "常識",
+   "level": 4,
+   "question": "生物多樣性高對生態系統有什麼好處？",
+   "options": [
+    "提高穩定性和抗逆能力",
+    "令食物鏈消失",
+    "令氣候變暖",
+    "減少物種數量"
+   ],
+   "visual": "🌳🦋🐢",
+   "explanation": "物種越豐富，生態系統通常越穩定。"
+  },
+  {
+   "id": "gs-l5-01",
+   "subject": "常識",
+   "level": 5,
+   "question": "做對照實驗時，只改變一個變量，主要目的是什麼？",
+   "options": [
+    "確保結果差異由該變量造成",
+    "令實驗更快完成",
+    "令數據更多",
+    "避免記錄數據"
+   ],
+   "visual": "🔬🧪📊",
+   "explanation": "控制其他變量，才能判斷該變量對結果的影響。"
+  },
+  {
+   "id": "gs-l5-02",
+   "subject": "常識",
+   "level": 5,
+   "question": "溫室效應加劇令地球變暖，原因是溫室氣體怎樣？",
+   "options": [
+    "吸收並再輻射地面的熱輻射",
+    "反射所有陽光",
+    "令地球停止自轉",
+    "吸收海水"
+   ],
+   "visual": "🌍🔥🏭",
+   "explanation": "溫室氣體吸收地面發出的紅外輻射，令熱量不易散失。"
+  },
+  {
+   "id": "gs-l5-03",
+   "subject": "常識",
+   "level": 5,
+   "question": "四季形成的主要原因是什麼？",
+   "options": [
+    "地軸傾斜，地球公轉時受光角度改變",
+    "地球與太陽距離大幅改變",
+    "月球遮擋陽光",
+    "太陽溫度季節性改變"
+   ],
+   "visual": "🌍☀🍂",
+   "explanation": "地軸傾斜約23.5度，公轉令南北半球受光隨季節改變。"
+  },
+  {
+   "id": "gs-l5-04",
+   "subject": "常識",
+   "level": 5,
+   "question": "濫用抗生素會令細菌產生抗藥性，這是哪種過程的結果？",
+   "options": [
+    "自然選擇",
+    "光合作用",
+    "人工合成",
+    "細胞分裂停止"
+   ],
+   "visual": "💊🦠🧬",
+   "explanation": "有抗藥性的細菌存活並繁殖，經自然選擇比例增加。"
+  },
+  {
+   "id": "gs-l5-05",
+   "subject": "常識",
+   "level": 5,
+   "question": "海洋板塊俯衝到大陸板塊之下，常形成什麼地貌或現象？",
+   "options": [
+    "火山和地震",
+    "沙漠",
+    "冰川",
+    "珊瑚礁"
+   ],
+   "visual": "🌋🌍📳",
+   "explanation": "俯衝帶地殼活動活躍，多火山和地震。"
+  },
+  {
+   "id": "gs-l5-06",
+   "subject": "常識",
+   "level": 5,
+   "question": "香港大部分食水來自哪裏？",
+   "options": [
+    "廣東東江",
+    "長江",
+    "黃河",
+    "本地海水淡化"
+   ],
+   "visual": "💧🇭🇰🚰",
+   "explanation": "香港約七至八成食水來自廣東東江。"
+  },
+  {
+   "id": "gs-l5-07",
+   "subject": "常識",
+   "level": 5,
+   "question": "研究歷史時，下列哪項屬於一手史料？",
+   "options": [
+    "當時人寫的日記",
+    "後人編的教科書",
+    "歷史小說",
+    "紀錄片旁白"
+   ],
+   "visual": "📜🔍🏛",
+   "explanation": "事件當時留下的記錄是一手史料。"
+  },
+  {
+   "id": "gs-l5-08",
+   "subject": "常識",
+   "level": 5,
+   "question": "其他條件不變，需求增加而供應不變，價格通常會怎樣？",
+   "options": [
+    "上升",
+    "下降",
+    "不變",
+    "變為零"
+   ],
+   "visual": "📈🛒💰",
+   "explanation": "需求增加會推高價格，直至市場重新平衡。"
+  },
+  {
+   "id": "gs-l5-09",
+   "subject": "常識",
+   "level": 5,
+   "question": "酸與鹼反應生成鹽和水，這個反應叫什麼？",
+   "options": [
+    "中和反應",
+    "氧化反應",
+    "沉澱反應",
+    "分解反應"
+   ],
+   "visual": "🧪⚗🔬",
+   "explanation": "酸+鹼→鹽+水，稱為中和反應。"
+  },
+  {
+   "id": "gs-l5-10",
+   "subject": "常識",
+   "level": 5,
+   "question": "能量沿食物鏈傳遞時，每一級大約只有多少能量傳到下一級？",
+   "options": [
+    "約10%",
+    "約50%",
+    "約90%",
+    "約1%"
+   ],
+   "visual": "🌱🐛🐦",
+   "explanation": "大部分能量以熱等形式散失，約10%傳到下一營養級。"
+  },
+  {
+   "id": "gs-l5-11",
+   "subject": "常識",
+   "level": 5,
+   "question": "不同大洲發現相同的古生物化石，支持哪個學說？",
+   "options": [
+    "大陸曾經相連，後來漂移分開",
+    "海洋生物飛越大洲",
+    "化石是人造的",
+    "大洲從未移動"
+   ],
+   "visual": "🦴🌍🧩",
+   "explanation": "相同化石分佈是板塊漂移的重要證據。"
+  },
+  {
+   "id": "gs-l5-12",
+   "subject": "常識",
+   "level": 5,
+   "question": "「天氣」與「氣候」的分別是什麼？",
+   "options": [
+    "天氣是短期狀態，氣候是長期平均規律",
+    "天氣只指下雨，氣候只指溫度",
+    "兩者完全相同",
+    "氣候是每天的預報"
+   ],
+   "visual": "🌦📅🌍",
+   "explanation": "天氣變化快，氣候是多年平均的規律。"
+  },
+  {
+   "id": "gs-l5-13",
+   "subject": "常識",
+   "level": 5,
+   "question": "接種疫苗能保護未接種者，主要是因為什麼？",
+   "options": [
+    "群體免疫減少傳播",
+    "疫苗改變天氣",
+    "病毒完全消失",
+    "所有人自動有抗體"
+   ],
+   "visual": "💉🛡👥",
+   "explanation": "接種率高時病毒難以傳播，形成群體免疫。"
+  },
+  {
+   "id": "gs-l5-14",
+   "subject": "常識",
+   "level": 5,
+   "question": "河流下游流速減慢時，最常發生什麼作用？",
+   "options": [
+    "沉積作用",
+    "侵蝕作用最強",
+    "火山作用",
+    "冰蝕作用"
+   ],
+   "visual": "🏞🌊🪨",
+   "explanation": "流速減慢，泥沙沉積，形成沖積平原或三角洲。"
+  },
+  {
+   "id": "gs-l5-15",
+   "subject": "常識",
+   "level": 5,
+   "question": "根據《基本法》，其最終解釋權屬於哪個機關？",
+   "options": [
+    "全國人民代表大會常務委員會",
+    "香港立法會",
+    "香港終審法院",
+    "行政長官"
+   ],
+   "visual": "📜⚖🇭🇰",
+   "explanation": "《基本法》第158條訂明解釋權屬於全國人大常委會。"
+  }
+ ]
+}
