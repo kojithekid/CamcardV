@@ -1,7 +1,7 @@
 {
- "version": 2,
+ "version": 3,
  "updated": "2026-12-31",
- "note": "StudyLock online bank 1500 questions",
+ "note": "1800 questions incl 300 exam science Ch1-6",
  "questions": [
   {
    "id": "cn-l1-01",
@@ -21002,6 +21002,4506 @@
    ],
    "visual": "🚗⚡🌿",
    "explanation": "電動車行駛時零廢氣排放。"
+  },
+  {
+   "id": "exam-ch1-01",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Which part takes air into the body first when we breathe in (呼吸)?",
+   "options": [
+    "Nose (鼻)",
+    "Stomach (胃)",
+    "Heart (心臟)",
+    "Liver (肝)"
+   ],
+   "visual": "👃",
+   "explanation": "Air enters through the nose first. 空氣先經鼻進入。"
+  },
+  {
+   "id": "exam-ch1-02",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "What is the main job of the nose hairs and mucus (鼻毛和黏液)?",
+   "options": [
+    "Trap dust and germs from air",
+    "Make food smaller",
+    "Pump blood around body",
+    "Produce urine"
+   ],
+   "visual": "👃",
+   "explanation": "They filter dust. 佢哋可以阻隔塵埃。"
+  },
+  {
+   "id": "exam-ch1-03",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Air passes from the nose to which part next?",
+   "options": [
+    "Throat / pharynx (咽喉)",
+    "Small intestine (小腸)",
+    "Bladder (膀胱)",
+    "Kidney (腎)"
+   ],
+   "visual": "🗣️",
+   "explanation": "Air goes nose → throat. 空氣由鼻去咽喉。"
+  },
+  {
+   "id": "exam-ch1-04",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Which tube carries air from the throat to the lungs?",
+   "options": [
+    "Trachea / windpipe (氣管)",
+    "Oesophagus (食道)",
+    "Urethra (尿道)",
+    "Blood vessel (血管)"
+   ],
+   "visual": "🫁",
+   "explanation": "Trachea carries air. 氣管運送空氣。"
+  },
+  {
+   "id": "exam-ch1-05",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "The trachea splits into two tubes called ____.",
+   "options": [
+    "Bronchi (支氣管)",
+    "Alveoli only",
+    "Villi (絨毛)",
+    "Capillaries only"
+   ],
+   "visual": "🌿",
+   "explanation": "Bronchi go to each lung. 支氣管通往兩邊肺。"
+  },
+  {
+   "id": "exam-ch1-06",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Where does gas exchange (氣體交換) mainly happen?",
+   "options": [
+    "Lungs (肺)",
+    "Stomach (胃)",
+    "Large intestine (大腸)",
+    "Skin only"
+   ],
+   "visual": "🫁",
+   "explanation": "Oxygen enters blood in lungs. 氧氣喺肺進入血液。"
+  },
+  {
+   "id": "exam-ch1-07",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which gas do we take in for the body to release energy?",
+   "options": [
+    "Oxygen (氧氣)",
+    "Carbon dioxide (二氧化碳)",
+    "Nitrogen only",
+    "Smoke"
+   ],
+   "visual": "💨",
+   "explanation": "We need oxygen. 我哋需要氧氣。"
+  },
+  {
+   "id": "exam-ch1-08",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Which gas do we breathe out more of as waste?",
+   "options": [
+    "Carbon dioxide (二氧化碳)",
+    "Oxygen (氧氣)",
+    "Helium",
+    "Hydrogen"
+   ],
+   "visual": "💨",
+   "explanation": "CO2 is waste gas. 二氧化碳係廢氣。"
+  },
+  {
+   "id": "exam-ch1-09",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "When we breathe in, the diaphragm (橫膈膜) ____.",
+   "options": [
+    "Contracts and moves down",
+    "Relaxes and moves up",
+    "Stops moving",
+    "Turns into bone"
+   ],
+   "visual": "⬇️",
+   "explanation": "Diaphragm moves down to breathe in. 吸氣時橫膈膜向下。"
+  },
+  {
+   "id": "exam-ch1-10",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "When we breathe out, the chest cavity (胸腔) becomes ____.",
+   "options": [
+    "Smaller",
+    "Larger",
+    "Twice as big",
+    "Full of food"
+   ],
+   "visual": "📦",
+   "explanation": "Chest gets smaller when breathing out. 呼氣時胸腔變細。"
+  },
+  {
+   "id": "exam-ch1-11",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "When we breathe in, ribs move ____ and chest expands.",
+   "options": [
+    "Up and out",
+    "Down and in",
+    "Sideways only",
+    "Not at all"
+   ],
+   "visual": "🦴",
+   "explanation": "Ribs move up and out. 肋骨向上向外移。"
+  },
+  {
+   "id": "exam-ch1-12",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Why does breathing rate increase during running?",
+   "options": [
+    "Muscles need more oxygen and produce more CO2",
+    "Stomach needs more food at once",
+    "Bones need air to grow instantly",
+    "Skin stops working"
+   ],
+   "visual": "🏃",
+   "explanation": "Exercise needs more oxygen. 運動需要更多氧氣。"
+  },
+  {
+   "id": "exam-ch1-13",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "After vigorous exercise, we should ____.",
+   "options": [
+    "Rest and breathe slowly to recover",
+    "Hold breath for long time",
+    "Smoke to relax",
+    "Eat very fast"
+   ],
+   "visual": "🧘",
+   "explanation": "Rest helps recovery. 休息幫助恢復。"
+  },
+  {
+   "id": "exam-ch1-14",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which is NOT a way to protect the respiratory system?",
+   "options": [
+    "Smoking cigarettes",
+    "Wearing a mask in dusty places",
+    "Keeping rooms ventilated",
+    "Avoiding second-hand smoke"
+   ],
+   "visual": "🚭",
+   "explanation": "Smoking harms lungs. 吸煙傷害肺部。"
+  },
+  {
+   "id": "exam-ch1-15",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Wearing a mask (口罩) in a dusty place helps to ____.",
+   "options": [
+    "Reduce breathing in dust and germs",
+    "Digest food faster",
+    "Make bones stronger",
+    "Increase height at once"
+   ],
+   "visual": "😷",
+   "explanation": "Mask filters air. 口罩過濾空氣。"
+  },
+  {
+   "id": "exam-ch1-16",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Second-hand smoke (二手煙) is harmful because it ____.",
+   "options": [
+    "Irritates and damages lungs",
+    "Gives extra oxygen",
+    "Cleans the trachea",
+    "Helps digestion"
+   ],
+   "visual": "🚬",
+   "explanation": "Second-hand smoke harms lungs. 二手煙傷肺。"
+  },
+  {
+   "id": "exam-ch1-17",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "A child coughs a lot in a room full of incense smoke. Best action?",
+   "options": [
+    "Move to fresh air and ventilate room",
+    "Breathe deeper in smoke",
+    "Close all windows tighter",
+    "Run fast in room"
+   ],
+   "visual": "🌬️",
+   "explanation": "Fresh air helps. 新鮮空氣有幫助。"
+  },
+  {
+   "id": "exam-ch1-18",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "What is the correct order of air passage?",
+   "options": [
+    "Nose → throat → trachea → bronchi → lungs",
+    "Lungs → nose → stomach → trachea",
+    "Trachea → mouth → large intestine → lungs",
+    "Bronchi → nose → oesophagus → lungs"
+   ],
+   "visual": "➡️",
+   "explanation": "Follow the air path. 跟住空氣路線。"
+  },
+  {
+   "id": "exam-ch1-19",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Tiny air sacs in lungs are called ____.",
+   "options": [
+    "Alveoli (肺泡)",
+    "Villi (絨毛)",
+    "Neurons",
+    "Tendons"
+   ],
+   "visual": "🫧",
+   "explanation": "Alveoli do gas exchange. 肺泡進行氣體交換。"
+  },
+  {
+   "id": "exam-ch1-20",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Why are alveoli walls very thin?",
+   "options": [
+    "Gases can pass through easily",
+    "Food can pass through",
+    "Bones can grow",
+    "Blood becomes solid"
+   ],
+   "visual": "🧱",
+   "explanation": "Thin walls help diffusion. 薄壁方便氣體通過。"
+  },
+  {
+   "id": "exam-ch1-21",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Digestion (消化) means ____.",
+   "options": [
+    "Breaking food into tiny substances body can absorb",
+    "Breathing in oxygen",
+    "Pumping blood",
+    "Making urine only"
+   ],
+   "visual": "🍽️",
+   "explanation": "Digestion breaks food down. 消化係分解食物。"
+  },
+  {
+   "id": "exam-ch1-22",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Digestion begins in the ____.",
+   "options": [
+    "Mouth (口腔)",
+    "Large intestine (大腸)",
+    "Anus (肛門)",
+    "Lungs (肺)"
+   ],
+   "visual": "👄",
+   "explanation": "It starts in mouth. 消化由口腔開始。"
+  },
+  {
+   "id": "exam-ch1-23",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Teeth help digestion by ____.",
+   "options": [
+    "Cutting and grinding food",
+    "Absorbing nutrients",
+    "Making stomach juice",
+    "Pumping blood"
+   ],
+   "visual": "🦷",
+   "explanation": "Teeth grind food. 牙齒磨碎食物。"
+  },
+  {
+   "id": "exam-ch1-24",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Saliva (唾液) in mouth helps to ____.",
+   "options": [
+    "Moisten food and start breaking down starch",
+    "Absorb all nutrients",
+    "Make faeces",
+    "Filter air"
+   ],
+   "visual": "💧",
+   "explanation": "Saliva moistens food. 唾液濕潤食物。"
+  },
+  {
+   "id": "exam-ch1-25",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "After mouth, swallowed food goes through ____.",
+   "options": [
+    "Pharynx then oesophagus (咽喉再食道)",
+    "Trachea then lungs",
+    "Ureter then bladder",
+    "Bronchi then alveoli"
+   ],
+   "visual": "⬇️",
+   "explanation": "Food goes to oesophagus. 食物去食道。"
+  },
+  {
+   "id": "exam-ch1-26",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which tube carries food to the stomach?",
+   "options": [
+    "Oesophagus (食道)",
+    "Trachea (氣管)",
+    "Bronchus (支氣管)",
+    "Urethra (尿道)"
+   ],
+   "visual": "🍜",
+   "explanation": "Oesophagus carries food. 食道運送食物。"
+  },
+  {
+   "id": "exam-ch1-27",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Peristalsis (蠕動) is ____.",
+   "options": [
+    "Muscle contraction pushing food along digestive tract",
+    "Breathing movement of ribs",
+    "Heart beating",
+    "Bone growing"
+   ],
+   "visual": "🌊",
+   "explanation": "Muscles push food along. 肌肉收縮推食物前進。"
+  },
+  {
+   "id": "exam-ch1-28",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Why can we swallow food even lying down a little?",
+   "options": [
+    "Peristalsis pushes food, not only gravity",
+    "Food falls into lungs",
+    "Stomach pulls air",
+    "Teeth push it"
+   ],
+   "visual": "🛏️",
+   "explanation": "Peristalsis pushes food. 蠕動推食物。"
+  },
+  {
+   "id": "exam-ch1-29",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Stomach (胃) mainly ____.",
+   "options": [
+    "Churns food and mixes with gastric juice",
+    "Absorbs most nutrients",
+    "Stores urine",
+    "Exchanges gases"
+   ],
+   "visual": "🥣",
+   "explanation": "Stomach churns food. 胃攪拌食物。"
+  },
+  {
+   "id": "exam-ch1-30",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Gastric juice (胃液) helps to ____.",
+   "options": [
+    "Break down food, especially protein, and kill some germs",
+    "Make oxygen",
+    "Filter dust",
+    "Produce sperm"
+   ],
+   "visual": "🧪",
+   "explanation": "Gastric juice breaks food. 胃液分解食物。"
+  },
+  {
+   "id": "exam-ch1-31",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Food in stomach becomes a soupy mixture called ____.",
+   "options": [
+    "Chyme (食糜)",
+    "Faeces (糞便)",
+    "Urine",
+    "Saliva"
+   ],
+   "visual": "🍲",
+   "explanation": "Chyme leaves stomach. 食糜離開胃。"
+  },
+  {
+   "id": "exam-ch1-32",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Most nutrients are absorbed in ____.",
+   "options": [
+    "Small intestine (小腸)",
+    "Mouth",
+    "Oesophagus",
+    "Anus"
+   ],
+   "visual": "🌀",
+   "explanation": "Small intestine absorbs nutrients. 小腸吸收養分。"
+  },
+  {
+   "id": "exam-ch1-33",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Villi (絨毛) in small intestine help by ____.",
+   "options": [
+    "Increasing surface area for absorption",
+    "Making food bigger",
+    "Stopping digestion",
+    "Producing air"
+   ],
+   "visual": "🌾",
+   "explanation": "Villi increase absorption. 絨毛增加吸收面積。"
+  },
+  {
+   "id": "exam-ch1-34",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which juice helps digest fats and comes from liver?",
+   "options": [
+    "Bile (膽汁)",
+    "Saliva",
+    "Gastric juice only",
+    "Sweat"
+   ],
+   "visual": "🟢",
+   "explanation": "Bile helps fat digestion. 膽汁幫助消化脂肪。"
+  },
+  {
+   "id": "exam-ch1-35",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Pancreatic juice (胰液) mainly ____.",
+   "options": [
+    "Helps break down food in small intestine",
+    "Carries air to lungs",
+    "Makes bones",
+    "Stores faeces"
+   ],
+   "visual": "🧪",
+   "explanation": "Pancreas aids digestion. 胰臟幫助消化。"
+  },
+  {
+   "id": "exam-ch1-36",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Large intestine (大腸) mainly ____.",
+   "options": [
+    "Absorbs water and forms faeces",
+    "Absorbs most nutrients",
+    "Exchanges oxygen",
+    "Makes saliva"
+   ],
+   "visual": "💧",
+   "explanation": "It absorbs water. 大腸吸收水分。"
+  },
+  {
+   "id": "exam-ch1-37",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Faeces (糞便) leave body through ____.",
+   "options": [
+    "Anus (肛門)",
+    "Urethra",
+    "Mouth",
+    "Nose"
+   ],
+   "visual": "🚪",
+   "explanation": "Faeces exit via anus. 糞便經肛門排出。"
+  },
+  {
+   "id": "exam-ch1-38",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Correct order of digestion tract:",
+   "options": [
+    "Mouth → oesophagus → stomach → small intestine → large intestine → anus",
+    "Stomach → mouth → lungs → anus",
+    "Large intestine → stomach → mouth → small intestine",
+    "Oesophagus → large intestine → mouth → stomach"
+   ],
+   "visual": "➡️",
+   "explanation": "Follow food path. 跟住食物路線。"
+  },
+  {
+   "id": "exam-ch1-39",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "If large intestine absorbs too little water, result may be ____.",
+   "options": [
+    "Watery faeces / diarrhoea (腹瀉)",
+    "Stronger bones",
+    "More oxygen in blood",
+    "Faster breathing only"
+   ],
+   "visual": "🚽",
+   "explanation": "Less water absorbed = watery stool. 吸收少水分會腹瀉。"
+  },
+  {
+   "id": "exam-ch1-40",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "If faeces stay too long and too much water absorbed, result may be ____.",
+   "options": [
+    "Constipation (便秘)",
+    "Diarrhoea",
+    "Asthma",
+    "Fever always"
+   ],
+   "visual": "🚽",
+   "explanation": "Hard faeces cause constipation. 糞便太硬會便秘。"
+  },
+  {
+   "id": "exam-ch1-41",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Which habit protects digestive system?",
+   "options": [
+    "Eat balanced diet and chew slowly",
+    "Eat very fast without chewing",
+    "Skip breakfast daily and overeat at night",
+    "Eat expired food"
+   ],
+   "visual": "🥗",
+   "explanation": "Chew slowly, eat balanced. 慢慢咀嚼，均衡飲食。"
+  },
+  {
+   "id": "exam-ch1-42",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which is NOT good for digestion?",
+   "options": [
+    "Eating unwashed / expired food",
+    "Drinking enough water",
+    "Eating fibre-rich vegetables",
+    "Washing hands before eating"
+   ],
+   "visual": "🦠",
+   "explanation": "Expired food harms gut. 過期食物傷腸胃。"
+  },
+  {
+   "id": "exam-ch1-43",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Fibre (纖維) in vegetables helps to ____.",
+   "options": [
+    "Keep bowel movement regular",
+    "Make lungs bigger",
+    "Produce hormones",
+    "Stop peristalsis"
+   ],
+   "visual": "🥦",
+   "explanation": "Fibre helps bowels. 纖維幫助排便。"
+  },
+  {
+   "id": "exam-ch1-44",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Washing hands before eating prevents ____.",
+   "options": [
+    "Germs entering digestive system",
+    "Oxygen entering lungs",
+    "Bones breaking",
+    "Hair growing"
+   ],
+   "visual": "🧼",
+   "explanation": "Clean hands stop germs. 洗手防細菌。"
+  },
+  {
+   "id": "exam-ch1-45",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "A student eats lunch very fast and gets stomach ache. Likely reason?",
+   "options": [
+    "Food not chewed well, stomach works harder",
+    "Lungs absorbed food",
+    "Large intestine made oxygen",
+    "Teeth digested all nutrients"
+   ],
+   "visual": "😖",
+   "explanation": "Chew well helps stomach. 咀嚼好減輕胃負擔。"
+  },
+  {
+   "id": "exam-ch1-46",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which organ is NOT part of digestive system?",
+   "options": [
+    "Trachea (氣管)",
+    "Stomach (胃)",
+    "Small intestine (小腸)",
+    "Oesophagus (食道)"
+   ],
+   "visual": "❌",
+   "explanation": "Trachea is for breathing. 氣管屬呼吸系統。"
+  },
+  {
+   "id": "exam-ch1-47",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which organ is NOT part of respiratory system?",
+   "options": [
+    "Oesophagus (食道)",
+    "Lungs (肺)",
+    "Bronchi (支氣管)",
+    "Diaphragm (橫膈膜)"
+   ],
+   "visual": "❌",
+   "explanation": "Oesophagus is for food. 食道屬消化系統。"
+  },
+  {
+   "id": "exam-ch1-48",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Choking happens when food enters ____ instead of oesophagus.",
+   "options": [
+    "Trachea (氣管)",
+    "Stomach",
+    "Large intestine",
+    "Blood vessel"
+   ],
+   "visual": "😮",
+   "explanation": "Food in trachea causes choking. 食物入氣管會哽親。"
+  },
+  {
+   "id": "exam-ch1-49",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Regular exercise helps breathing because it ____.",
+   "options": [
+    "Strengthens respiratory muscles and improves lung capacity",
+    "Stops need for oxygen",
+    "Makes trachea into bone",
+    "Prevents digestion"
+   ],
+   "visual": "🏃",
+   "explanation": "Exercise strengthens breathing. 運動強化呼吸。"
+  },
+  {
+   "id": "exam-ch1-50",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Compare inhaled and exhaled air: exhaled air has ____.",
+   "options": [
+    "More carbon dioxide and water vapour, less oxygen",
+    "More oxygen, no CO2",
+    "No water vapour",
+    "Only nitrogen"
+   ],
+   "visual": "💨",
+   "explanation": "Exhaled has more CO2. 呼出空氣多二氧化碳。"
+  },
+  {
+   "id": "exam-ch2-01",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Which male part produces sperm (精子)?",
+   "options": [
+    "Testis / testes (睪丸)",
+    "Ovary (卵巢)",
+    "Uterus (子宮)",
+    "Vagina (陰道)"
+   ],
+   "visual": "♂️",
+   "explanation": "Testes make sperm. 睪丸製造精子。"
+  },
+  {
+   "id": "exam-ch2-02",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Scrotum (陰囊) is a sac that ____.",
+   "options": [
+    "Holds and protects testes",
+    "Produces eggs",
+    "Stores urine",
+    "Makes milk"
+   ],
+   "visual": "🛡️",
+   "explanation": "Scrotum protects testes. 陰囊保護睪丸。"
+  },
+  {
+   "id": "exam-ch2-03",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Sperm duct (輸精管) carries ____.",
+   "options": [
+    "Sperm from testis towards urethra",
+    "Urine from kidney",
+    "Eggs to uterus",
+    "Air to lungs"
+   ],
+   "visual": "➡️",
+   "explanation": "Sperm duct carries sperm. 輸精管運送精子。"
+  },
+  {
+   "id": "exam-ch2-04",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Male urethra (尿道) carries ____.",
+   "options": [
+    "Urine and semen out of body (not at same time)",
+    "Only eggs",
+    "Food to stomach",
+    "Oxygen to blood"
+   ],
+   "visual": "💧",
+   "explanation": "Urethra carries urine/semen. 尿道排出尿液和精液。"
+  },
+  {
+   "id": "exam-ch2-05",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Penis (陰莖) is part of male ____ system.",
+   "options": [
+    "Reproductive and urinary",
+    "Digestive only",
+    "Respiratory",
+    "Nervous only"
+   ],
+   "visual": "♂️",
+   "explanation": "Penis is reproductive/urinary. 陰莖屬生殖及泌尿。"
+  },
+  {
+   "id": "exam-ch2-06",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Which female part produces eggs (卵子)?",
+   "options": [
+    "Ovary (卵巢)",
+    "Testis (睪丸)",
+    "Scrotum (陰囊)",
+    "Penis (陰莖)"
+   ],
+   "visual": "♀️",
+   "explanation": "Ovaries make eggs. 卵巢製造卵子。"
+  },
+  {
+   "id": "exam-ch2-07",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Oviduct / fallopian tube (輸卵管) carries ____.",
+   "options": [
+    "Egg from ovary towards uterus",
+    "Sperm from testis",
+    "Urine to bladder",
+    "Food to stomach"
+   ],
+   "visual": "➡️",
+   "explanation": "Oviduct carries egg. 輸卵管運送卵子。"
+  },
+  {
+   "id": "exam-ch2-08",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Uterus (子宮) is where ____.",
+   "options": [
+    "A baby develops during pregnancy",
+    "Sperm are made",
+    "Food is digested",
+    "Urine is stored"
+   ],
+   "visual": "🤰",
+   "explanation": "Baby grows in uterus. 胎兒喺子宮成長。"
+  },
+  {
+   "id": "exam-ch2-09",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Vagina (陰道) is ____.",
+   "options": [
+    "Passage from uterus to outside body; birth canal",
+    "Tube for food",
+    "Air tube to lungs",
+    "Sac holding testes"
+   ],
+   "visual": "♀️",
+   "explanation": "Vagina is birth canal. 陰道係產道。"
+  },
+  {
+   "id": "exam-ch2-10",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Sperm (精子) is ____.",
+   "options": [
+    "Male reproductive cell",
+    "Female reproductive cell",
+    "Hormone",
+    "Blood cell only"
+   ],
+   "visual": "🔬",
+   "explanation": "Sperm is male cell. 精子係男性生殖細胞。"
+  },
+  {
+   "id": "exam-ch2-11",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Egg / ovum (卵子) is ____.",
+   "options": [
+    "Female reproductive cell",
+    "Male reproductive cell",
+    "Digestive juice",
+    "Muscle cell"
+   ],
+   "visual": "🥚",
+   "explanation": "Egg is female cell. 卵子係女性生殖細胞。"
+  },
+  {
+   "id": "exam-ch2-12",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Fertilisation (受精) happens when ____.",
+   "options": [
+    "Sperm joins with egg",
+    "Egg is released only",
+    "Baby is born",
+    "Puberty starts"
+   ],
+   "visual": "✨",
+   "explanation": "Sperm + egg = fertilisation. 精子加卵子係受精。"
+  },
+  {
+   "id": "exam-ch2-13",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Hormones (荷爾蒙/激素) are ____.",
+   "options": [
+    "Chemical messengers controlling growth and puberty changes",
+    "Food nutrients only",
+    "Bones",
+    "Germs"
+   ],
+   "visual": "🧪",
+   "explanation": "Hormones control changes. 荷爾蒙控制成長變化。"
+  },
+  {
+   "id": "exam-ch2-14",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Growth stage from birth to about 1 year is ____.",
+   "options": [
+    "Babyhood / infancy (嬰兒期)",
+    "Adolescence (青春期)",
+    "Late adulthood (老年期)",
+    "Childhood only"
+   ],
+   "visual": "👶",
+   "explanation": "Babyhood is first stage. 嬰兒期係第一階段。"
+  },
+  {
+   "id": "exam-ch2-15",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Stage roughly 1-12 years before puberty is ____.",
+   "options": [
+    "Childhood (兒童期)",
+    "Babyhood",
+    "Adulthood",
+    "Late adulthood"
+   ],
+   "visual": "🧒",
+   "explanation": "Childhood before puberty. 青春期前係兒童期。"
+  },
+  {
+   "id": "exam-ch2-16",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Adolescence (青春期) is when ____.",
+   "options": [
+    "Puberty changes happen and body matures",
+    "Body stops growing forever",
+    "Baby learns to walk first",
+    "Hair always turns white"
+   ],
+   "visual": "🧑",
+   "explanation": "Puberty in adolescence. 青春期有發育變化。"
+  },
+  {
+   "id": "exam-ch2-17",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Adulthood (成年期) generally means ____.",
+   "options": [
+    "Body fully mature, can take adult responsibilities",
+    "Only baby stage",
+    "Before birth",
+    "No growth at all in mind"
+   ],
+   "visual": "🧑‍💼",
+   "explanation": "Adults are mature. 成年人身體成熟。"
+  },
+  {
+   "id": "exam-ch2-18",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Late adulthood / old age (老年期) often includes ____.",
+   "options": [
+    "Slower movement, grey hair, weaker senses for some",
+    "First teeth growing",
+    "Puberty starting",
+    "Learning to crawl"
+   ],
+   "visual": "👴",
+   "explanation": "Ageing changes occur. 老年有衰老變化。"
+  },
+  {
+   "id": "exam-ch2-19",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Correct order of life stages:",
+   "options": [
+    "Babyhood → childhood → adolescence → adulthood → late adulthood",
+    "Adulthood → babyhood → childhood → adolescence",
+    "Adolescence → babyhood → late adulthood → childhood",
+    "Childhood → late adulthood → babyhood → adulthood"
+   ],
+   "visual": "➡️",
+   "explanation": "Life stages in order. 人生階段順序。"
+  },
+  {
+   "id": "exam-ch2-20",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Puberty (青春期發育) usually starts around ages ____.",
+   "options": [
+    "About 9-14, varies by person",
+    "Exactly age 5 for everyone",
+    "Age 30 only",
+    "After 60"
+   ],
+   "visual": "📅",
+   "explanation": "Timing varies. 發育時間因人而異。"
+  },
+  {
+   "id": "exam-ch2-21",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which is a male puberty change?",
+   "options": [
+    "Voice becomes deeper (變聲)",
+    "Menstruation starts",
+    "Breasts develop for milk",
+    "Ovaries release eggs"
+   ],
+   "visual": "🗣️",
+   "explanation": "Boys' voice deepens. 男仔會變聲。"
+  },
+  {
+   "id": "exam-ch2-22",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which is a female puberty change?",
+   "options": [
+    "Breasts develop and hips widen",
+    "Voice becomes very deep like adult male usually",
+    "Testes enlarge",
+    "Adam's apple grows large usually"
+   ],
+   "visual": "♀️",
+   "explanation": "Girls develop breasts/hips. 女仔乳房發育、臀部變寬。"
+  },
+  {
+   "id": "exam-ch2-23",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Both boys and girls in puberty may ____.",
+   "options": [
+    "Grow taller quickly and grow body hair",
+    "Stop growing",
+    "Lose all teeth",
+    "Become babies again"
+   ],
+   "visual": "📏",
+   "explanation": "Growth spurt for both. 兩性都會快速長高。"
+  },
+  {
+   "id": "exam-ch2-24",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Wet dreams (夢遺) in boys are ____.",
+   "options": [
+    "Normal release of semen during sleep in puberty",
+    "A disease needing shame",
+    "Urine only every time",
+    "Sign of digestion problem"
+   ],
+   "visual": "🌙",
+   "explanation": "Wet dreams are normal. 夢遺係正常現象。"
+  },
+  {
+   "id": "exam-ch2-25",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Menstruation (月經) is ____.",
+   "options": [
+    "Monthly shedding of uterus lining with blood if no pregnancy",
+    "Release of sperm",
+    "Digestion of food",
+    "Breathing change"
+   ],
+   "visual": "🩸",
+   "explanation": "Period is uterus lining shedding. 月經係子宮內膜脫落。"
+  },
+  {
+   "id": "exam-ch2-26",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Menstrual cycle (月經週期) is usually about ____.",
+   "options": [
+    "About 28 days, varies",
+    "Exactly 7 days for all",
+    "365 days",
+    "1 day"
+   ],
+   "visual": "📅",
+   "explanation": "About 28 days, varies. 約28日，因人而異。"
+  },
+  {
+   "id": "exam-ch2-27",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "During menstrual cycle, ovulation (排卵) means ____.",
+   "options": [
+    "Ovary releases an egg",
+    "Uterus sheds lining",
+    "Sperm are made",
+    "Baby is born"
+   ],
+   "visual": "🥚",
+   "explanation": "Ovulation releases egg. 排卵係釋放卵子。"
+  },
+  {
+   "id": "exam-ch2-28",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "If egg is not fertilised, what happens?",
+   "options": [
+    "Uterus lining breaks down → menstruation",
+    "Baby develops",
+    "Puberty stops forever",
+    "Testes produce eggs"
+   ],
+   "visual": "🔄",
+   "explanation": "No fertilisation → period. 無受精就會嚟月經。"
+  },
+  {
+   "id": "exam-ch2-29",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Girls should change sanitary pads ____.",
+   "options": [
+    "Regularly to keep clean and prevent infection",
+    "Once a month only",
+    "Never",
+    "Only when sleeping"
+   ],
+   "visual": "🧼",
+   "explanation": "Change pads regularly. 定時更換衛生巾。"
+  },
+  {
+   "id": "exam-ch2-30",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Psychological changes in puberty may include ____.",
+   "options": [
+    "Mood swings and wanting independence",
+    "No feelings at all",
+    "Forgetting how to speak",
+    "Only baby behaviour"
+   ],
+   "visual": "💭",
+   "explanation": "Mood/independence changes. 情緒同獨立意識變化。"
+  },
+  {
+   "id": "exam-ch2-31",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "A teenager feels embarrassed about body changes. Best attitude?",
+   "options": [
+    "Understand it's normal, talk to trusted adult",
+    "Hide and never ask anyone",
+    "Tease others",
+    "Stop eating"
+   ],
+   "visual": "🤝",
+   "explanation": "Talk to trusted adult. 同信任嘅大人傾。"
+  },
+  {
+   "id": "exam-ch2-32",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which factor is inherited (遺傳)?",
+   "options": [
+    "Eye colour / height potential from parents",
+    "Daily exercise amount",
+    "Hours of sleep last night",
+    "Food eaten today"
+   ],
+   "visual": "🧬",
+   "explanation": "Heredity from parents. 遺傳自父母。"
+  },
+  {
+   "id": "exam-ch2-33",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Good nutrition (營養) helps growth by ____.",
+   "options": [
+    "Providing protein, calcium, vitamins for body building",
+    "Replacing sleep completely",
+    "Making hormones unnecessary",
+    "Stopping puberty"
+   ],
+   "visual": "🥗",
+   "explanation": "Nutrition builds body. 營養幫助成長。"
+  },
+  {
+   "id": "exam-ch2-34",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Enough sleep (睡眠) helps teenagers to ____.",
+   "options": [
+    "Grow, recover and concentrate",
+    "Stop needing food",
+    "Avoid all puberty",
+    "Digest faster only"
+   ],
+   "visual": "😴",
+   "explanation": "Sleep aids growth/learning. 睡眠幫助成長學習。"
+  },
+  {
+   "id": "exam-ch2-35",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Regular exercise (運動) helps development by ____.",
+   "options": [
+    "Strengthening bones/muscles and improving mood",
+    "Replacing balanced diet",
+    "Making menstruation stop forever",
+    "Preventing all growth"
+   ],
+   "visual": "🏃",
+   "explanation": "Exercise strengthens body. 運動強化身體。"
+  },
+  {
+   "id": "exam-ch2-36",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Which combination best supports healthy development?",
+   "options": [
+    "Balanced diet + enough sleep + regular exercise",
+    "Only supplements, no sleep",
+    "Skipping meals + no exercise",
+    "Staying up all night gaming"
+   ],
+   "visual": "✅",
+   "explanation": "Healthy habits together. 健康習慣配合。"
+  },
+  {
+   "id": "exam-ch2-37",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Calcium (鈣) is especially important for ____.",
+   "options": [
+    "Bones and teeth growth",
+    "Making sperm only",
+    "Voice change only",
+    "Hair colour"
+   ],
+   "visual": "🦴",
+   "explanation": "Calcium for bones. 鈣幫助骨骼。"
+  },
+  {
+   "id": "exam-ch2-38",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Protein (蛋白質) is important for ____.",
+   "options": [
+    "Building muscles and body tissues",
+    "Only making urine",
+    "Breathing out CO2",
+    "Filtering air"
+   ],
+   "visual": "🍗",
+   "explanation": "Protein builds tissues. 蛋白質建造組織。"
+  },
+  {
+   "id": "exam-ch2-39",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Two children same age grow at different rates mainly because ____.",
+   "options": [
+    "Heredity and puberty timing differ",
+    "One is always unhealthy",
+    "Growth is identical for all",
+    "Food has no effect"
+   ],
+   "visual": "📏",
+   "explanation": "Timing differs normally. 成長速度可不同。"
+  },
+  {
+   "id": "exam-ch2-40",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Positive attitude to puberty means ____.",
+   "options": [
+    "Accept changes, keep hygiene, respect others' privacy",
+    "Tease classmates about changes",
+    "Compare and feel ashamed always",
+    "Ignore hygiene"
+   ],
+   "visual": "🌟",
+   "explanation": "Accept and respect. 接納同尊重。"
+  },
+  {
+   "id": "exam-ch2-41",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which is NOT a puberty change?",
+   "options": [
+    "Growing first baby teeth",
+    "Acne / pimples may appear",
+    "Sweating more",
+    "Growth spurt"
+   ],
+   "visual": "❌",
+   "explanation": "Baby teeth is infancy. 乳牙係嬰兒期。"
+  },
+  {
+   "id": "exam-ch2-42",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Acne in puberty is often due to ____.",
+   "options": [
+    "Hormones increasing oil production in skin",
+    "Eating one sweet only always",
+    "Lungs working",
+    "Bones growing"
+   ],
+   "visual": "🧴",
+   "explanation": "Hormones affect skin oil. 荷爾蒙影響油脂分泌。"
+  },
+  {
+   "id": "exam-ch2-43",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Why do boys' shoulders broaden in puberty?",
+   "options": [
+    "Male hormones promote muscle/bone growth",
+    "Menstruation",
+    "Ovaries develop",
+    "Digestion changes"
+   ],
+   "visual": "💪",
+   "explanation": "Hormones broaden shoulders. 荷爾蒙令肩膊變寬。"
+  },
+  {
+   "id": "exam-ch2-44",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Why may girls start puberty earlier than boys on average?",
+   "options": [
+    "Normal biological timing difference",
+    "Girls eat more always",
+    "Boys never mature",
+    "Exercise stops boys"
+   ],
+   "visual": "⏰",
+   "explanation": "Timing differs by sex. 發育時間有差異。"
+  },
+  {
+   "id": "exam-ch2-45",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Keeping reproductive organs clean helps prevent ____.",
+   "options": [
+    "Infection and odour",
+    "Growth",
+    "Hormones",
+    "Menstruation forever"
+   ],
+   "visual": "🧼",
+   "explanation": "Hygiene prevents infection. 清潔防感染。"
+  },
+  {
+   "id": "exam-ch2-46",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Private body parts should be ____.",
+   "options": [
+    "Respected; tell trusted adult if someone touches inappropriately",
+    "Shown to strangers",
+    "Teased about",
+    "Ignored if uncomfortable"
+   ],
+   "visual": "🛡️",
+   "explanation": "Protect privacy, tell adult. 保護私隱，告訴大人。"
+  },
+  {
+   "id": "exam-ch2-47",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "A girl has period pain. Sensible help includes ____.",
+   "options": [
+    "Rest, warm compress, tell adult/doctor if severe",
+    "Never tell anyone and skip all food",
+    "Exercise very hard to punish body",
+    "Take unknown medicine from friend"
+   ],
+   "visual": "🌡️",
+   "explanation": "Rest and seek help if severe. 休息，嚴重求醫。"
+  },
+  {
+   "id": "exam-ch2-48",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Semen (精液) contains ____.",
+   "options": [
+    "Sperm and fluids from glands",
+    "Eggs",
+    "Urine only",
+    "Food particles"
+   ],
+   "visual": "🔬",
+   "explanation": "Semen contains sperm. 精液含精子。"
+  },
+  {
+   "id": "exam-ch2-49",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Which pair is correctly matched?",
+   "options": [
+    "Ovary – produces eggs and female hormones",
+    "Testis – produces eggs",
+    "Uterus – produces sperm",
+    "Scrotum – releases eggs"
+   ],
+   "visual": "✅",
+   "explanation": "Ovary makes eggs/hormones. 卵巢製造卵子荷爾蒙。"
+  },
+  {
+   "id": "exam-ch2-50",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Which statement about development is correct?",
+   "options": [
+    "Heredity, nutrition, sleep and exercise all affect growth",
+    "Only heredity matters, habits don't",
+    "Sleep has no effect on learning",
+    "Puberty timing is identical for everyone"
+   ],
+   "visual": "🌱",
+   "explanation": "Many factors affect growth. 多因素影響成長。"
+  },
+  {
+   "id": "exam-ch3-01",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "About how much of the air is nitrogen (氮氣)?",
+   "options": [
+    "About 4/5, or 78%",
+    "About 1/5, or 21%",
+    "About half, or 50%",
+    "About 0.04%"
+   ],
+   "visual": "🌬️",
+   "explanation": "Nitrogen makes up about 78% of air, which is roughly four-fifths."
+  },
+  {
+   "id": "exam-ch3-02",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "About how much of the air is oxygen (氧氣)?",
+   "options": [
+    "About 1/5, or 21%",
+    "About 4/5, or 78%",
+    "About 0.04%",
+    "About 99%"
+   ],
+   "visual": "🫧",
+   "explanation": "Oxygen makes up about 21% of air, roughly one-fifth."
+  },
+  {
+   "id": "exam-ch3-03",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "How much carbon dioxide (二氧化碳) is normally in air?",
+   "options": [
+    "About 0.04%",
+    "About 21%",
+    "About 78%",
+    "About 50%"
+   ],
+   "visual": "🌱",
+   "explanation": "Carbon dioxide is only about 0.04% of air, but plants still use it."
+  },
+  {
+   "id": "exam-ch3-04",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which gas is the most plentiful in air?",
+   "options": [
+    "Nitrogen (氮氣)",
+    "Oxygen (氧氣)",
+    "Carbon dioxide (二氧化碳)",
+    "Water vapour (水蒸氣)"
+   ],
+   "visual": "💨",
+   "explanation": "Nitrogen is the largest part of air at about 78%."
+  },
+  {
+   "id": "exam-ch3-05",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "A balloon becomes bigger when you blow into it. What does this show?",
+   "options": [
+    "Air takes up space",
+    "Air has no weight",
+    "Air is always hot",
+    "Air can turn into water"
+   ],
+   "visual": "🎈",
+   "explanation": "The air you blow in fills space inside the balloon."
+  },
+  {
+   "id": "exam-ch3-06",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "An upside-down glass is pushed straight into water. Why does some air stay inside the glass?",
+   "options": [
+    "Air takes up space and cannot easily escape",
+    "Water cannot touch glass",
+    "Air turns into ice",
+    "The glass makes new air"
+   ],
+   "visual": "🥛",
+   "explanation": "The trapped air occupies space, so water cannot fill the whole glass."
+  },
+  {
+   "id": "exam-ch3-07",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Two identical balloons are balanced. One is then filled with air. What usually happens?",
+   "options": [
+    "The filled balloon goes down because air has weight",
+    "The filled balloon rises because air has no weight",
+    "Nothing can ever change",
+    "The empty balloon becomes heavier"
+   ],
+   "visual": "⚖️",
+   "explanation": "Air has mass and weight, so the filled balloon is heavier."
+  },
+  {
+   "id": "exam-ch3-08",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "What is atmospheric pressure (大氣壓力)?",
+   "options": [
+    "The push of the air around us",
+    "The colour of the sky",
+    "The speed of rain",
+    "The heat from the Sun"
+   ],
+   "visual": "🌍",
+   "explanation": "Air above and around us pushes on objects; this push is atmospheric pressure."
+  },
+  {
+   "id": "exam-ch3-09",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Why does a drink carton cave in when you suck out the drink and air?",
+   "options": [
+    "Outside air pressure pushes the carton walls in",
+    "The carton becomes magnetic",
+    "Cold air freezes the carton",
+    "The straw pulls the walls together"
+   ],
+   "visual": "🧃",
+   "explanation": "With less air inside, the stronger outside pressure pushes the walls inward."
+  },
+  {
+   "id": "exam-ch3-10",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "When you drink through a straw, what mainly pushes the drink up?",
+   "options": [
+    "Atmospheric pressure on the drink's surface",
+    "Gravity pulling upward",
+    "The straw creating water",
+    "Magnetism in the straw"
+   ],
+   "visual": "🥤",
+   "explanation": "Lower pressure in the straw lets atmospheric pressure push the drink up."
+  },
+  {
+   "id": "exam-ch3-11",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Why does a suction cup (吸盤) stick to smooth glass?",
+   "options": [
+    "Outside air pressure holds it after air is pushed out",
+    "Glue grows on the glass",
+    "The glass pulls it with magnetism",
+    "Water vapour freezes it in place"
+   ],
+   "visual": "🪟",
+   "explanation": "Pushing air out lowers pressure inside, so outside air pressure holds the cup."
+  },
+  {
+   "id": "exam-ch3-12",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Why do clothes become flatter in a vacuum storage bag (真空袋)?",
+   "options": [
+    "Removing air lets outside pressure squeeze them",
+    "The bag melts the clothes",
+    "Clothes lose all their weight",
+    "Cold air turns clothes into liquid"
+   ],
+   "visual": "👕",
+   "explanation": "When air is removed, outside pressure compresses the clothes into less space."
+  },
+  {
+   "id": "exam-ch3-13",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Why is food often vacuum-packed (真空包裝)?",
+   "options": [
+    "Removing air helps keep it fresh for longer",
+    "Removing air cooks the food",
+    "It makes the food heavier",
+    "It changes food into metal"
+   ],
+   "visual": "🥩",
+   "explanation": "Less air slows spoiling, so vacuum-packed food usually keeps longer."
+  },
+  {
+   "id": "exam-ch3-14",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "What is a vacuum (真空)?",
+   "options": [
+    "A space with little or no air",
+    "A space full of water",
+    "Very hot air",
+    "Air moving very fast"
+   ],
+   "visual": "🕳️",
+   "explanation": "A vacuum contains little or no air or other matter."
+  },
+  {
+   "id": "exam-ch3-15",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "How does an air cannon (空氣炮) knock over a paper cup?",
+   "options": [
+    "A blast of moving air pushes the cup",
+    "It shoots a metal ball",
+    "It makes the cup magnetic",
+    "It freezes the air around the cup"
+   ],
+   "visual": "💨",
+   "explanation": "Released compressed air travels as a blast and pushes the cup."
+  },
+  {
+   "id": "exam-ch3-16",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "What is wind (風)?",
+   "options": [
+    "Air moving from one place to another",
+    "Rain falling sideways only",
+    "Clouds turning into ice",
+    "Sunlight moving through air"
+   ],
+   "visual": "🍃",
+   "explanation": "Wind is moving air."
+  },
+  {
+   "id": "exam-ch3-17",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Why does warm air rise?",
+   "options": [
+    "It expands and becomes lighter for its size",
+    "It becomes heavier than cold air",
+    "It turns into oxygen",
+    "Gravity stops acting on it"
+   ],
+   "visual": "🔥",
+   "explanation": "Warm air expands, becomes less dense, and rises."
+  },
+  {
+   "id": "exam-ch3-18",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "When warm air rises above a place, what often happens next?",
+   "options": [
+    "Cooler air flows in to take its place",
+    "All air disappears",
+    "Rain must fall at once",
+    "The ground becomes a vacuum"
+   ],
+   "visual": "🌡️",
+   "explanation": "Cooler, denser air moves in under the rising warm air."
+  },
+  {
+   "id": "exam-ch3-19",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "On a sunny day, why does a sea breeze often blow from the sea to the land?",
+   "options": [
+    "Land warms faster, warm air rises, and cooler sea air flows in",
+    "The sea pushes water into the sky",
+    "Cold land air rises fastest",
+    "The Moon pulls the air to land"
+   ],
+   "visual": "🏖️",
+   "explanation": "Uneven heating makes air move from the cooler sea toward warmer land."
+  },
+  {
+   "id": "exam-ch3-20",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "At night, a land breeze may blow from land to sea because...",
+   "options": [
+    "Land cools faster and cooler air flows toward the warmer sea",
+    "Land becomes hotter than the sea",
+    "Air stops having pressure",
+    "Sea water turns into air"
+   ],
+   "visual": "🌙",
+   "explanation": "At night the land often cools faster, reversing the daytime breeze."
+  },
+  {
+   "id": "exam-ch3-21",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "A balloon over a flask gets bigger when the flask is warmed. Why?",
+   "options": [
+    "The air inside expands (膨脹) when heated",
+    "New air is created by heat",
+    "The balloon makes oxygen",
+    "Cold air enters and stretches it"
+   ],
+   "visual": "🧪",
+   "explanation": "Heating makes air expand and take up more space."
+  },
+  {
+   "id": "exam-ch3-22",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "The same balloon shrinks when the flask is cooled. Why?",
+   "options": [
+    "The air inside contracts (收縮) when cooled",
+    "Air disappears completely",
+    "The flask absorbs all oxygen",
+    "Water vapour turns into nitrogen"
+   ],
+   "visual": "❄️",
+   "explanation": "Cooling makes air contract and take up less space."
+  },
+  {
+   "id": "exam-ch3-23",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Why should bicycle tyres not be pumped too hard on a very hot day?",
+   "options": [
+    "Heated air expands and pressure inside rises",
+    "Hot air becomes water",
+    "Rubber turns into metal",
+    "Air loses all weight"
+   ],
+   "visual": "🚲",
+   "explanation": "Warm air expands, increasing pressure inside the tyre."
+  },
+  {
+   "id": "exam-ch3-24",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "A capped syringe of air can be pushed in a little. What does this show?",
+   "options": [
+    "Air can be compressed (壓縮)",
+    "Air has no space",
+    "Air is a solid",
+    "Air cannot move"
+   ],
+   "visual": "💉",
+   "explanation": "Air particles can be pushed closer together, so air can be compressed."
+  },
+  {
+   "id": "exam-ch3-25",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Why is water much harder to compress than air?",
+   "options": [
+    "Its particles are already very close together",
+    "Water has no particles",
+    "Water is always frozen",
+    "Water pushes upward only"
+   ],
+   "visual": "💧",
+   "explanation": "Liquid particles are close together, leaving little space to squeeze."
+  },
+  {
+   "id": "exam-ch3-26",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Bubbles rise when a fizzy drink is opened. The bubbles are mainly...",
+   "options": [
+    "Gas escaping from the drink",
+    "Tiny pieces of glass",
+    "Ice crystals",
+    "Dust from the air"
+   ],
+   "visual": "🥤",
+   "explanation": "Gas dissolved in the drink escapes as bubbles."
+  },
+  {
+   "id": "exam-ch3-27",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Why does a large parachute slow a falling person?",
+   "options": [
+    "It catches more air, increasing air resistance",
+    "It removes gravity",
+    "It makes the person lighter than air",
+    "It turns air into water"
+   ],
+   "visual": "🪂",
+   "explanation": "A larger canopy pushes against more air, so air resistance slows the fall."
+  },
+  {
+   "id": "exam-ch3-28",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "An 'empty' bottle is really filled with...",
+   "options": [
+    "Air",
+    "Nothing at all",
+    "Only light",
+    "Vacuum"
+   ],
+   "visual": "🍾",
+   "explanation": "A bottle with no liquid still contains air."
+  },
+  {
+   "id": "exam-ch3-29",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Water glugs into a bottle and bubbles come out. What is escaping?",
+   "options": [
+    "Air that was inside the bottle",
+    "New water vapour only",
+    "Nitrogen made by the water",
+    "Sound turned into gas"
+   ],
+   "visual": "🫙",
+   "explanation": "Water takes the space, so air must escape as bubbles."
+  },
+  {
+   "id": "exam-ch3-30",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Two hollow hemispheres with air removed are very hard to pull apart. Why?",
+   "options": [
+    "Outside atmospheric pressure pushes them together",
+    "The metal becomes magnetic",
+    "Gravity pulls them sideways",
+    "Inside air pushes them together"
+   ],
+   "visual": "🧲",
+   "explanation": "With low pressure inside, outside air pressure holds the hemispheres together."
+  },
+  {
+   "id": "exam-ch3-31",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Why does a suction cup fall off a rough wall more easily?",
+   "options": [
+    "Air leaks in and pressures become equal",
+    "Rough walls remove oxygen",
+    "The cup becomes too cold",
+    "Gravity becomes stronger"
+   ],
+   "visual": "🧱",
+   "explanation": "Leaking air removes the pressure difference that held the cup."
+  },
+  {
+   "id": "exam-ch3-32",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "How does a vacuum cleaner pick up dust?",
+   "options": [
+    "Lower pressure inside lets outside air push air and dust in",
+    "It creates gravity",
+    "It melts dust into air",
+    "It pulls with magnets"
+   ],
+   "visual": "🧹",
+   "explanation": "Air rushes from higher outside pressure to lower pressure inside, carrying dust."
+  },
+  {
+   "id": "exam-ch3-33",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Why is air pressure lower on a high mountain?",
+   "options": [
+    "There is less air above pushing down",
+    "Mountains absorb all oxygen",
+    "Cold air has no weight",
+    "Gravity disappears on mountains"
+   ],
+   "visual": "⛰️",
+   "explanation": "Higher up, there is less air above, so atmospheric pressure is lower."
+  },
+  {
+   "id": "exam-ch3-34",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Why may your ears pop in a plane that is climbing?",
+   "options": [
+    "Air pressure around you is changing",
+    "Your ears make new air",
+    "Oxygen turns into nitrogen",
+    "Sound becomes solid"
+   ],
+   "visual": "✈️",
+   "explanation": "Changing pressure makes the air in your ears adjust, causing a pop."
+  },
+  {
+   "id": "exam-ch3-35",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "A weather balloon expands as it rises high into the sky because...",
+   "options": [
+    "Outside air pressure becomes lower",
+    "Outside pressure becomes higher",
+    "The balloon makes more air",
+    "Cold always makes balloons expand"
+   ],
+   "visual": "🎈",
+   "explanation": "Lower outside pressure lets the gas inside expand the balloon."
+  },
+  {
+   "id": "exam-ch3-36",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "How does a hot-air balloon rise?",
+   "options": [
+    "Heated air inside expands and becomes lighter than outside air",
+    "The burner removes gravity",
+    "Cold air is pumped in",
+    "The balloon turns into a vacuum"
+   ],
+   "visual": "🎈",
+   "explanation": "Hot, less dense air inside gives the balloon lift."
+  },
+  {
+   "id": "exam-ch3-37",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Cold air is usually...",
+   "options": [
+    "Denser and sinks below warm air",
+    "Lighter and always rises",
+    "Unable to move",
+    "Made only of oxygen"
+   ],
+   "visual": "🧊",
+   "explanation": "Cold air contracts, becomes denser, and tends to sink."
+  },
+  {
+   "id": "exam-ch3-38",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "A convection current (對流) in air happens when...",
+   "options": [
+    "Warm air rises and cooler air flows in below",
+    "Air stops moving completely",
+    "Rain turns into snow",
+    "Oxygen changes into carbon dioxide"
+   ],
+   "visual": "♨️",
+   "explanation": "Rising warm air and incoming cool air form a convection current."
+  },
+  {
+   "id": "exam-ch3-39",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "What energy does a wind turbine use?",
+   "options": [
+    "Energy of moving air",
+    "Energy of still water",
+    "Energy stored in rocks",
+    "Light energy only"
+   ],
+   "visual": "🌬️",
+   "explanation": "Moving air turns the turbine blades."
+  },
+  {
+   "id": "exam-ch3-40",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Atmospheric pressure pushes on an object...",
+   "options": [
+    "From all directions",
+    "Only from above",
+    "Only from below",
+    "Only when it is windy"
+   ],
+   "visual": "🧭",
+   "explanation": "Air pressure acts in all directions, not only downward."
+  },
+  {
+   "id": "exam-ch3-41",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "A sealed snack packet puffs up on a mountain. The best explanation is...",
+   "options": [
+    "Lower outside pressure lets air inside expand",
+    "More snacks grow inside",
+    "Mountain air enters through the seal",
+    "Cold always expands packets"
+   ],
+   "visual": "🍟",
+   "explanation": "The air inside expands against lower outside pressure."
+  },
+  {
+   "id": "exam-ch3-42",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "A vacuum-sealed jar lid is hard to open until air is let in. Why?",
+   "options": [
+    "Outside pressure was holding the lid down",
+    "The lid became magnetic",
+    "The food pulled the lid down",
+    "Air inside pushed harder than outside"
+   ],
+   "visual": "🫙",
+   "explanation": "Letting air in equalises pressure, so the lid opens more easily."
+  },
+  {
+   "id": "exam-ch3-43",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Which gas in air is needed for a candle to keep burning?",
+   "options": [
+    "Oxygen (氧氣)",
+    "Nitrogen (氮氣)",
+    "Carbon dioxide (二氧化碳)",
+    "Argon (氬氣)"
+   ],
+   "visual": "🕯️",
+   "explanation": "Burning needs oxygen from the air."
+  },
+  {
+   "id": "exam-ch3-44",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which gas do green plants take from air for photosynthesis (光合作用)?",
+   "options": [
+    "Carbon dioxide (二氧化碳)",
+    "Nitrogen (氮氣)",
+    "Oxygen (氧氣)",
+    "Argon (氬氣)"
+   ],
+   "visual": "🌿",
+   "explanation": "Plants use carbon dioxide to make food in photosynthesis."
+  },
+  {
+   "id": "exam-ch3-45",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Air is best described as...",
+   "options": [
+    "A mixture of gases",
+    "A single pure gas",
+    "A liquid",
+    "A solid that we cannot see"
+   ],
+   "visual": "🌫️",
+   "explanation": "Air is a mixture, mainly nitrogen and oxygen."
+  },
+  {
+   "id": "exam-ch3-46",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Which of these can also be found in air?",
+   "options": [
+    "Water vapour and tiny dust particles",
+    "Only oxygen",
+    "Only nitrogen",
+    "Liquid iron"
+   ],
+   "visual": "💦",
+   "explanation": "Air also contains water vapour, dust and other tiny particles."
+  },
+  {
+   "id": "exam-ch3-47",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Which statement about air is NOT true?",
+   "options": [
+    "Air has no weight",
+    "Air takes up space",
+    "Air can be compressed",
+    "Air pushes with pressure"
+   ],
+   "visual": "🚫",
+   "explanation": "Air does have weight, even though we cannot see it."
+  },
+  {
+   "id": "exam-ch3-48",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "A candle under a jar goes out mainly because...",
+   "options": [
+    "The oxygen inside is used up",
+    "Nitrogen turns into water",
+    "The jar removes all pressure",
+    "Carbon dioxide becomes oxygen"
+   ],
+   "visual": "🕯️",
+   "explanation": "The flame uses oxygen, and little fresh air can enter the jar."
+  },
+  {
+   "id": "exam-ch3-49",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Mei feels a breeze near an open window on a warm day. The breeze is caused by...",
+   "options": [
+    "Air moving because of uneven heating and pressure differences",
+    "Air being created by the window",
+    "Gravity pulling air sideways",
+    "Water vapour turning into wind"
+   ],
+   "visual": "🪟",
+   "explanation": "Uneven heating creates pressure differences, and air moves as wind."
+  },
+  {
+   "id": "exam-ch3-50",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Which pair correctly matches a gas with its share of air?",
+   "options": [
+    "Nitrogen — about 78%",
+    "Oxygen — about 78%",
+    "Carbon dioxide — about 21%",
+    "Nitrogen — about 0.04%"
+   ],
+   "visual": "📊",
+   "explanation": "Nitrogen is about 78% of air; oxygen is about 21%."
+  },
+  {
+   "id": "exam-ch4-01",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "What is a reversible change (可逆變化)?",
+   "options": [
+    "A change that can be undone to get the original material back",
+    "A change that makes ash",
+    "A change that always needs fire",
+    "A change that cannot be undone"
+   ],
+   "visual": "↩️",
+   "explanation": "In a reversible change, the original material can be recovered."
+  },
+  {
+   "id": "exam-ch4-02",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "What is an irreversible change (不可逆變化)?",
+   "options": [
+    "A change that cannot easily be undone and often makes new substances",
+    "Melting ice into water",
+    "Freezing water into ice",
+    "Dissolving salt that can be recovered"
+   ],
+   "visual": "🚫",
+   "explanation": "Irreversible changes form new substances and cannot easily be reversed."
+  },
+  {
+   "id": "exam-ch4-03",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Ice melting (熔化) into water is...",
+   "options": [
+    "A reversible change",
+    "An irreversible change",
+    "Burning",
+    "Rusting"
+   ],
+   "visual": "🧊",
+   "explanation": "Water can be frozen back into ice, so melting is reversible."
+  },
+  {
+   "id": "exam-ch4-04",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Water freezing (凝固) into ice happens when water is...",
+   "options": [
+    "Cooled to 0°C or below",
+    "Heated until it boils",
+    "Mixed with sand",
+    "Left in sunlight to evaporate"
+   ],
+   "visual": "🥶",
+   "explanation": "Cooling water to freezing point turns it into ice."
+  },
+  {
+   "id": "exam-ch4-05",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Evaporation (蒸發) is when...",
+   "options": [
+    "A liquid changes into a gas",
+    "A gas changes into a liquid",
+    "Ice changes into water",
+    "A solid burns to ash"
+   ],
+   "visual": "☀️",
+   "explanation": "Evaporation changes liquid water into water vapour."
+  },
+  {
+   "id": "exam-ch4-06",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Condensation (凝結) is when...",
+   "options": [
+    "A gas changes into a liquid",
+    "A liquid changes into a gas",
+    "Water freezes into ice",
+    "Charcoal burns"
+   ],
+   "visual": "💧",
+   "explanation": "Condensation happens when water vapour cools into liquid droplets."
+  },
+  {
+   "id": "exam-ch4-07",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Dew on grass in the morning forms mainly by...",
+   "options": [
+    "Water vapour condensing on cool grass",
+    "Ice melting underground",
+    "Rain rising from soil",
+    "Grass making liquid water"
+   ],
+   "visual": "🌿",
+   "explanation": "Cool surfaces cause water vapour in air to condense as dew."
+  },
+  {
+   "id": "exam-ch4-08",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which order is correct in the water cycle (水循環)?",
+   "options": [
+    "Evaporation → condensation → precipitation → collection",
+    "Precipitation → evaporation → collection → condensation",
+    "Collection → precipitation → evaporation → condensation",
+    "Condensation → collection → evaporation → precipitation"
+   ],
+   "visual": "🔄",
+   "explanation": "Water evaporates, condenses into clouds, falls as precipitation, then collects."
+  },
+  {
+   "id": "exam-ch4-09",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "In the water cycle, precipitation (降水) means...",
+   "options": [
+    "Water falling as rain, snow or hail",
+    "Water vapour rising",
+    "Clouds forming",
+    "Water soaking into soil only"
+   ],
+   "visual": "🌧️",
+   "explanation": "Precipitation is water falling from clouds to the ground."
+  },
+  {
+   "id": "exam-ch4-10",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "What provides most of the energy for the water cycle?",
+   "options": [
+    "The Sun",
+    "The Moon",
+    "Wind turbines",
+    "Ocean waves only"
+   ],
+   "visual": "🌞",
+   "explanation": "Sunlight heats water and drives evaporation in the water cycle."
+  },
+  {
+   "id": "exam-ch4-11",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Wet clothes dry faster on a windy, sunny day because evaporation is faster when it is...",
+   "options": [
+    "Warm and windy, with moving air",
+    "Cold and still",
+    "Dark and sealed in a bag",
+    "Frozen"
+   ],
+   "visual": "👕",
+   "explanation": "Heat and moving air speed up evaporation from wet clothes."
+  },
+  {
+   "id": "exam-ch4-12",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "A bathroom mirror fogs up during a hot shower because...",
+   "options": [
+    "Water vapour condenses on the cooler mirror",
+    "The mirror evaporates",
+    "Steam freezes into ice",
+    "Soap turns into gas"
+   ],
+   "visual": "🪞",
+   "explanation": "Warm water vapour cools on the mirror and condenses into droplets."
+  },
+  {
+   "id": "exam-ch4-13",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Gold jewellery (金飾) can be made by melting gold and pouring it into a mould. This shape change is...",
+   "options": [
+    "Reversible, because the gold is still gold",
+    "Irreversible, because gold becomes ash",
+    "Rusting",
+    "Burning"
+   ],
+   "visual": "💍",
+   "explanation": "Melting and solidifying gold changes its shape but not the material."
+  },
+  {
+   "id": "exam-ch4-14",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Recycling metals (回收金屬) usually involves...",
+   "options": [
+    "Melting old metal and shaping it into new products",
+    "Burning metal until it disappears",
+    "Turning metal into plastic",
+    "Freezing metal into ice"
+   ],
+   "visual": "♻️",
+   "explanation": "Recycled metal is melted and formed again, saving resources."
+  },
+  {
+   "id": "exam-ch4-15",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Burning charcoal (木炭) is an irreversible change because...",
+   "options": [
+    "New substances such as ash and gases form",
+    "Charcoal only changes shape",
+    "It can easily turn back into wood",
+    "No heat is produced"
+   ],
+   "visual": "🔥",
+   "explanation": "Burning makes new substances, so charcoal cannot be recovered."
+  },
+  {
+   "id": "exam-ch4-16",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "When dead plants rot (腐爛), they...",
+   "options": [
+    "Return nutrients to the soil",
+    "Turn back into living plants",
+    "Become pure metal",
+    "Stop all microbes"
+   ],
+   "visual": "🍂",
+   "explanation": "Decomposers break down dead plants and release nutrients into soil."
+  },
+  {
+   "id": "exam-ch4-17",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Rotting is best described as...",
+   "options": [
+    "An irreversible change caused by microbes",
+    "A reversible melting change",
+    "Freezing",
+    "Condensation"
+   ],
+   "visual": "🦠",
+   "explanation": "Microbes break matter into new substances during rotting."
+  },
+  {
+   "id": "exam-ch4-18",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Iron rusts (生鏽) when it is exposed to...",
+   "options": [
+    "Both air and water",
+    "Only dry air",
+    "Only oil",
+    "Only darkness"
+   ],
+   "visual": "🔩",
+   "explanation": "Rusting needs both oxygen in air and water."
+  },
+  {
+   "id": "exam-ch4-19",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Rust is usually...",
+   "options": [
+    "Reddish-brown and flaky",
+    "Shiny silver and smooth",
+    "Green and liquid",
+    "Clear like glass"
+   ],
+   "visual": "🟤",
+   "explanation": "Rust forms a reddish-brown, flaky layer on iron."
+  },
+  {
+   "id": "exam-ch4-20",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "An iron nail in boiled water covered with oil rusts very little because the oil...",
+   "options": [
+    "Stops air reaching the nail",
+    "Makes the nail into stainless steel",
+    "Freezes the water",
+    "Adds more oxygen"
+   ],
+   "visual": "🛢️",
+   "explanation": "The oil layer blocks air, removing one condition for rusting."
+  },
+  {
+   "id": "exam-ch4-21",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "An iron nail kept in dry air with a drying agent rusts very little because...",
+   "options": [
+    "Water is missing",
+    "Air is missing",
+    "Iron cannot rust at all",
+    "The nail becomes gold"
+   ],
+   "visual": "🏜️",
+   "explanation": "Without water, one condition for rusting is missing."
+  },
+  {
+   "id": "exam-ch4-22",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "What is corrosion (腐蝕)?",
+   "options": [
+    "Metals slowly deteriorating by reacting with their surroundings",
+    "Metal melting in a mould",
+    "Water evaporating",
+    "Ice forming on metal"
+   ],
+   "visual": "⚙️",
+   "explanation": "Corrosion is the slow breakdown of metal by chemical reactions."
+  },
+  {
+   "id": "exam-ch4-23",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Acid rain (酸雨) damages marble (大理石) statues by...",
+   "options": [
+    "Reacting with the marble and wearing away its surface",
+    "Freezing the marble solid",
+    "Turning marble into gold",
+    "Painting it with oil"
+   ],
+   "visual": "🗿",
+   "explanation": "Acid reacts with marble, causing pitting and loss of detail."
+  },
+  {
+   "id": "exam-ch4-24",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Damage to a marble statue by acid rain is...",
+   "options": [
+    "Irreversible",
+    "Easily reversed by drying",
+    "The same as melting ice",
+    "Reversed by freezing"
+   ],
+   "visual": "🏛️",
+   "explanation": "Worn-away marble cannot grow back, so the damage is irreversible."
+  },
+  {
+   "id": "exam-ch4-25",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Painting an iron gate helps prevent rust because paint...",
+   "options": [
+    "Forms a barrier against air and water",
+    "Makes iron into plastic",
+    "Removes gravity",
+    "Adds salt to the iron"
+   ],
+   "visual": "🎨",
+   "explanation": "Paint keeps air and water away from the iron surface."
+  },
+  {
+   "id": "exam-ch4-26",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Why is oil or grease put on a bicycle chain?",
+   "options": [
+    "It lubricates and helps keep air and water away",
+    "It makes the chain rust faster",
+    "It turns steel into rubber",
+    "It freezes the chain"
+   ],
+   "visual": "🚲",
+   "explanation": "Lubricant reduces friction and forms a protective layer against rust."
+  },
+  {
+   "id": "exam-ch4-27",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Covering iron with plastic coating prevents rust by...",
+   "options": [
+    "Blocking air and water from reaching the iron",
+    "Heating the iron",
+    "Making iron dissolve",
+    "Adding oxygen"
+   ],
+   "visual": "🧴",
+   "explanation": "A plastic coating is a barrier between iron, air and water."
+  },
+  {
+   "id": "exam-ch4-28",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Why does stainless steel (不鏽鋼) resist rust better than ordinary iron?",
+   "options": [
+    "It contains metals that form a protective surface layer",
+    "It is made of plastic",
+    "It has no metal in it",
+    "It is always covered in salt"
+   ],
+   "visual": "🍴",
+   "explanation": "Stainless steel forms a thin protective layer that resists corrosion."
+  },
+  {
+   "id": "exam-ch4-29",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Galvanising iron means coating it with...",
+   "options": [
+    "Zinc (鋅)",
+    "Salt",
+    "Sand",
+    "Charcoal"
+   ],
+   "visual": "🛡️",
+   "explanation": "A zinc coating protects iron from air and water."
+  },
+  {
+   "id": "exam-ch4-30",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Which place would make an iron railing rust fastest?",
+   "options": [
+    "A wet, salty seaside place",
+    "A dry indoor cupboard",
+    "Inside an oil tank",
+    "A sealed dry box"
+   ],
+   "visual": "🌊",
+   "explanation": "Water and salt speed up rusting, especially near the sea."
+  },
+  {
+   "id": "exam-ch4-31",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "If paint on an iron gate is scratched, rust may start there because...",
+   "options": [
+    "Iron is exposed to air and water again",
+    "Paint turns into acid",
+    "Scratches make iron colder",
+    "Air cannot reach scratched places"
+   ],
+   "visual": "🚪",
+   "explanation": "A scratch breaks the barrier and exposes iron to rusting conditions."
+  },
+  {
+   "id": "exam-ch4-32",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Salt dissolved in water can be recovered by...",
+   "options": [
+    "Evaporating the water",
+    "Burning the solution",
+    "Freezing the salt into ice",
+    "Adding sand"
+   ],
+   "visual": "🧂",
+   "explanation": "Evaporation leaves the salt behind, so dissolving salt is reversible."
+  },
+  {
+   "id": "exam-ch4-33",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Sand mixed with water can be separated by...",
+   "options": [
+    "Filtering",
+    "Burning",
+    "Condensing the sand",
+    "Freezing the mixture solid"
+   ],
+   "visual": "🧪",
+   "explanation": "A filter traps sand while water passes through."
+  },
+  {
+   "id": "exam-ch4-34",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Cooking an egg is...",
+   "options": [
+    "An irreversible change",
+    "A reversible change",
+    "Evaporation only",
+    "Melting only"
+   ],
+   "visual": "🍳",
+   "explanation": "Cooked egg cannot be turned back into raw egg."
+  },
+  {
+   "id": "exam-ch4-35",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Baking cake batter into a cake is irreversible because...",
+   "options": [
+    "Heat causes new substances and a new texture to form",
+    "The cake can be frozen back into batter",
+    "Only the shape changes",
+    "No new substance forms"
+   ],
+   "visual": "🎂",
+   "explanation": "Baking changes the batter chemically; it cannot become batter again."
+  },
+  {
+   "id": "exam-ch4-36",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Milk turning sour is caused mainly by...",
+   "options": [
+    "Bacteria making acid in the milk",
+    "Milk freezing",
+    "Milk evaporating",
+    "Light turning milk into water"
+   ],
+   "visual": "🥛",
+   "explanation": "Bacteria produce acid, making milk sour in an irreversible change."
+  },
+  {
+   "id": "exam-ch4-37",
+   "subject": "常識",
+   "level": 2,
+   "exam": true,
+   "question": "Melting chocolate and letting it harden again is...",
+   "options": [
+    "A reversible change",
+    "Burning",
+    "Rusting",
+    "Rotting"
+   ],
+   "visual": "🍫",
+   "explanation": "Chocolate can melt and solidify again without becoming a new substance."
+  },
+  {
+   "id": "exam-ch4-38",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "A burning candle shows both kinds of change. Which pair is correct?",
+   "options": [
+    "Wax melting is reversible; wax burning is irreversible",
+    "Both are reversible",
+    "Both are condensation",
+    "Wax melting is rusting"
+   ],
+   "visual": "🕯️",
+   "explanation": "Melted wax can harden again, but burnt wax forms new substances."
+  },
+  {
+   "id": "exam-ch4-39",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Wet clay can be reshaped, but fired pottery cannot be reshaped with water because firing is...",
+   "options": [
+    "An irreversible change",
+    "Evaporation only",
+    "A reversible melting change",
+    "Condensation"
+   ],
+   "visual": "🏺",
+   "explanation": "Firing hardens clay permanently through an irreversible change."
+  },
+  {
+   "id": "exam-ch4-40",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Recycling aluminium cans saves energy because...",
+   "options": [
+    "Melting used aluminium needs less energy than making new aluminium from ore",
+    "Cans burn into aluminium",
+    "Aluminium grows in soil",
+    "Freezing cans creates metal"
+   ],
+   "visual": "🥫",
+   "explanation": "Recycling aluminium uses much less energy than extracting new metal."
+  },
+  {
+   "id": "exam-ch4-41",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Composting vegetable scraps is useful because rotting...",
+   "options": [
+    "Makes nutrient-rich material for plants",
+    "Turns scraps into plastic",
+    "Stops nutrients entering soil",
+    "Makes scraps fresh again"
+   ],
+   "visual": "🥬",
+   "explanation": "Compost returns nutrients from rotted scraps to the soil."
+  },
+  {
+   "id": "exam-ch4-42",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Acid rain forms when rainwater mixes with polluting gases such as...",
+   "options": [
+    "Sulfur dioxide and nitrogen oxides",
+    "Pure oxygen only",
+    "Nitrogen only",
+    "Water vapour only"
+   ],
+   "visual": "🌧️",
+   "explanation": "Sulfur dioxide and nitrogen oxides make rain more acidic."
+  },
+  {
+   "id": "exam-ch4-43",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Copper roofs sometimes turn green over time. This is an example of...",
+   "options": [
+    "Corrosion (腐蝕)",
+    "Evaporation",
+    "Freezing",
+    "Melting"
+   ],
+   "visual": "🏠",
+   "explanation": "Copper reacts with air and water, forming a green corrosion layer."
+  },
+  {
+   "id": "exam-ch4-44",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Silver jewellery turning black is called tarnishing. It is...",
+   "options": [
+    "A chemical change on the surface",
+    "Condensation",
+    "Reversible melting",
+    "Freezing"
+   ],
+   "visual": "💎",
+   "explanation": "Tarnish forms when silver reacts with substances in air."
+  },
+  {
+   "id": "exam-ch4-45",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Keeping tools dry after use helps prevent rust because rusting needs...",
+   "options": [
+    "Water as well as air",
+    "Only darkness",
+    "Only paint",
+    "Only heat"
+   ],
+   "visual": "🧰",
+   "explanation": "Removing water removes one condition needed for rusting."
+  },
+  {
+   "id": "exam-ch4-46",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "Putting food in a fridge slows rotting but does not reverse it because cold...",
+   "options": [
+    "Slows microbe growth",
+    "Kills every microbe instantly",
+    "Turns rotten food fresh",
+    "Removes all air forever"
+   ],
+   "visual": "🧊",
+   "explanation": "Cold slows microbes, but rotten food cannot become fresh again."
+  },
+  {
+   "id": "exam-ch4-47",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Which change is NOT reversible?",
+   "options": [
+    "Burning wood",
+    "Melting ice",
+    "Freezing juice",
+    "Melting gold for casting"
+   ],
+   "visual": "🚫",
+   "explanation": "Burning wood makes ash, smoke and gases that cannot become wood again."
+  },
+  {
+   "id": "exam-ch4-48",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Which set contains only reversible changes?",
+   "options": [
+    "Melting wax, freezing water, evaporating water",
+    "Burning charcoal, rusting iron, cooking egg",
+    "Rotting leaves, souring milk, burning paper",
+    "Acid rain on marble, tarnishing silver, baking cake"
+   ],
+   "visual": "✅",
+   "explanation": "Melting, freezing and evaporation can be reversed."
+  },
+  {
+   "id": "exam-ch4-49",
+   "subject": "常識",
+   "level": 3,
+   "exam": true,
+   "question": "A student leaves an iron nail outdoors and it becomes rough and reddish-brown. What happened?",
+   "options": [
+    "The nail rusted in air and rainwater",
+    "The nail melted",
+    "The nail evaporated",
+    "The nail condensed"
+   ],
+   "visual": "🌦️",
+   "explanation": "Air and water caused the iron nail to rust."
+  },
+  {
+   "id": "exam-ch4-50",
+   "subject": "常識",
+   "level": 4,
+   "exam": true,
+   "question": "Why is recycling metal better than throwing it away?",
+   "options": [
+    "It saves resources and energy and reduces waste",
+    "It makes metal rust faster",
+    "It turns metal into water",
+    "It uses more ore from the ground"
+   ],
+   "visual": "♻️",
+   "explanation": "Recycling metal saves raw materials, energy and landfill space."
+  },
+  {
+   "exam": true,
+   "explanation": "Microorganisms are tiny living things. We usually need a microscope to see them.",
+   "id": "exam-ch5-01",
+   "level": 2,
+   "options": [
+    "Tiny living things too small to see clearly with the naked eye",
+    "Very large animals living in the sea",
+    "Rocks found under the ground",
+    "Machines used in a laboratory"
+   ],
+   "question": "What are microorganisms (微生物)?",
+   "subject": "常識",
+   "visual": "🦠"
+  },
+  {
+   "exam": true,
+   "explanation": "A microscope makes tiny things look much bigger.",
+   "id": "exam-ch5-02",
+   "level": 2,
+   "options": [
+    "A microscope (顯微鏡)",
+    "A telescope",
+    "A thermometer",
+    "A ruler"
+   ],
+   "question": "Which instrument helps us observe microorganisms clearly?",
+   "subject": "常識",
+   "visual": "🔬"
+  },
+  {
+   "exam": true,
+   "explanation": "Bacteria are microorganisms. The others are large living things.",
+   "id": "exam-ch5-03",
+   "level": 2,
+   "options": [
+    "Bacteria (細菌)",
+    "Elephant",
+    "Oak tree",
+    "Goldfish"
+   ],
+   "question": "Which of the following is a type of microorganism?",
+   "subject": "常識",
+   "visual": "🦠"
+  },
+  {
+   "exam": true,
+   "explanation": "Viruses, bacteria, fungi and algae are all studied as microorganisms.",
+   "id": "exam-ch5-04",
+   "level": 2,
+   "options": [
+    "Microorganisms (微生物)",
+    "Mammals",
+    "Reptiles",
+    "Insects"
+   ],
+   "question": "Which group includes viruses, bacteria, fungi and algae?",
+   "subject": "常識",
+   "visual": "🧫"
+  },
+  {
+   "exam": true,
+   "explanation": "Pond water contains many microorganisms that can be seen with a microscope.",
+   "id": "exam-ch5-05",
+   "level": 3,
+   "options": [
+    "Microorganisms in the water",
+    "Stars in the sky",
+    "Sand grains becoming fish",
+    "Air bubbles turning into plants"
+   ],
+   "question": "Mia looks at pond water under a microscope and sees many tiny moving organisms. What is she most likely observing?",
+   "subject": "常識",
+   "visual": "💧"
+  },
+  {
+   "exam": true,
+   "explanation": "Yeast is a type of fungus.",
+   "id": "exam-ch5-06",
+   "level": 2,
+   "options": [
+    "Fungi (真菌)",
+    "Viruses",
+    "Algae",
+    "Bacteria"
+   ],
+   "question": "Yeast (酵母) belongs to which group?",
+   "subject": "常識",
+   "visual": "🍞"
+  },
+  {
+   "exam": true,
+   "explanation": "Yeast produces carbon dioxide gas, making dough rise and become fluffy.",
+   "id": "exam-ch5-07",
+   "level": 2,
+   "options": [
+    "It produces gas bubbles in the dough",
+    "It freezes the dough",
+    "It makes the dough heavier with stones",
+    "It turns flour into water"
+   ],
+   "question": "How does yeast help bread rise?",
+   "subject": "常識",
+   "visual": "🍞"
+  },
+  {
+   "exam": true,
+   "explanation": "Active yeast releases gas bubbles that expand the dough.",
+   "id": "exam-ch5-08",
+   "level": 3,
+   "options": [
+    "Yeast is active and releases gas",
+    "Yeast attracts insects that lift the dough",
+    "Warmth melts the flour into air",
+    "The dough absorbs sunlight like a plant"
+   ],
+   "question": "A baker adds yeast to dough and leaves it in a warm place. The dough becomes bigger. Why?",
+   "subject": "常識",
+   "visual": "🥖"
+  },
+  {
+   "exam": true,
+   "explanation": "Algae make food by photosynthesis, so they are producers.",
+   "id": "exam-ch5-09",
+   "level": 2,
+   "options": [
+    "Producers (生產者)",
+    "Decomposers",
+    "Predators",
+    "Consumers only"
+   ],
+   "question": "Algae (藻類) in water can make their own food like plants. They are called what in a food chain?",
+   "subject": "常識",
+   "visual": "🌿"
+  },
+  {
+   "exam": true,
+   "explanation": "Algae provide food for small animals, starting many aquatic food chains.",
+   "id": "exam-ch5-10",
+   "level": 3,
+   "options": [
+    "They start the food chain as producers",
+    "They decompose dead fish",
+    "They hunt bigger fish",
+    "They pollute the water"
+   ],
+   "question": "Small fish eat algae, and bigger fish eat small fish. What is the role of algae here?",
+   "subject": "常識",
+   "visual": "🐟"
+  },
+  {
+   "exam": true,
+   "explanation": "Decomposers break down dead matter and return nutrients to nature.",
+   "id": "exam-ch5-11",
+   "level": 2,
+   "options": [
+    "Break down dead plants and animals",
+    "Make sunlight",
+    "Hunt living animals only",
+    "Stop all growth in soil"
+   ],
+   "question": "What do decomposers (分解者) do?",
+   "subject": "常識",
+   "visual": "🍄"
+  },
+  {
+   "exam": true,
+   "explanation": "Many fungi and bacteria decompose dead organisms and waste.",
+   "id": "exam-ch5-12",
+   "level": 2,
+   "options": [
+    "Fungi and bacteria",
+    "Viruses and algae only",
+    "Yeast in bread only",
+    "Pneumococcus only"
+   ],
+   "question": "Which microorganisms are important decomposers?",
+   "subject": "常識",
+   "visual": "🍄"
+  },
+  {
+   "exam": true,
+   "explanation": "Decomposers break down fallen leaves into nutrients for soil.",
+   "id": "exam-ch5-13",
+   "level": 3,
+   "options": [
+    "Decomposition by fungi and bacteria",
+    "Photosynthesis by leaves",
+    "Evaporation of leaves into clouds",
+    "Leaves walking away"
+   ],
+   "question": "Fallen leaves in a forest slowly disappear into the soil. Which process is mainly responsible?",
+   "subject": "常識",
+   "visual": "🍂"
+  },
+  {
+   "exam": true,
+   "explanation": "Decomposition returns nutrients to soil, helping new plants grow.",
+   "id": "exam-ch5-14",
+   "level": 3,
+   "options": [
+    "They return nutrients to soil for plants to use again",
+    "They remove all nutrients forever",
+    "They stop plants from growing",
+    "They make soil turn into plastic"
+   ],
+   "question": "Why are decomposers important in the nutrient cycle (營養循環)?",
+   "subject": "常識",
+   "visual": "♻️"
+  },
+  {
+   "exam": true,
+   "explanation": "Without decomposers, dead matter is not recycled into soil nutrients.",
+   "id": "exam-ch5-15",
+   "level": 4,
+   "options": [
+    "Dead matter would pile up and soil nutrients would decrease",
+    "Forests would become cleaner immediately",
+    "Plants would grow faster without nutrients",
+    "Animals would stop needing food"
+   ],
+   "question": "If all decomposers suddenly disappeared, what would most likely happen?",
+   "subject": "常識",
+   "visual": "🌲"
+  },
+  {
+   "exam": true,
+   "explanation": "Bacteria help turn milk into yoghurt.",
+   "id": "exam-ch5-16",
+   "level": 2,
+   "options": [
+    "Yoghurt (乳酪/酸奶)",
+    "Plain boiled rice only",
+    "Fresh apple slices",
+    "Grilled corn"
+   ],
+   "question": "Which food is made with the help of microorganisms?",
+   "subject": "常識",
+   "visual": "🥛"
+  },
+  {
+   "exam": true,
+   "explanation": "Microorganisms are used to process and make some foods.",
+   "id": "exam-ch5-17",
+   "level": 3,
+   "options": [
+    "Food processing (食物加工)",
+    "Building bridges",
+    "Making glass",
+    "Mining metals"
+   ],
+   "question": "Cheese, yoghurt and bread making show that microorganisms can be used in what?",
+   "subject": "常識",
+   "visual": "🧀"
+  },
+  {
+   "exam": true,
+   "explanation": "Microorganisms help in food and waste breakdown, not making plastic from oil.",
+   "id": "exam-ch5-18",
+   "level": 3,
+   "options": [
+    "Making plastic bottles from oil",
+    "Making bread rise",
+    "Helping make yoghurt",
+    "Breaking down sewage"
+   ],
+   "question": "Which is NOT a use of helpful microorganisms?",
+   "subject": "常識",
+   "visual": "🦠"
+  },
+  {
+   "exam": true,
+   "explanation": "Bacteria break down organic waste during sewage treatment.",
+   "id": "exam-ch5-19",
+   "level": 2,
+   "options": [
+    "They break down waste in sewage",
+    "They turn sewage into drinking cups",
+    "They freeze sewage into ice",
+    "They colour sewage blue"
+   ],
+   "question": "How can microorganisms help treat sewage (污水)?",
+   "subject": "常識",
+   "visual": "🚰"
+  },
+  {
+   "exam": true,
+   "explanation": "Microorganisms break down food waste and produce biogas.",
+   "id": "exam-ch5-20",
+   "level": 3,
+   "options": [
+    "Biogas (沼氣)",
+    "Oxygen for breathing only",
+    "Helium for balloons",
+    "Chlorine gas"
+   ],
+   "question": "Food waste (廚餘) can be broken down by microorganisms to produce what useful gas?",
+   "subject": "常識",
+   "visual": "🍌"
+  },
+  {
+   "exam": true,
+   "explanation": "Breaking down food waste reduces waste and can produce biogas for energy.",
+   "id": "exam-ch5-21",
+   "level": 3,
+   "options": [
+    "Reduce waste and produce useful energy",
+    "Increase landfill waste",
+    "Make food waste last forever",
+    "Pollute rivers more"
+   ],
+   "question": "At a food waste treatment plant, microorganisms break down leftovers. This helps to...",
+   "subject": "常識",
+   "visual": "♻️"
+  },
+  {
+   "exam": true,
+   "explanation": "Probiotics are helpful live bacteria, often in yoghurt drinks.",
+   "id": "exam-ch5-22",
+   "level": 2,
+   "options": [
+    "Helpful bacteria that benefit our health",
+    "Harmful viruses only",
+    "A type of antibiotic pill only",
+    "Dead plant cells"
+   ],
+   "question": "What are probiotics (益生菌)?",
+   "subject": "常識",
+   "visual": "🥛"
+  },
+  {
+   "exam": true,
+   "explanation": "Bifidobacteria are helpful bacteria in our intestines.",
+   "id": "exam-ch5-23",
+   "level": 3,
+   "options": [
+    "Probiotics that help digestion",
+    "Viruses that cause flu",
+    "Algae in the sea",
+    "Fungi on mouldy bread"
+   ],
+   "question": "Bifidobacteria (雙歧桿菌) are an example of what?",
+   "subject": "常識",
+   "visual": "🦠"
+  },
+  {
+   "exam": true,
+   "explanation": "Bifidobacteria live in the gut and help digestion.",
+   "id": "exam-ch5-24",
+   "level": 3,
+   "options": [
+    "In the intestines (腸道)",
+    "In the hair",
+    "In the bones",
+    "In the eyes"
+   ],
+   "question": "Where do helpful bifidobacteria mainly live in our body?",
+   "subject": "常識",
+   "visual": "🧍"
+  },
+  {
+   "exam": true,
+   "explanation": "Probiotics may support gut health, but they do not prevent all diseases.",
+   "id": "exam-ch5-25",
+   "level": 4,
+   "options": [
+    "It may help keep his gut healthy",
+    "It will make him immune to all diseases",
+    "It replaces the need to eat food",
+    "It kills all bacteria in his body"
+   ],
+   "question": "Ken drinks a probiotic drink every day. What is a likely benefit?",
+   "subject": "常識",
+   "visual": "🥤"
+  },
+  {
+   "exam": true,
+   "explanation": "Microorganisms grow in milk and cause spoilage.",
+   "id": "exam-ch5-26",
+   "level": 2,
+   "options": [
+    "Microorganisms growing in the milk",
+    "Sunlight turning milk into cheese instantly",
+    "The bottle becoming smaller",
+    "Air becoming milk"
+   ],
+   "question": "Milk left out for a long time smells sour and goes bad. This is mainly caused by...",
+   "subject": "常識",
+   "visual": "🥛"
+  },
+  {
+   "exam": true,
+   "explanation": "Mould is a fungus that grows on spoiled food.",
+   "id": "exam-ch5-27",
+   "level": 2,
+   "options": [
+    "A type of fungus growing on the bread",
+    "A type of algae making food",
+    "Helpful yeast for eating",
+    "Sugar crystals"
+   ],
+   "question": "What is mould (霉菌) on old bread?",
+   "subject": "常識",
+   "visual": "🍞"
+  },
+  {
+   "exam": true,
+   "explanation": "Mould grows well when it is warm and moist.",
+   "id": "exam-ch5-28",
+   "level": 3,
+   "options": [
+    "Warm and damp conditions",
+    "Very dry and cold conditions",
+    "Inside a freezer",
+    "In complete dryness with no moisture"
+   ],
+   "question": "Which condition helps mould grow fastest on bread?",
+   "subject": "常識",
+   "visual": "🌡️"
+  },
+  {
+   "exam": true,
+   "explanation": "Mouldy food may contain harmful substances and cause illness.",
+   "id": "exam-ch5-29",
+   "level": 3,
+   "options": [
+    "It may make us sick",
+    "It always tastes sweeter",
+    "It gives us more vitamins safely",
+    "Mould is a probiotic in all foods"
+   ],
+   "question": "Why should we NOT eat mouldy food?",
+   "subject": "常識",
+   "visual": "⚠️"
+  },
+  {
+   "exam": true,
+   "explanation": "Some fungi and bacteria cause plant diseases and crop damage.",
+   "id": "exam-ch5-30",
+   "level": 3,
+   "options": [
+    "Damage crops and reduce harvest",
+    "Always help crops grow bigger",
+    "Turn crops into animals",
+    "Stop rain from falling"
+   ],
+   "question": "Farmers find spots and rot on their crops caused by fungi. This shows microorganisms can...",
+   "subject": "常識",
+   "visual": "🌾"
+  },
+  {
+   "exam": true,
+   "explanation": "Harmful microorganisms can make people sick.",
+   "id": "exam-ch5-31",
+   "level": 2,
+   "options": [
+    "Diseases (疾病)",
+    "Taller height instantly",
+    "Better eyesight always",
+    "Stronger bones overnight"
+   ],
+   "question": "Some microorganisms can cause what in humans?",
+   "subject": "常識",
+   "visual": "🤒"
+  },
+  {
+   "exam": true,
+   "explanation": "Pneumococcus can infect the lungs and cause pneumonia.",
+   "id": "exam-ch5-32",
+   "level": 3,
+   "options": [
+    "Pneumonia (肺炎)",
+    "Bread to rise",
+    "Yoghurt to form",
+    "Algae to grow"
+   ],
+   "question": "Pneumococcus (肺炎鏈球菌) is a bacterium that can cause...",
+   "subject": "常識",
+   "visual": "🫁"
+  },
+  {
+   "exam": true,
+   "explanation": "Food spoilage is harmful; the others are helpful uses.",
+   "id": "exam-ch5-33",
+   "level": 3,
+   "options": [
+    "Food spoilage (食物腐壞)",
+    "Making yoghurt",
+    "Breaking down sewage",
+    "Helping digestion as probiotics"
+   ],
+   "question": "Which is a harmful effect of microorganisms?",
+   "subject": "常識",
+   "visual": "🤢"
+  },
+  {
+   "exam": true,
+   "explanation": "Harmful microorganisms can damage crops and spoil food.",
+   "id": "exam-ch5-34",
+   "level": 4,
+   "options": [
+    "Microorganisms can cause damage and spoilage",
+    "Microorganisms are always helpful",
+    "Plants do not need water",
+    "Food never goes bad"
+   ],
+   "question": "A farmer's vegetables rot before harvest and a child's lunch goes mouldy. What do both cases show?",
+   "subject": "常識",
+   "visual": "🥬"
+  },
+  {
+   "exam": true,
+   "explanation": "Antibiotics kill or stop bacteria that cause infections.",
+   "id": "exam-ch5-35",
+   "level": 2,
+   "options": [
+    "Treating bacterial infections",
+    "Treating all viral colds",
+    "Making bread rise",
+    "Cleaning floors"
+   ],
+   "question": "What are antibiotics (抗生素) used for?",
+   "subject": "常識",
+   "visual": "💊"
+  },
+  {
+   "exam": true,
+   "explanation": "Doctors prescribe antibiotics only when needed, with the right dose.",
+   "id": "exam-ch5-36",
+   "level": 3,
+   "options": [
+    "A doctor checks if they are needed and the correct dose",
+    "Anyone can choose any dose safely",
+    "Antibiotics work for every illness",
+    "They are the same as vitamins"
+   ],
+   "question": "Why must antibiotics be prescribed by a doctor (醫生處方)?",
+   "subject": "常識",
+   "visual": "👩‍⚕️"
+  },
+  {
+   "exam": true,
+   "explanation": "Antibiotics do not work against viruses. Always ask a doctor.",
+   "id": "exam-ch5-37",
+   "level": 3,
+   "options": [
+    "Ask a doctor; antibiotics do not kill viruses",
+    "Take leftover antibiotics at home",
+    "Take double the dose",
+    "Share a friend's antibiotics"
+   ],
+   "question": "Tom has a common cold caused by a virus and wants antibiotics. What should he do?",
+   "subject": "常識",
+   "visual": "🤧"
+  },
+  {
+   "exam": true,
+   "explanation": "Resistant bacteria are not killed easily by antibiotics.",
+   "id": "exam-ch5-38",
+   "level": 4,
+   "options": [
+    "Bacteria become able to survive antibiotics",
+    "Humans become resistant to water",
+    "Antibiotics become stronger every day",
+    "Viruses turn into bacteria"
+   ],
+   "question": "What is drug resistance (抗藥性)?",
+   "subject": "常識",
+   "visual": "💊"
+  },
+  {
+   "exam": true,
+   "explanation": "Stopping early may leave stronger bacteria alive to become resistant.",
+   "id": "exam-ch5-39",
+   "level": 3,
+   "options": [
+    "Stopping antibiotics early without doctor's advice",
+    "Finishing the prescribed course",
+    "Asking a doctor first",
+    "Taking the correct dose on time"
+   ],
+   "question": "Which improper use can lead to drug resistance?",
+   "subject": "常識",
+   "visual": "⚠️"
+  },
+  {
+   "exam": true,
+   "explanation": "If bacteria resist antibiotics, illnesses are harder to cure.",
+   "id": "exam-ch5-40",
+   "level": 4,
+   "options": [
+    "Infections become harder to treat",
+    "Antibiotics become cheaper",
+    "Bacteria disappear forever",
+    "Doctors no longer need medicine"
+   ],
+   "question": "Why is drug resistance dangerous?",
+   "subject": "常識",
+   "visual": "🏥"
+  },
+  {
+   "exam": true,
+   "explanation": "Correct use of antibiotics helps prevent resistance.",
+   "id": "exam-ch5-41",
+   "level": 3,
+   "options": [
+    "Use antibiotics only as prescribed by a doctor",
+    "Take antibiotics for every cough",
+    "Share antibiotics with family",
+    "Keep leftovers for next time"
+   ],
+   "question": "Which action helps prevent drug resistance?",
+   "subject": "常識",
+   "visual": "✅"
+  },
+  {
+   "exam": true,
+   "explanation": "Viruses are tiny and some cause diseases.",
+   "id": "exam-ch5-42",
+   "level": 2,
+   "options": [
+    "Very tiny and can cause diseases like flu",
+    "Large animals with fur",
+    "Plants that make food",
+    "Fungi used in bread"
+   ],
+   "question": "Viruses (病毒) are...",
+   "subject": "常識",
+   "visual": "🦠"
+  },
+  {
+   "exam": true,
+   "explanation": "Microorganisms can be helpful, like probiotics, or harmful, like pathogens.",
+   "id": "exam-ch5-43",
+   "level": 4,
+   "options": [
+    "Some are helpful and some are harmful",
+    "All microorganisms are harmful",
+    "All microorganisms are helpful",
+    "Microorganisms are not living things at all"
+   ],
+   "question": "Which statement about microorganisms is correct?",
+   "subject": "常識",
+   "visual": "🧫"
+  },
+  {
+   "exam": true,
+   "explanation": "Too much algae can reduce oxygen and block light for other living things.",
+   "id": "exam-ch5-44",
+   "level": 3,
+   "options": [
+    "Less oxygen and light reach the water",
+    "Fish get too much food always",
+    "Water becomes cleaner",
+    "Fish learn to breathe air"
+   ],
+   "question": "Algae grow too much in a pond and cover the surface. This may harm fish because...",
+   "subject": "常識",
+   "visual": "🐠"
+  },
+  {
+   "exam": true,
+   "explanation": "Yeast, a fungus, is used to make bread.",
+   "id": "exam-ch5-45",
+   "level": 2,
+   "options": [
+    "Bread with yeast",
+    "Plastic chair",
+    "Glass window",
+    "Metal spoon"
+   ],
+   "question": "Which of these is made using fungi?",
+   "subject": "常識",
+   "visual": "🍞"
+  },
+  {
+   "exam": true,
+   "explanation": "Hand washing removes germs and prevents illness.",
+   "id": "exam-ch5-46",
+   "level": 3,
+   "options": [
+    "Remove harmful microorganisms",
+    "Add probiotics to food",
+    "Make antibiotics work faster",
+    "Grow algae on hands"
+   ],
+   "question": "Washing hands before eating helps to...",
+   "subject": "常識",
+   "visual": "🧼"
+  },
+  {
+   "exam": true,
+   "explanation": "Bacteria are too small; a microscope is needed.",
+   "id": "exam-ch5-47",
+   "level": 4,
+   "options": [
+    "A microscope",
+    "A telescope",
+    "Binoculars for birds",
+    "A magnifying glass for stars"
+   ],
+   "question": "A scientist wants to study bacteria from soil. What should she use first to see them?",
+   "subject": "常識",
+   "visual": "🔬"
+  },
+  {
+   "exam": true,
+   "explanation": "Decomposers keep the nutrient cycle going, not stop it.",
+   "id": "exam-ch5-48",
+   "level": 3,
+   "options": [
+    "They stop the nutrient cycle completely",
+    "They break down dead matter",
+    "They help return nutrients to soil",
+    "Fungi and bacteria can be decomposers"
+   ],
+   "question": "Which is NOT true about decomposers?",
+   "subject": "常識",
+   "visual": "🍄"
+  },
+  {
+   "exam": true,
+   "explanation": "Microorganisms break down organic waste in both treatments.",
+   "id": "exam-ch5-49",
+   "level": 4,
+   "options": [
+    "Break down organic waste",
+    "Make waste more harmful",
+    "Produce plastic",
+    "Stop decomposition"
+   ],
+   "question": "Sewage treatment and food waste treatment both use microorganisms to...",
+   "subject": "常識",
+   "visual": "♻️"
+  },
+  {
+   "exam": true,
+   "explanation": "Stopping early can leave bacteria that develop resistance.",
+   "id": "exam-ch5-50",
+   "level": 4,
+   "options": [
+    "Remaining bacteria may become drug-resistant",
+    "He will definitely be cured faster",
+    "Antibiotics will turn into probiotics",
+    "His gut bacteria will all become yeast"
+   ],
+   "question": "Ben takes antibiotics for two days, feels better, and stops without asking the doctor. What is the risk?",
+   "subject": "常識",
+   "visual": "💊"
+  },
+  {
+   "exam": true,
+   "explanation": "Noise pollution is unwanted loud sound that harms health and life.",
+   "id": "exam-ch6-01",
+   "level": 2,
+   "options": [
+    "Harmful or annoying loud sounds in the environment",
+    "Clean air in a park",
+    "Quiet music at home",
+    "Birds singing softly"
+   ],
+   "question": "What is noise pollution (噪音污染)?",
+   "subject": "常識",
+   "visual": "🔊"
+  },
+  {
+   "exam": true,
+   "explanation": "Vehicle and factory smoke pollute the air.",
+   "id": "exam-ch6-02",
+   "level": 2,
+   "options": [
+    "Smoke from vehicles and factories",
+    "Planting trees",
+    "Riding a bicycle",
+    "Rain falling"
+   ],
+   "question": "Which is a source of air pollution (空氣污染)?",
+   "subject": "常識",
+   "visual": "🏭"
+  },
+  {
+   "exam": true,
+   "explanation": "Chemicals in rivers pollute water and harm living things.",
+   "id": "exam-ch6-03",
+   "level": 2,
+   "options": [
+    "Water pollution (水污染)",
+    "Noise pollution",
+    "Light pollution only",
+    "Soil becoming fertile safely"
+   ],
+   "question": "Dumping chemicals into a river causes what?",
+   "subject": "常識",
+   "visual": "🌊"
+  },
+  {
+   "exam": true,
+   "explanation": "Rubbish that is not handled properly pollutes land and water.",
+   "id": "exam-ch6-04",
+   "level": 2,
+   "options": [
+    "Solid waste pollution (固體廢物污染)",
+    "Cleaner streets",
+    "More trees",
+    "Less landfill waste"
+   ],
+   "question": "Throwing plastic bottles and cans everywhere causes what problem?",
+   "subject": "常識",
+   "visual": "🗑️"
+  },
+  {
+   "exam": true,
+   "explanation": "Dust testing checks air pollution near construction sites.",
+   "id": "exam-ch6-05",
+   "level": 3,
+   "options": [
+    "To monitor air quality and protect health",
+    "To make more dust",
+    "To measure noise only",
+    "To count workers"
+   ],
+   "question": "A construction site creates a lot of dust. Workers test the dust level. Why?",
+   "subject": "常識",
+   "visual": "🏗️"
+  },
+  {
+   "exam": true,
+   "explanation": "Dust testing measures particles in air.",
+   "id": "exam-ch6-06",
+   "level": 3,
+   "options": [
+    "How much dust is in the air",
+    "How loud traffic is",
+    "How deep a river is",
+    "How many fish are in the sea"
+   ],
+   "question": "Dust testing (塵埃測試) mainly helps us check...",
+   "subject": "常識",
+   "visual": "🌫️"
+  },
+  {
+   "exam": true,
+   "explanation": "Smart lamp posts collect city data like air quality and traffic.",
+   "id": "exam-ch6-07",
+   "level": 3,
+   "options": [
+    "Air quality, traffic and weather data",
+    "Only the colour of cars",
+    "Fish in the sea",
+    "Underground rocks only"
+   ],
+   "question": "Smart lamp posts (智慧燈柱) in Hong Kong can help monitor...",
+   "subject": "常識",
+   "visual": "💡"
+  },
+  {
+   "exam": true,
+   "explanation": "Data from smart lamp posts helps the city respond to pollution.",
+   "id": "exam-ch6-08",
+   "level": 4,
+   "options": [
+    "They provide data to manage pollution and traffic",
+    "They produce more exhaust gas",
+    "They replace all trees",
+    "They make streets noisier"
+   ],
+   "question": "How can smart lamp posts help environmental protection?",
+   "subject": "常識",
+   "visual": "🏙️"
+  },
+  {
+   "exam": true,
+   "explanation": "Zebrafish are sensitive to pollutants, so they help detect water problems.",
+   "id": "exam-ch6-09",
+   "level": 3,
+   "options": [
+    "Changes in them can warn us about polluted water",
+    "They clean all sewage alone",
+    "They make drinking water sweet",
+    "They are used as lamps"
+   ],
+   "question": "Why are zebrafish (斑馬魚) used to monitor water quality?",
+   "subject": "常識",
+   "visual": "🐠"
+  },
+  {
+   "exam": true,
+   "explanation": "Abnormal behaviour may be an early warning of water pollution.",
+   "id": "exam-ch6-10",
+   "level": 4,
+   "options": [
+    "The water may be polluted",
+    "The water is definitely clean",
+    "Air pollution has stopped",
+    "Noise has increased"
+   ],
+   "question": "If zebrafish in a monitoring tank behave abnormally, what might it suggest?",
+   "subject": "常識",
+   "visual": "🐟"
+  },
+  {
+   "exam": true,
+   "explanation": "Acoustic cameras locate where loud noise comes from.",
+   "id": "exam-ch6-11",
+   "level": 3,
+   "options": [
+    "Sources of noise, such as noisy vehicles",
+    "Red tides in the sea",
+    "Dust in soil",
+    "Fish under water"
+   ],
+   "question": "What do acoustic cameras (聲學攝影機) help detect?",
+   "subject": "常識",
+   "visual": "📷"
+  },
+  {
+   "exam": true,
+   "explanation": "Finding the noise source helps authorities take action.",
+   "id": "exam-ch6-12",
+   "level": 4,
+   "options": [
+    "It can identify which vehicle or source makes the noise",
+    "It can make the street silent instantly",
+    "It can clean the air",
+    "It can grow trees"
+   ],
+   "question": "A street is very noisy at night. How can an acoustic camera help?",
+   "subject": "常識",
+   "visual": "🔊"
+  },
+  {
+   "exam": true,
+   "explanation": "Smart bins make food waste recycling easier and record amounts.",
+   "id": "exam-ch6-13",
+   "level": 3,
+   "options": [
+    "Separate and recycle food waste",
+    "Throw all rubbish together",
+    "Waste more food",
+    "Dump food in rivers"
+   ],
+   "question": "Smart food waste bins (智能廚餘回收桶) encourage people to...",
+   "subject": "常識",
+   "visual": "🍌"
+  },
+  {
+   "exam": true,
+   "explanation": "Biogas from food waste can be used to generate electricity.",
+   "id": "exam-ch6-14",
+   "level": 3,
+   "options": [
+    "Electricity (電力)",
+    "Plastic",
+    "Glass",
+    "Petrol for cars directly"
+   ],
+   "question": "Food waste collected can be turned into biogas to generate...",
+   "subject": "常識",
+   "visual": "⚡"
+  },
+  {
+   "exam": true,
+   "explanation": "Microorganisms break down food waste into biogas for electricity.",
+   "id": "exam-ch6-15",
+   "level": 4,
+   "options": [
+    "Food waste → biogas → electricity",
+    "Electricity → food waste → biogas",
+    "Biogas → plastic → food waste",
+    "Food waste → noise → electricity"
+   ],
+   "question": "Which sequence is correct?",
+   "subject": "常識",
+   "visual": "♻️"
+  },
+  {
+   "exam": true,
+   "explanation": "Satellite images show large areas of sea and red tide spread.",
+   "id": "exam-ch6-16",
+   "level": 3,
+   "options": [
+    "Taking images of sea water from space",
+    "Swimming in the sea",
+    "Making algae disappear",
+    "Catching fish"
+   ],
+   "question": "Satellites (衛星) can help monitor red tides (紅潮) by...",
+   "subject": "常識",
+   "visual": "🛰️"
+  },
+  {
+   "exam": true,
+   "explanation": "A red tide is rapid algae growth that can harm marine life.",
+   "id": "exam-ch6-17",
+   "level": 3,
+   "options": [
+    "Algae grow rapidly and colour sea water reddish",
+    "The sea turns into lava",
+    "Fish turn red in winter",
+    "Sunset reflected on sand only"
+   ],
+   "question": "What is a red tide?",
+   "subject": "常識",
+   "visual": "🌊"
+  },
+  {
+   "exam": true,
+   "explanation": "Early warning helps protect fish and marine ecosystems.",
+   "id": "exam-ch6-18",
+   "level": 4,
+   "options": [
+    "Fish farmers and authorities can prepare and reduce losses",
+    "It stops all algae growth instantly",
+    "It makes sea water drinkable",
+    "It increases pollution"
+   ],
+   "question": "Why is early satellite warning of red tides useful?",
+   "subject": "常識",
+   "visual": "🐠"
+  },
+  {
+   "exam": true,
+   "explanation": "Sustainable development balances present needs and the future.",
+   "id": "exam-ch6-19",
+   "level": 2,
+   "options": [
+    "Meeting our needs without harming future generations' ability to meet theirs",
+    "Using all resources as fast as possible",
+    "Building without any planning",
+    "Stopping all development forever"
+   ],
+   "question": "What is sustainable development (可持續發展)?",
+   "subject": "常識",
+   "visual": "🌱"
+  },
+  {
+   "exam": true,
+   "explanation": "Renewable energy and saving resources protect the future.",
+   "id": "exam-ch6-20",
+   "level": 3,
+   "options": [
+    "Using renewable energy and saving resources",
+    "Cutting all forests for wood",
+    "Dumping waste into the sea",
+    "Wasting water every day"
+   ],
+   "question": "Which action best shows sustainable development?",
+   "subject": "常識",
+   "visual": "☀️"
+  },
+  {
+   "exam": true,
+   "explanation": "Over-urbanisation causes crowding, pollution and pressure on resources.",
+   "id": "exam-ch6-21",
+   "level": 3,
+   "options": [
+    "Cities grow too fast with too many people and buildings",
+    "Villages plant more trees",
+    "People move to farms only",
+    "Cities become empty"
+   ],
+   "question": "Over-urbanisation (過度城市化) means...",
+   "subject": "常識",
+   "visual": "🏙️"
+  },
+  {
+   "exam": true,
+   "explanation": "Crowded cities often have traffic, pollution and housing pressure.",
+   "id": "exam-ch6-22",
+   "level": 4,
+   "options": [
+    "Traffic congestion and air pollution",
+    "More wildlife habitats in city centres",
+    "Cleaner air automatically",
+    "Less waste produced"
+   ],
+   "question": "Which is a problem caused by over-urbanisation?",
+   "subject": "常識",
+   "visual": "🚗"
+  },
+  {
+   "exam": true,
+   "explanation": "Burning fossil fuels releases greenhouse gases that warm the Earth.",
+   "id": "exam-ch6-23",
+   "level": 2,
+   "options": [
+    "Greenhouse gases from human activities",
+    "Planting trees",
+    "Recycling paper",
+    "Riding bicycles"
+   ],
+   "question": "Climate change (氣候變化) is mainly linked to...",
+   "subject": "常識",
+   "visual": "🌡️"
+  },
+  {
+   "exam": true,
+   "explanation": "Climate change causes sea level rise and extreme weather.",
+   "id": "exam-ch6-24",
+   "level": 3,
+   "options": [
+    "More extreme weather and rising sea levels",
+    "Colder weather everywhere forever",
+    "No change to nature",
+    "More ice at the North Pole always"
+   ],
+   "question": "Which is an effect of climate change?",
+   "subject": "常識",
+   "visual": "🌊"
+  },
+  {
+   "exam": true,
+   "explanation": "Biodiversity means many different species living together.",
+   "id": "exam-ch6-25",
+   "level": 3,
+   "options": [
+    "The variety of living things in an area",
+    "Only one type of animal",
+    "The number of buildings in a city",
+    "A type of pollution"
+   ],
+   "question": "What is biodiversity (生物多樣性)?",
+   "subject": "常識",
+   "visual": "🦋"
+  },
+  {
+   "exam": true,
+   "explanation": "Many species help ecosystems stay stable and provide resources.",
+   "id": "exam-ch6-26",
+   "level": 4,
+   "options": [
+    "It keeps ecosystems healthy and balanced",
+    "It makes nature weaker",
+    "It stops all farming",
+    "It increases pollution"
+   ],
+   "question": "Why is protecting biodiversity important?",
+   "subject": "常識",
+   "visual": "🌿"
+  },
+  {
+   "exam": true,
+   "explanation": "During a moratorium, fishing stops so fish populations recover.",
+   "id": "exam-ch6-27",
+   "level": 3,
+   "options": [
+    "A period when fishing is banned to let fish breed and grow",
+    "A festival for catching more fish",
+    "A type of fishing boat",
+    "A market selling fish"
+   ],
+   "question": "What is a fishing moratorium (休漁期)?",
+   "subject": "常識",
+   "visual": "🎣"
+  },
+  {
+   "exam": true,
+   "explanation": "Letting fish breed protects future food and marine life.",
+   "id": "exam-ch6-28",
+   "level": 4,
+   "options": [
+    "It protects fish stocks for the future",
+    "It allows overfishing",
+    "It pollutes the sea",
+    "It removes all fish"
+   ],
+   "question": "How does a fishing moratorium help sustainable development?",
+   "subject": "常識",
+   "visual": "🐟"
+  },
+  {
+   "exam": true,
+   "explanation": "Public transport carries many people with less pollution per person.",
+   "id": "exam-ch6-29",
+   "level": 2,
+   "options": [
+    "Taking the MTR or bus",
+    "Driving alone in a large petrol car",
+    "Leaving a car engine running",
+    "Using a private jet for short trips"
+   ],
+   "question": "Which is green transport (綠色交通)?",
+   "subject": "常識",
+   "visual": "🚇"
+  },
+  {
+   "exam": true,
+   "explanation": "Walking and cycling do not produce exhaust pollution.",
+   "id": "exam-ch6-30",
+   "level": 3,
+   "options": [
+    "Produce no exhaust gases",
+    "Use more petrol",
+    "Make more noise",
+    "Need more roads"
+   ],
+   "question": "Cycling and walking for short trips help the environment because they...",
+   "subject": "常識",
+   "visual": "🚲"
+  },
+  {
+   "exam": true,
+   "explanation": "Electric vehicles do not emit exhaust gases on the road.",
+   "id": "exam-ch6-31",
+   "level": 3,
+   "options": [
+    "Produce no exhaust gases while driving",
+    "Are always larger",
+    "Use more oil",
+    "Make more noise"
+   ],
+   "question": "Electric vehicles are greener mainly because they...",
+   "subject": "常識",
+   "visual": "🚗"
+  },
+  {
+   "exam": true,
+   "explanation": "Wetlands support birds and other wildlife and filter water.",
+   "id": "exam-ch6-32",
+   "level": 2,
+   "options": [
+    "Provide habitats for wildlife and help clean water",
+    "Are useless wasteland",
+    "Should all be filled for buildings",
+    "Produce plastic waste"
+   ],
+   "question": "Wetlands (濕地) are important because they...",
+   "subject": "常識",
+   "visual": "🦆"
+  },
+  {
+   "exam": true,
+   "explanation": "Mai Po wetlands are important for migratory birds.",
+   "id": "exam-ch6-33",
+   "level": 3,
+   "options": [
+    "Wetland habitat for migratory birds",
+    "Desert",
+    "Volcano",
+    "Ski resort"
+   ],
+   "question": "Mai Po in Hong Kong is famous as a...",
+   "subject": "常識",
+   "visual": "🦢"
+  },
+  {
+   "exam": true,
+   "explanation": "A habitat provides food, water and shelter for living things.",
+   "id": "exam-ch6-34",
+   "level": 3,
+   "options": [
+    "The natural home where animals and plants live",
+    "A shopping mall",
+    "A car park",
+    "A factory"
+   ],
+   "question": "What is a wildlife habitat (野生生物棲息地)?",
+   "subject": "常識",
+   "visual": "🌳"
+  },
+  {
+   "exam": true,
+   "explanation": "Without habitats, animals lose homes and may die out.",
+   "id": "exam-ch6-35",
+   "level": 4,
+   "options": [
+    "Loss of species and lower biodiversity",
+    "More species appearing",
+    "Cleaner ecosystems automatically",
+    "Animals needing no food"
+   ],
+   "question": "Destroying wildlife habitats most likely leads to...",
+   "subject": "常識",
+   "visual": "🐼"
+  },
+  {
+   "exam": true,
+   "explanation": "Ecological security protects nature that supports human life.",
+   "id": "exam-ch6-36",
+   "level": 3,
+   "options": [
+    "Protecting ecosystems so nature and humans can live safely",
+    "Building more factories in forests",
+    "Removing all wildlife",
+    "Polluting rivers for development"
+   ],
+   "question": "Ecological security (生態安全) means...",
+   "subject": "常識",
+   "visual": "🌍"
+  },
+  {
+   "exam": true,
+   "explanation": "Protecting natural areas keeps ecosystems safe and healthy.",
+   "id": "exam-ch6-37",
+   "level": 4,
+   "options": [
+    "Protecting wetlands and forests",
+    "Dumping sewage into rivers",
+    "Overfishing every day",
+    "Cutting trees without replanting"
+   ],
+   "question": "Which action supports ecological security?",
+   "subject": "常識",
+   "visual": "🌲"
+  },
+  {
+   "exam": true,
+   "explanation": "Reducing and reusing clothes saves resources and waste.",
+   "id": "exam-ch6-38",
+   "level": 2,
+   "options": [
+    "Buying fewer clothes and reusing or recycling them",
+    "Buying new clothes every day",
+    "Throwing clothes away after one use",
+    "Wearing plastic only"
+   ],
+   "question": "Green living (綠色生活) in clothing means...",
+   "subject": "常識",
+   "visual": "👕"
+  },
+  {
+   "exam": true,
+   "explanation": "Avoiding food waste is part of green living.",
+   "id": "exam-ch6-39",
+   "level": 2,
+   "options": [
+    "Not wasting food and eating a balanced diet",
+    "Ordering too much and throwing it away",
+    "Eating only imported food",
+    "Using many disposable containers"
+   ],
+   "question": "Green living in food means...",
+   "subject": "常識",
+   "visual": "🥗"
+  },
+  {
+   "exam": true,
+   "explanation": "Saving water and energy protects resources.",
+   "id": "exam-ch6-40",
+   "level": 2,
+   "options": [
+    "Saving water and electricity",
+    "Leaving lights on all day",
+    "Using air conditioning with windows open",
+    "Wasting water when brushing teeth"
+   ],
+   "question": "Green living at home includes...",
+   "subject": "常識",
+   "visual": "🏠"
+  },
+  {
+   "exam": true,
+   "explanation": "Green transport reduces pollution and energy use.",
+   "id": "exam-ch6-41",
+   "level": 2,
+   "options": [
+    "Walking, cycling or taking public transport",
+    "Driving alone for very short trips always",
+    "Leaving engines idling",
+    "Flying for short distances"
+   ],
+   "question": "Green living in transport includes...",
+   "subject": "常識",
+   "visual": "🚌"
+  },
+  {
+   "exam": true,
+   "explanation": "Wasting food is not green; the others save resources.",
+   "id": "exam-ch6-42",
+   "level": 3,
+   "options": [
+    "Throwing away food every day",
+    "Bringing a reusable bag",
+    "Recycling plastic bottles",
+    "Turning off lights when leaving"
+   ],
+   "question": "Which is NOT an example of green living?",
+   "subject": "常識",
+   "visual": "♻️"
+  },
+  {
+   "exam": true,
+   "explanation": "Reusable items reduce disposable waste.",
+   "id": "exam-ch6-43",
+   "level": 3,
+   "options": [
+    "Reduce solid waste",
+    "Increase plastic waste",
+    "Pollute water",
+    "Use more resources"
+   ],
+   "question": "Amy brings her own water bottle and lunch box. This helps to...",
+   "subject": "常識",
+   "visual": "🍱"
+  },
+  {
+   "exam": true,
+   "explanation": "These measures balance city life with environmental protection.",
+   "id": "exam-ch6-44",
+   "level": 4,
+   "options": [
+    "Sustainable development in action",
+    "Over-urbanisation without planning",
+    "Ignoring biodiversity",
+    "Increasing pollution on purpose"
+   ],
+   "question": "A city builds more parks, protects wetlands and promotes electric buses. This shows...",
+   "subject": "常識",
+   "visual": "🏙️"
+  },
+  {
+   "exam": true,
+   "explanation": "Dust in air is a form of air pollution.",
+   "id": "exam-ch6-45",
+   "level": 3,
+   "options": [
+    "Air pollution",
+    "Water pollution only",
+    "Noise pollution only",
+    "Solid waste pollution only"
+   ],
+   "question": "Which pollution is most directly linked to construction dust?",
+   "subject": "常識",
+   "visual": "🌫️"
+  },
+  {
+   "exam": true,
+   "explanation": "Each technology monitors a different environmental problem.",
+   "id": "exam-ch6-46",
+   "level": 4,
+   "options": [
+    "Zebrafish–water, acoustic camera–noise, satellite–red tides",
+    "Zebrafish–noise, acoustic camera–red tides, satellite–water",
+    "Zebrafish–red tides, acoustic camera–water, satellite–noise",
+    "All three are only for traffic"
+   ],
+   "question": "Match the technology to its use: zebrafish, acoustic camera, satellite. Which is correct?",
+   "subject": "常識",
+   "visual": "🔬"
+  },
+  {
+   "exam": true,
+   "explanation": "Recycling saves materials, energy and landfill space.",
+   "id": "exam-ch6-47",
+   "level": 3,
+   "options": [
+    "It reduces landfill waste and saves resources",
+    "It makes more pollution",
+    "It uses more raw materials",
+    "It stops sustainable development"
+   ],
+   "question": "Why should we separate waste for recycling?",
+   "subject": "常識",
+   "visual": "♻️"
+  },
+  {
+   "exam": true,
+   "explanation": "Rising seas can flood coastal habitats.",
+   "id": "exam-ch6-48",
+   "level": 4,
+   "options": [
+    "Be flooded and habitats may be lost",
+    "Become deserts immediately",
+    "Grow more buildings",
+    "Stop supporting birds forever in one day"
+   ],
+   "question": "If sea levels rise due to climate change, coastal wetlands may...",
+   "subject": "常識",
+   "visual": "🌊"
+  },
+  {
+   "exam": true,
+   "explanation": "Protecting habitats helps many species survive.",
+   "id": "exam-ch6-49",
+   "level": 3,
+   "options": [
+    "Protecting habitats and not disturbing wildlife",
+    "Catching wild animals as pets",
+    "Dumping chemicals in streams",
+    "Cutting all trees in a forest"
+   ],
+   "question": "Which habit best protects biodiversity?",
+   "subject": "常識",
+   "visual": "🦋"
+  },
+  {
+   "exam": true,
+   "explanation": "Green choices in transport, food, home and clothing support sustainability.",
+   "id": "exam-ch6-50",
+   "level": 4,
+   "options": [
+    "Green living supporting sustainable development",
+    "Over-urbanisation",
+    "Causing climate change",
+    "Ignoring ecological security"
+   ],
+   "question": "Ben chooses public transport, recycles food waste, saves electricity and reuses clothes. His lifestyle is an example of...",
+   "subject": "常識",
+   "visual": "🌱"
   }
  ]
 }
