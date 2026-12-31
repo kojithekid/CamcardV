@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "updated": "2026-12-31",
  "note": "1800 questions incl 300 exam science Ch1-6 v4: exam Science subject split from 常識.",
  "questions": [
@@ -3197,9 +3197,9 @@
   },
   {
    "id": "gs-l1-04",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "水在標準大氣壓下沸騰的溫度約是多少？",
+   "question": "At what temperature does water boil at standard atmospheric pressure?",
    "options": [
     "100°C",
     "0°C",
@@ -3207,49 +3207,49 @@
     "80°C"
    ],
    "visual": "💧🔥🌡",
-   "explanation": "水在標準大氣壓下約100°C沸騰。"
+   "explanation": "Water boils at about 100°C at standard atmospheric pressure."
   },
   {
    "id": "gs-l1-05",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "植物進行光合作用需要什麼？",
+   "question": "What do plants need for photosynthesis?",
    "options": [
-    "陽光",
-    "月光",
-    "風聲",
-    "沙粒"
+    "Sunlight",
+    "Moonlight",
+    "The sound of wind",
+    "Grains of sand"
    ],
    "visual": "🌱☀🍃",
-   "explanation": "植物利用陽光、水和二氧化碳進行光合作用。"
+   "explanation": "Plants use sunlight, water and carbon dioxide for photosynthesis."
   },
   {
    "id": "gs-l1-06",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "人體哪個器官負責泵送血液？",
+   "question": "Which organ in the human body pumps blood?",
    "options": [
-    "心臟",
-    "肺",
-    "胃",
-    "肝"
+    "Heart",
+    "Lung",
+    "Stomach",
+    "Liver"
    ],
    "visual": "❤🩸👤",
-   "explanation": "心臟收縮，把血液泵送到全身。"
+   "explanation": "The heart contracts and pumps blood around the whole body."
   },
   {
    "id": "gs-l1-07",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "地球圍繞哪個天體運行？",
+   "question": "What does the Earth orbit around?",
    "options": [
-    "太陽",
-    "月球",
-    "火星",
-    "北極星"
+    "The Sun",
+    "The Moon",
+    "Mars",
+    "Polaris (the North Star)"
    ],
    "visual": "🌍☀🔭",
-   "explanation": "地球圍繞太陽公轉，約一年一周。"
+   "explanation": "The Earth orbits the Sun, taking about one year for one orbit."
   },
   {
    "id": "gs-l1-08",
@@ -3309,31 +3309,31 @@
   },
   {
    "id": "gs-l1-12",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "下列哪種動物是哺乳類？",
+   "question": "Which of the following animals is a mammal?",
    "options": [
-    "海豚",
-    "鯊魚",
-    "企鵝",
-    "海龜"
+    "Dolphin",
+    "Shark",
+    "Penguin",
+    "Sea turtle"
    ],
    "visual": "🐬🌊🐾",
-   "explanation": "海豚用肺呼吸、胎生並哺乳，屬於哺乳類。"
+   "explanation": "Dolphins breathe with lungs, give birth to live young and feed them with milk, so they are mammals."
   },
   {
    "id": "gs-l1-13",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "磁鐵最容易吸引下列哪種物品？",
+   "question": "Which of the following objects is a magnet most likely to attract?",
    "options": [
-    "鐵釘",
-    "木尺",
-    "膠擦",
-    "紙張"
+    "Iron nail",
+    "Wooden ruler",
+    "Eraser",
+    "Paper"
    ],
    "visual": "🧲🔩🧪",
-   "explanation": "磁鐵能吸引鐵、鈷、鎳等磁性物質。"
+   "explanation": "Magnets attract magnetic materials such as iron, cobalt and nickel."
   },
   {
    "id": "gs-l1-14",
@@ -3351,31 +3351,31 @@
   },
   {
    "id": "gs-l1-15",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "我們呼吸時主要吸入空氣中的哪種氣體？",
+   "question": "Which gas in the air do we mainly take in when we breathe?",
    "options": [
-    "氧氣",
-    "二氧化碳",
-    "氮氣",
-    "氦氣"
+    "Oxygen",
+    "Carbon dioxide",
+    "Nitrogen",
+    "Helium"
    ],
    "visual": "🫁🌬👤",
-   "explanation": "人體呼吸需要氧氣進行細胞呼吸。"
+   "explanation": "The body needs oxygen for cellular respiration."
   },
   {
    "id": "gs-l2-01",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "光合作用釋放出哪種氣體？",
+   "question": "Which gas is released during photosynthesis?",
    "options": [
-    "氧氣",
-    "二氧化碳",
-    "氮氣",
-    "氫氣"
+    "Oxygen",
+    "Carbon dioxide",
+    "Nitrogen",
+    "Hydrogen"
    ],
    "visual": "🌿☀🫧",
-   "explanation": "植物光合作用吸收二氧化碳，釋放氧氣。"
+   "explanation": "During photosynthesis, plants take in carbon dioxide and release oxygen."
   },
   {
    "id": "gs-l2-02",
@@ -3407,45 +3407,45 @@
   },
   {
    "id": "gs-l2-04",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "蘋果從樹上掉下來，主要是受什麼力影響？",
+   "question": "An apple falls from a tree mainly because of which force?",
    "options": [
-    "地心吸力",
-    "磁力",
-    "摩擦力",
-    "浮力"
+    "Gravity",
+    "Magnetic force",
+    "Friction",
+    "Buoyancy"
    ],
    "visual": "🍎🌳⬇",
-   "explanation": "地心吸力把物體拉向地球中心。"
+   "explanation": "Gravity pulls objects towards the centre of the Earth."
   },
   {
    "id": "gs-l2-05",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "水受熱變成水蒸氣，這個過程叫什麼？",
+   "question": "When water is heated and turns into water vapour, what is this process called?",
    "options": [
-    "蒸發",
-    "凝結",
-    "凝固",
-    "沉澱"
+    "Evaporation",
+    "Condensation",
+    "Solidification",
+    "Sedimentation"
    ],
    "visual": "💧☀☁",
-   "explanation": "液態水變成氣態水蒸氣叫蒸發。"
+   "explanation": "Liquid water turning into water vapour, a gas, is called evaporation."
   },
   {
    "id": "gs-l2-06",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "食物鏈中，植物通常扮演什麼角色？",
+   "question": "In a food chain, what role do plants usually play?",
    "options": [
-    "生產者",
-    "消費者",
-    "分解者",
-    "獵食者"
+    "Producer",
+    "Consumer",
+    "Decomposer",
+    "Predator"
    ],
    "visual": "🌱🐛🐦",
-   "explanation": "植物能製造食物，是食物鏈的生產者。"
+   "explanation": "Plants can make their own food, so they are producers in a food chain."
   },
   {
    "id": "gs-l2-07",
@@ -3477,59 +3477,59 @@
   },
   {
    "id": "gs-l2-09",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "下列哪種物料是良好的導電體？",
+   "question": "Which of the following materials is a good conductor of electricity?",
    "options": [
-    "銅",
-    "塑膠",
-    "橡膠",
-    "木材"
+    "Copper",
+    "Plastic",
+    "Rubber",
+    "Wood"
    ],
    "visual": "🔌⚡🧪",
-   "explanation": "銅導電性能好，常用作電線材料。"
+   "explanation": "Copper conducts electricity well, so it is often used to make electric wires."
   },
   {
    "id": "gs-l2-10",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "成年人全身大約有多少塊骨頭？",
+   "question": "About how many bones does an adult have in the whole body?",
    "options": [
-    "206塊",
-    "106塊",
-    "306塊",
-    "86塊"
+    "206 bones",
+    "106 bones",
+    "306 bones",
+    "86 bones"
    ],
    "visual": "🦴👤🔬",
-   "explanation": "成年人一般有206塊骨頭。"
+   "explanation": "Adults usually have 206 bones."
   },
   {
    "id": "gs-l2-11",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "太陽系中最大的行星是哪一顆？",
+   "question": "Which is the largest planet in the Solar System?",
    "options": [
-    "木星",
-    "土星",
-    "地球",
-    "火星"
+    "Jupiter",
+    "Saturn",
+    "Earth",
+    "Mars"
    ],
    "visual": "🪐🔭☀",
-   "explanation": "木星是太陽系中最大的行星。"
+   "explanation": "Jupiter is the largest planet in the Solar System."
   },
   {
    "id": "gs-l2-12",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "水蒸氣遇冷變成小水滴，這個過程叫什麼？",
+   "question": "When water vapour cools and turns into tiny water droplets, what is this process called?",
    "options": [
-    "凝結",
-    "蒸發",
-    "沸騰",
-    "熔化"
+    "Condensation",
+    "Evaporation",
+    "Boiling",
+    "Melting"
    ],
    "visual": "☁💧🌡",
-   "explanation": "氣態水遇冷變回液態叫凝結。"
+   "explanation": "When water in gas form cools and turns back into a liquid, it is called condensation."
   },
   {
    "id": "gs-l2-13",
@@ -3547,31 +3547,31 @@
   },
   {
    "id": "gs-l2-14",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "指南針的指針通常指向哪個方向？",
+   "question": "In which direction does a compass needle usually point?",
    "options": [
-    "北方",
-    "南方",
-    "東方",
-    "西方"
+    "North",
+    "South",
+    "East",
+    "West"
    ],
    "visual": "🧭🧲🗺",
-   "explanation": "指南針磁針指向地球磁場的北方。"
+   "explanation": "The magnetic needle of a compass points north in the Earth's magnetic field."
   },
   {
    "id": "gs-l2-15",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "只吃植物的動物稱為什麼？",
+   "question": "What are animals that eat only plants called?",
    "options": [
-    "草食性動物",
-    "肉食性動物",
-    "雜食性動物",
-    "寄生動物"
+    "Herbivores",
+    "Carnivores",
+    "Omnivores",
+    "Parasites"
    ],
    "visual": "🐰🥕🌿",
-   "explanation": "以植物為食的動物是草食性動物。"
+   "explanation": "Animals that feed on plants are herbivores."
   },
   {
    "id": "gs-l3-01",
@@ -3603,73 +3603,73 @@
   },
   {
    "id": "gs-l3-03",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "下列哪種氣體是主要的溫室氣體？",
+   "question": "Which of the following gases is a major greenhouse gas?",
    "options": [
-    "二氧化碳",
-    "氧氣",
-    "氮氣",
-    "氬氣"
+    "Carbon dioxide",
+    "Oxygen",
+    "Nitrogen",
+    "Argon"
    ],
    "visual": "🌍🔥🏭",
-   "explanation": "二氧化碳能吸收熱輻射，是主要溫室氣體之一。"
+   "explanation": "Carbon dioxide absorbs heat radiation and is one of the major greenhouse gases."
   },
   {
    "id": "gs-l3-04",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "酸雨主要與排放哪類污染物有關？",
+   "question": "Acid rain is mainly linked to emissions of which pollutants?",
    "options": [
-    "二氧化硫和氮氧化物",
-    "氧氣和水蒸氣",
-    "沙塵和花粉",
-    "鹽分和糖分"
+    "Sulphur dioxide and nitrogen oxides",
+    "Oxygen and water vapour",
+    "Dust and pollen",
+    "Salt and sugar"
    ],
    "visual": "🌧🏭🧪",
-   "explanation": "二氧化硫和氮氧化物溶於雨水，形成酸雨。"
+   "explanation": "Sulphur dioxide and nitrogen oxides dissolve in rainwater and form acid rain."
   },
   {
    "id": "gs-l3-05",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "下列哪種能源屬於可再生能源？",
+   "question": "Which of the following energy sources is a renewable energy source?",
    "options": [
-    "太陽能",
-    "煤",
-    "石油",
-    "天然氣"
+    "Solar energy",
+    "Coal",
+    "Oil",
+    "Natural gas"
    ],
    "visual": "☀🔋♻",
-   "explanation": "太陽能取之不盡，屬於可再生能源。"
+   "explanation": "Solar energy will not run out, so it is a renewable energy source."
   },
   {
    "id": "gs-l3-06",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "細胞中控制遺傳和活動的結構是什麼？",
+   "question": "Which structure in a cell controls inheritance and the cell's activities?",
    "options": [
-    "細胞核",
-    "細胞壁",
-    "液泡",
-    "葉綠體"
+    "Nucleus",
+    "Cell wall",
+    "Vacuole",
+    "Chloroplast"
    ],
    "visual": "🔬🧫🧬",
-   "explanation": "細胞核含有遺傳物質，控制細胞活動。"
+   "explanation": "The nucleus contains genetic material and controls the activities of the cell."
   },
   {
    "id": "gs-l3-07",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "鞋底有紋路主要是為了增加什麼？",
+   "question": "What are the grooves on the soles of shoes mainly meant to increase?",
    "options": [
-    "摩擦力",
-    "浮力",
-    "磁力",
-    "彈力"
+    "Friction",
+    "Buoyancy",
+    "Magnetic force",
+    "Elastic force"
    ],
    "visual": "👟🚶🧪",
-   "explanation": "紋路增加鞋底與地面的摩擦力，防滑。"
+   "explanation": "The grooves increase friction between the soles and the ground to prevent slipping."
   },
   {
    "id": "gs-l3-08",
@@ -3701,45 +3701,45 @@
   },
   {
    "id": "gs-l3-10",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "量度地震釋放能量的級別常用什麼？",
+   "question": "What scale is commonly used to measure the energy released by an earthquake?",
    "options": [
-    "黎克特制",
-    "蒲福氏風級",
-    "分貝",
-    "酸鹼值"
+    "Richter scale",
+    "Beaufort wind scale",
+    "Decibel",
+    "pH value"
    ],
    "visual": "🌍📳🔬",
-   "explanation": "黎克特制用來量度地震的震級。"
+   "explanation": "The Richter scale is used to measure the magnitude of an earthquake."
   },
   {
    "id": "gs-l3-11",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "血液中負責運送氧氣的是什麼？",
+   "question": "What carries oxygen in the blood?",
    "options": [
-    "紅血球",
-    "白血球",
-    "血小板",
-    "血漿蛋白"
+    "Red blood cells",
+    "White blood cells",
+    "Platelets",
+    "Plasma proteins"
    ],
    "visual": "🩸🫁❤",
-   "explanation": "紅血球中的血紅蛋白負責運送氧氣。"
+   "explanation": "Haemoglobin in red blood cells carries oxygen."
   },
   {
    "id": "gs-l3-12",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "抗生素主要用來治療由什麼引起的感染？",
+   "question": "Antibiotics are mainly used to treat infections caused by what?",
    "options": [
-    "細菌",
-    "病毒",
-    "真菌孢子",
-    "寄生蟲卵"
+    "Bacteria",
+    "Viruses",
+    "Fungal spores",
+    "Parasite eggs"
    ],
    "visual": "💊🦠🏥",
-   "explanation": "抗生素能殺死或抑制細菌，對病毒無效。"
+   "explanation": "Antibiotics can kill or stop the growth of bacteria, but they do not work against viruses."
   },
   {
    "id": "gs-l3-13",
@@ -3757,101 +3757,101 @@
   },
   {
    "id": "gs-l3-14",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "我們看到月亮發亮，主要是因為什麼？",
+   "question": "Why does the Moon appear to shine?",
    "options": [
-    "月亮反射太陽光",
-    "月亮自己燃燒",
-    "月亮反射地球的燈光",
-    "星星照亮月亮"
+    "The Moon reflects sunlight",
+    "The Moon burns by itself",
+    "The Moon reflects lights from Earth",
+    "Stars light up the Moon"
    ],
    "visual": "🌙☀🔭",
-   "explanation": "月亮本身不發光，我們看到的是它反射的太陽光。"
+   "explanation": "The Moon does not produce its own light; what we see is sunlight reflected from it."
   },
   {
    "id": "gs-l3-15",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "下列哪樣是簡單機械中的槓桿例子？",
+   "question": "Which of the following is an example of a lever, a simple machine?",
    "options": [
-    "蹺蹺板",
-    "滑輪組",
-    "斜面",
-    "齒輪"
+    "Seesaw",
+    "Pulley system",
+    "Inclined plane",
+    "Gear"
    ],
    "visual": "⚖🛝🔧",
-   "explanation": "蹺蹺板繞支點轉動，屬於槓桿。"
+   "explanation": "A seesaw turns around a fulcrum, so it is a lever."
   },
   {
    "id": "gs-l4-01",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "光合作用的反應物是哪兩種物質？",
+   "question": "What are the two reactants in photosynthesis?",
    "options": [
-    "二氧化碳和水",
-    "氧氣和葡萄糖",
-    "氮氣和水",
-    "二氧化碳和氧氣"
+    "Carbon dioxide and water",
+    "Oxygen and glucose",
+    "Nitrogen and water",
+    "Carbon dioxide and oxygen"
    ],
    "visual": "🌿☀🧪",
-   "explanation": "光合作用：二氧化碳+水→葡萄糖+氧氣。"
+   "explanation": "Photosynthesis: carbon dioxide + water → glucose + oxygen."
   },
   {
    "id": "gs-l4-02",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "原子核由哪兩種粒子組成？",
+   "question": "Which two particles make up the nucleus of an atom?",
    "options": [
-    "質子和中子",
-    "電子和質子",
-    "電子和中子",
-    "光子和電子"
+    "Protons and neutrons",
+    "Electrons and protons",
+    "Electrons and neutrons",
+    "Photons and electrons"
    ],
    "visual": "⚛🔬🧪",
-   "explanation": "原子核由質子和中子組成，電子在核外。"
+   "explanation": "The nucleus is made up of protons and neutrons, while electrons are outside the nucleus."
   },
   {
    "id": "gs-l4-03",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "pH值小於7的溶液屬於什麼性？",
+   "question": "A solution with a pH value below 7 is what?",
    "options": [
-    "酸性",
-    "鹼性",
-    "中性",
-    "鹽性"
+    "Acidic",
+    "Alkaline",
+    "Neutral",
+    "Saline"
    ],
    "visual": "🧪🍋🔬",
-   "explanation": "pH<7為酸性，pH=7為中性，pH>7為鹼性。"
+   "explanation": "pH < 7 is acidic, pH = 7 is neutral, and pH > 7 is alkaline."
   },
   {
    "id": "gs-l4-04",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "地球表面的岩石圈分為多個什麼，不斷緩慢移動？",
+   "question": "The Earth's lithosphere is divided into many slowly moving what?",
    "options": [
-    "板塊",
-    "大洲碎片",
-    "島嶼",
-    "山脈"
+    "Plates",
+    "Fragments of continents",
+    "Islands",
+    "Mountain ranges"
    ],
    "visual": "🌍🧩🌋",
-   "explanation": "板塊構造學說認為岩石圈分為多個板塊並緩慢移動。"
+   "explanation": "According to plate tectonics, the lithosphere is divided into many plates that move slowly."
   },
   {
    "id": "gs-l4-05",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "香港屬於哪種氣候類型？",
+   "question": "What type of climate does Hong Kong have?",
    "options": [
-    "亞熱帶季風氣候",
-    "熱帶雨林氣候",
-    "地中海氣候",
-    "極地氣候"
+    "Subtropical monsoon climate",
+    "Tropical rainforest climate",
+    "Mediterranean climate",
+    "Polar climate"
    ],
    "visual": "🇭🇰🌦🌡",
-   "explanation": "香港夏季炎熱多雨、冬季清涼乾燥，屬亞熱帶季風氣候。"
+   "explanation": "Hong Kong has hot, rainy summers and cool, dry winters, so it has a subtropical monsoon climate."
   },
   {
    "id": "gs-l4-06",
@@ -3869,73 +3869,73 @@
   },
   {
    "id": "gs-l4-07",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "細胞中負責產生能量的結構是什麼？",
+   "question": "Which structure in a cell produces energy?",
    "options": [
-    "線粒體",
-    "細胞核",
-    "高爾基體",
-    "細胞膜"
+    "Mitochondria",
+    "Nucleus",
+    "Golgi apparatus",
+    "Cell membrane"
    ],
    "visual": "🔬⚡🧫",
-   "explanation": "線粒體進行呼吸作用，釋放能量供細胞使用。"
+   "explanation": "Mitochondria carry out respiration and release energy for the cell to use."
   },
   {
    "id": "gs-l4-08",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "密度的計算公式是什麼？",
+   "question": "What is the formula for density?",
    "options": [
-    "質量 ÷ 體積",
-    "體積 ÷ 質量",
-    "質量 × 體積",
-    "質量 + 體積"
+    "Mass ÷ volume",
+    "Volume ÷ mass",
+    "Mass × volume",
+    "Mass + volume"
    ],
    "visual": "⚖🧪📏",
-   "explanation": "密度=質量÷體積。"
+   "explanation": "Density = mass ÷ volume."
   },
   {
    "id": "gs-l4-09",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "光在真空中的速率約為每秒多少公里？",
+   "question": "About how many kilometres per second does light travel in a vacuum?",
    "options": [
-    "300,000公里",
-    "30,000公里",
-    "3,000公里",
-    "1,000,000公里"
+    "300,000 kilometres",
+    "30,000 kilometres",
+    "3,000 kilometres",
+    "1,000,000 kilometres"
    ],
    "visual": "💡🚀🔭",
-   "explanation": "光速約每秒30萬公里。"
+   "explanation": "The speed of light is about 300,000 kilometres per second."
   },
   {
    "id": "gs-l4-10",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "達爾文提出生物演化的主要機制是什麼？",
+   "question": "What did Darwin propose as the main mechanism of evolution?",
    "options": [
-    "自然選擇",
-    "用進廢退",
-    "人工育種",
-    "基因突變定律"
+    "Natural selection",
+    "Use and disuse",
+    "Artificial breeding",
+    "The law of genetic mutation"
    ],
    "visual": "🦒🌿🧬",
-   "explanation": "適者生存、自然選擇是達爾文演化論的核心。"
+   "explanation": "Survival of the fittest through natural selection is at the heart of Darwin's theory of evolution."
   },
   {
    "id": "gs-l4-11",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "大氣層中的臭氧層主要吸收什麼？",
+   "question": "What does the ozone layer in the atmosphere mainly absorb?",
    "options": [
-    "紫外線",
-    "紅外線",
-    "可見光",
-    "無線電波"
+    "Ultraviolet radiation",
+    "Infrared radiation",
+    "Visible light",
+    "Radio waves"
    ],
    "visual": "🌍☀🛡",
-   "explanation": "臭氧層吸收大部分有害紫外線。"
+   "explanation": "The ozone layer absorbs most harmful ultraviolet radiation."
   },
   {
    "id": "gs-l4-12",
@@ -3967,101 +3967,101 @@
   },
   {
    "id": "gs-l4-14",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "電流的單位是什麼？",
+   "question": "What is the unit of electric current?",
    "options": [
-    "安培",
-    "伏特",
-    "歐姆",
-    "瓦特"
+    "Ampere",
+    "Volt",
+    "Ohm",
+    "Watt"
    ],
    "visual": "⚡🔌🔬",
-   "explanation": "電流單位是安培(A)，電壓是伏特，電阻是歐姆。"
+   "explanation": "The unit of electric current is the ampere (A); voltage is measured in volts and resistance in ohms."
   },
   {
    "id": "gs-l4-15",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "生物多樣性高對生態系統有什麼好處？",
+   "question": "How does high biodiversity benefit an ecosystem?",
    "options": [
-    "提高穩定性和抗逆能力",
-    "令食物鏈消失",
-    "令氣候變暖",
-    "減少物種數量"
+    "It improves stability and resilience",
+    "It makes food chains disappear",
+    "It makes the climate warmer",
+    "It reduces the number of species"
    ],
    "visual": "🌳🦋🐢",
-   "explanation": "物種越豐富，生態系統通常越穩定。"
+   "explanation": "The more species there are, the more stable an ecosystem usually is."
   },
   {
    "id": "gs-l5-01",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "做對照實驗時，只改變一個變量，主要目的是什麼？",
+   "question": "When doing a controlled experiment, why change only one variable?",
    "options": [
-    "確保結果差異由該變量造成",
-    "令實驗更快完成",
-    "令數據更多",
-    "避免記錄數據"
+    "To make sure any difference in the results is caused by that variable",
+    "To finish the experiment faster",
+    "To get more data",
+    "To avoid recording data"
    ],
    "visual": "🔬🧪📊",
-   "explanation": "控制其他變量，才能判斷該變量對結果的影響。"
+   "explanation": "By controlling the other variables, we can tell how that variable affects the result."
   },
   {
    "id": "gs-l5-02",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "溫室效應加劇令地球變暖，原因是溫室氣體怎樣？",
+   "question": "Why does a stronger greenhouse effect make the Earth warmer?",
    "options": [
-    "吸收並再輻射地面的熱輻射",
-    "反射所有陽光",
-    "令地球停止自轉",
-    "吸收海水"
+    "Greenhouse gases absorb heat radiation from the ground and radiate it back",
+    "They reflect all sunlight",
+    "They stop the Earth rotating",
+    "They absorb seawater"
    ],
    "visual": "🌍🔥🏭",
-   "explanation": "溫室氣體吸收地面發出的紅外輻射，令熱量不易散失。"
+   "explanation": "Greenhouse gases absorb infrared radiation given out by the ground, so heat does not escape easily."
   },
   {
    "id": "gs-l5-03",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "四季形成的主要原因是什麼？",
+   "question": "What is the main cause of the seasons?",
    "options": [
-    "地軸傾斜，地球公轉時受光角度改變",
-    "地球與太陽距離大幅改變",
-    "月球遮擋陽光",
-    "太陽溫度季節性改變"
+    "The Earth's axis is tilted, so the angle of sunlight changes as the Earth orbits the Sun",
+    "The distance between the Earth and the Sun changes greatly",
+    "The Moon blocks sunlight",
+    "The Sun's temperature changes with the seasons"
    ],
    "visual": "🌍☀🍂",
-   "explanation": "地軸傾斜約23.5度，公轉令南北半球受光隨季節改變。"
+   "explanation": "The Earth's axis is tilted by about 23.5 degrees, and as the Earth orbits, the sunlight reaching the northern and southern hemispheres changes with the seasons."
   },
   {
    "id": "gs-l5-04",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "濫用抗生素會令細菌產生抗藥性，這是哪種過程的結果？",
+   "question": "Overusing antibiotics can make bacteria resistant to them. This is the result of which process?",
    "options": [
-    "自然選擇",
-    "光合作用",
-    "人工合成",
-    "細胞分裂停止"
+    "Natural selection",
+    "Photosynthesis",
+    "Artificial synthesis",
+    "Cells stopping dividing"
    ],
    "visual": "💊🦠🧬",
-   "explanation": "有抗藥性的細菌存活並繁殖，經自然選擇比例增加。"
+   "explanation": "Bacteria with resistance survive and reproduce, so their proportion increases through natural selection."
   },
   {
    "id": "gs-l5-05",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "海洋板塊俯衝到大陸板塊之下，常形成什麼地貌或現象？",
+   "question": "When an oceanic plate subducts under a continental plate, what landforms or events often form?",
    "options": [
-    "火山和地震",
-    "沙漠",
-    "冰川",
-    "珊瑚礁"
+    "Volcanoes and earthquakes",
+    "Deserts",
+    "Glaciers",
+    "Coral reefs"
    ],
    "visual": "🌋🌍📳",
-   "explanation": "俯衝帶地殼活動活躍，多火山和地震。"
+   "explanation": "Subduction zones have active crustal movement, with many volcanoes and earthquakes."
   },
   {
    "id": "gs-l5-06",
@@ -4107,87 +4107,87 @@
   },
   {
    "id": "gs-l5-09",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "酸與鹼反應生成鹽和水，這個反應叫什麼？",
+   "question": "An acid reacts with an alkali to form a salt and water. What is this reaction called?",
    "options": [
-    "中和反應",
-    "氧化反應",
-    "沉澱反應",
-    "分解反應"
+    "Neutralisation",
+    "Oxidation",
+    "Precipitation",
+    "Decomposition"
    ],
    "visual": "🧪⚗🔬",
-   "explanation": "酸+鹼→鹽+水，稱為中和反應。"
+   "explanation": "Acid + alkali → salt + water. This is called neutralisation."
   },
   {
    "id": "gs-l5-10",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "能量沿食物鏈傳遞時，每一級大約只有多少能量傳到下一級？",
+   "question": "As energy passes along a food chain, about how much of the energy at each level reaches the next level?",
    "options": [
-    "約10%",
-    "約50%",
-    "約90%",
-    "約1%"
+    "About 10%",
+    "About 50%",
+    "About 90%",
+    "About 1%"
    ],
    "visual": "🌱🐛🐦",
-   "explanation": "大部分能量以熱等形式散失，約10%傳到下一營養級。"
+   "explanation": "Most energy is lost, for example as heat, and only about 10% passes to the next level."
   },
   {
    "id": "gs-l5-11",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "不同大洲發現相同的古生物化石，支持哪個學說？",
+   "question": "The same ancient fossils found on different continents support which idea?",
    "options": [
-    "大陸曾經相連，後來漂移分開",
-    "海洋生物飛越大洲",
-    "化石是人造的",
-    "大洲從未移動"
+    "The continents were once joined and later drifted apart",
+    "Marine animals flew across continents",
+    "Fossils are man-made",
+    "The continents have never moved"
    ],
    "visual": "🦴🌍🧩",
-   "explanation": "相同化石分佈是板塊漂移的重要證據。"
+   "explanation": "The distribution of the same fossils is important evidence for plate movement."
   },
   {
    "id": "gs-l5-12",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "「天氣」與「氣候」的分別是什麼？",
+   "question": "What is the difference between weather and climate?",
    "options": [
-    "天氣是短期狀態，氣候是長期平均規律",
-    "天氣只指下雨，氣候只指溫度",
-    "兩者完全相同",
-    "氣候是每天的預報"
+    "Weather is the short-term state, while climate is the long-term average pattern",
+    "Weather only means rain, while climate only means temperature",
+    "They are exactly the same",
+    "Climate is the daily forecast"
    ],
    "visual": "🌦📅🌍",
-   "explanation": "天氣變化快，氣候是多年平均的規律。"
+   "explanation": "Weather changes quickly, while climate is a pattern averaged over many years."
   },
   {
    "id": "gs-l5-13",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "接種疫苗能保護未接種者，主要是因為什麼？",
+   "question": "Why can vaccination protect people who have not been vaccinated?",
    "options": [
-    "群體免疫減少傳播",
-    "疫苗改變天氣",
-    "病毒完全消失",
-    "所有人自動有抗體"
+    "Herd immunity reduces spread",
+    "Vaccines change the weather",
+    "Viruses disappear completely",
+    "Everyone automatically gets antibodies"
    ],
    "visual": "💉🛡👥",
-   "explanation": "接種率高時病毒難以傳播，形成群體免疫。"
+   "explanation": "When many people are vaccinated, a virus finds it hard to spread, creating herd immunity."
   },
   {
    "id": "gs-l5-14",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "河流下游流速減慢時，最常發生什麼作用？",
+   "question": "When a river slows down in its lower course, which process most often happens?",
    "options": [
-    "沉積作用",
-    "侵蝕作用最強",
-    "火山作用",
-    "冰蝕作用"
+    "Deposition",
+    "The strongest erosion",
+    "Volcanic activity",
+    "Glacial erosion"
    ],
    "visual": "🏞🌊🪨",
-   "explanation": "流速減慢，泥沙沉積，形成沖積平原或三角洲。"
+   "explanation": "As the flow slows down, sediment is deposited, forming alluvial plains or deltas."
   },
   {
    "id": "gs-l5-15",
@@ -17029,37 +17029,37 @@
   },
   {
    "id": "gs2-l1-17",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "香港夏季最需要提防哪種天氣系統？",
+   "question": "Which weather system should Hong Kong watch out for most in summer?",
    "options": [
-    "熱帶氣旋",
-    "暴風雪",
-    "沙塵暴",
-    "龍捲風群"
+    "A tropical cyclone",
+    "A blizzard",
+    "A sandstorm",
+    "A group of tornadoes"
    ],
    "visual": "🌀🌧️🌬️",
-   "explanation": "夏季熱帶氣旋可帶來烈風暴雨。"
+   "explanation": "In summer, tropical cyclones can bring strong winds and heavy rain."
   },
   {
    "id": "gs2-l1-18",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "冰受熱變成水，這個過程叫甚麼？",
+   "question": "Ice turns into water when it is heated. What is this process called?",
    "options": [
-    "熔化",
-    "凝固",
-    "蒸發",
-    "凝結"
+    "Melting",
+    "Freezing",
+    "Evaporation",
+    "Condensation"
    ],
    "visual": "🧊☀️💧",
-   "explanation": "冰變水是熔化。"
+   "explanation": "Ice turning into water is melting."
   },
   {
    "id": "gs2-l1-19",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "在標準大氣壓下，水在多少度結冰？",
+   "question": "At standard atmospheric pressure, at what temperature does water freeze?",
    "options": [
     "0°C",
     "10°C",
@@ -17067,455 +17067,455 @@
     "100°C"
    ],
    "visual": "❄️💧🌡️",
-   "explanation": "水在0°C結冰。"
+   "explanation": "Water freezes at 0°C."
   },
   {
    "id": "gs2-l1-20",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "植物的根主要吸收甚麼？",
+   "question": "What do the roots of a plant mainly absorb?",
    "options": [
-    "水和礦物質",
-    "陽光",
-    "花粉",
-    "二氧化碳作食物"
+    "Water and minerals",
+    "Sunlight",
+    "Pollen",
+    "Carbon dioxide as food"
    ],
    "visual": "🌱💧🪨",
-   "explanation": "根吸收土壤中的水和礦物質。"
+   "explanation": "Roots absorb water and minerals from the soil."
   },
   {
    "id": "gs2-l1-21",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "花在植物繁殖中主要負責甚麼？",
+   "question": "What is the main role of a flower in plant reproduction?",
    "options": [
-    "產生種子",
-    "吸收陽光",
-    "固定泥土",
-    "運送水分"
+    "To produce seeds",
+    "To absorb sunlight",
+    "To hold the soil in place",
+    "To transport water"
    ],
    "visual": "🌸🐝🌱",
-   "explanation": "花經授粉受精後可形成種子。"
+   "explanation": "After pollination and fertilisation, a flower can form seeds."
   },
   {
    "id": "gs2-l1-22",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "種子發芽通常需要水、空氣和甚麼？",
+   "question": "Seeds usually need water, air and what else to germinate?",
    "options": [
-    "適宜溫度",
-    "強烈陽光直射",
-    "海水",
-    "肥料才可發芽"
+    "A suitable temperature",
+    "Strong direct sunlight",
+    "Seawater",
+    "Fertiliser, or they cannot germinate"
    ],
    "visual": "🌱💧🌡️",
-   "explanation": "發芽需要水、空氣和適宜溫度。"
+   "explanation": "Germination needs water, air and a suitable temperature."
   },
   {
    "id": "gs2-l1-23",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "蝴蝶的幼蟲通常叫甚麼？",
+   "question": "What is a butterfly larva usually called?",
    "options": [
-    "毛蟲",
-    "蝌蚪",
-    "蛆蟲",
-    "若蟲"
+    "A caterpillar",
+    "A tadpole",
+    "A maggot",
+    "A nymph"
    ],
    "visual": "🦋🐛🌿",
-   "explanation": "蝴蝶幼蟲是毛蟲。"
+   "explanation": "A butterfly larva is a caterpillar."
   },
   {
    "id": "gs2-l1-24",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "青蛙的幼體叫甚麼？",
+   "question": "What is the larva of a frog called?",
    "options": [
-    "蝌蚪",
-    "毛蟲",
-    "小魚",
-    "蛹"
+    "A tadpole",
+    "A caterpillar",
+    "A small fish",
+    "A pupa"
    ],
    "visual": "🐸💧🌿",
-   "explanation": "青蛙幼體是蝌蚪。"
+   "explanation": "The larva of a frog is a tadpole."
   },
   {
    "id": "gs2-l1-25",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "魚主要用甚麼器官在水中呼吸？",
+   "question": "Which organ do fish mainly use to breathe in water?",
    "options": [
-    "鰓",
-    "肺",
-    "皮膚作主要呼吸",
-    "鼻孔"
+    "The gills",
+    "The lungs",
+    "The skin as the main breathing organ",
+    "The nostrils"
    ],
    "visual": "🐟💧🫧",
-   "explanation": "魚用鰓吸收水中氧氣。"
+   "explanation": "Fish use their gills to take in oxygen from the water."
   },
   {
    "id": "gs2-l1-26",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "蜘蛛有多少條步足？",
+   "question": "How many walking legs does a spider have?",
    "options": [
-    "8條",
-    "6條",
-    "10條",
-    "4條"
+    "8 legs",
+    "6 legs",
+    "10 legs",
+    "4 legs"
    ],
    "visual": "🕷️🕸️🌿",
-   "explanation": "蜘蛛有8條步足。"
+   "explanation": "A spider has 8 walking legs."
   },
   {
    "id": "gs2-l1-27",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "昆蟲成蟲通常有多少條腿？",
+   "question": "How many legs does an adult insect usually have?",
    "options": [
-    "6條",
-    "8條",
-    "4條",
-    "12條"
+    "6 legs",
+    "8 legs",
+    "4 legs",
+    "12 legs"
    ],
    "visual": "🐞🌿🔍",
-   "explanation": "昆蟲有6條腿。"
+   "explanation": "An insect has 6 legs."
   },
   {
    "id": "gs2-l1-28",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "人體最大的器官是甚麼？",
+   "question": "What is the largest organ in the human body?",
    "options": [
-    "皮膚",
-    "心臟",
-    "肝臟",
-    "肺"
+    "The skin",
+    "The heart",
+    "The liver",
+    "The lungs"
    ],
    "visual": "🧍🖐️☀️",
-   "explanation": "皮膚是人體最大器官。"
+   "explanation": "The skin is the largest organ in the human body."
   },
   {
    "id": "gs2-l1-29",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "牙齒的主要功用是甚麼？",
+   "question": "What is the main function of teeth?",
    "options": [
-    "咀嚼食物",
-    "製造血液",
-    "聽聲音",
-    "平衡身體"
+    "To chew food",
+    "To make blood",
+    "To hear sounds",
+    "To balance the body"
    ],
    "visual": "🦷🍎😁",
-   "explanation": "牙齒幫助切碎和咀嚼食物。"
+   "explanation": "Teeth help to cut up and chew food."
   },
   {
    "id": "gs2-l1-30",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "我們主要用哪個器官聽聲音？",
+   "question": "Which organ do we mainly use to hear sounds?",
    "options": [
-    "耳朵",
-    "眼睛",
-    "鼻子",
-    "舌頭"
+    "The ears",
+    "The eyes",
+    "The nose",
+    "The tongue"
    ],
    "visual": "👂🎵🔊",
-   "explanation": "耳朵負責聽覺。"
+   "explanation": "The ears are responsible for hearing."
   },
   {
    "id": "gs2-l1-31",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "運動後心跳通常會怎樣？",
+   "question": "What usually happens to your heartbeat after exercise?",
    "options": [
-    "加快",
-    "停止",
-    "變得完全不規律",
-    "減慢到零"
+    "It speeds up",
+    "It stops",
+    "It becomes completely irregular",
+    "It slows down to zero"
    ],
    "visual": "🏃❤️⏱️",
-   "explanation": "運動需更多氧氣，心跳加快。"
+   "explanation": "Exercise needs more oxygen, so the heartbeat speeds up."
   },
   {
    "id": "gs2-l1-32",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "骨骼對身體的主要作用是甚麼？",
+   "question": "What is the main function of the skeleton in the body?",
    "options": [
-    "支撐和保護身體",
-    "製造汗水",
-    "消化食物",
-    "產生聲音"
+    "To support and protect the body",
+    "To make sweat",
+    "To digest food",
+    "To produce sounds"
    ],
    "visual": "🦴🧍🛡️",
-   "explanation": "骨骼支撐身體並保護內臟。"
+   "explanation": "The skeleton supports the body and protects the internal organs."
   },
   {
    "id": "gs2-l1-33",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "肌肉收縮時主要令甚麼活動？",
+   "question": "When muscles contract, what do they mainly move?",
    "options": [
-    "骨骼和關節",
-    "頭髮生長",
-    "血液凝固",
-    "牙齒移動"
+    "Bones and joints",
+    "Hair growth",
+    "Blood clotting",
+    "Tooth movement"
    ],
    "visual": "💪🦴🏃",
-   "explanation": "肌肉拉動骨骼令關節活動。"
+   "explanation": "Muscles pull on bones to move the joints."
   },
   {
    "id": "gs2-l1-34",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "食物中的蛋白質主要幫助身體甚麼？",
+   "question": "What does protein in food mainly help the body do?",
    "options": [
-    "生長和修補組織",
-    "提供光線",
-    "製造骨頭形狀",
-    "冷卻身體"
+    "Grow and repair tissues",
+    "Provide light",
+    "Shape the bones",
+    "Cool the body"
    ],
    "visual": "🥚💪🧍",
-   "explanation": "蛋白質助生長和修補。"
+   "explanation": "Protein helps the body grow and repair itself."
   },
   {
    "id": "gs2-l1-35",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "哪類食物通常富含維生素C？",
+   "question": "Which type of food is usually rich in vitamin C?",
    "options": [
-    "新鮮水果和蔬菜",
-    "白飯",
-    "食油",
-    "糖果"
+    "Fresh fruit and vegetables",
+    "White rice",
+    "Cooking oil",
+    "Sweets"
    ],
    "visual": "🍊🥦✨",
-   "explanation": "蔬果富含維生素C。"
+   "explanation": "Fruit and vegetables are rich in vitamin C."
   },
   {
    "id": "gs2-l1-36",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "鈣質對身體哪部分最重要？",
+   "question": "For which part of the body is calcium most important?",
    "options": [
-    "骨骼和牙齒",
-    "頭髮顏色",
-    "指甲形狀",
-    "眼睛顏色"
+    "Bones and teeth",
+    "Hair colour",
+    "The shape of the nails",
+    "Eye colour"
    ],
    "visual": "🥛🦴🦷",
-   "explanation": "鈣質助骨骼牙齒強健。"
+   "explanation": "Calcium helps keep bones and teeth strong."
   },
   {
    "id": "gs2-l1-37",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "影子是怎樣形成的？",
+   "question": "How is a shadow formed?",
    "options": [
-    "光被不透明物體阻擋",
-    "聲音被牆吸收",
-    "熱令地面變黑",
-    "風吹走光線"
+    "Light is blocked by an opaque object",
+    "Sound is absorbed by a wall",
+    "Heat turns the ground black",
+    "Wind blows light away"
    ],
    "visual": "☀️🧍🌑",
-   "explanation": "光直線傳播，被阻擋形成影子。"
+   "explanation": "Light travels in straight lines, so a shadow forms when it is blocked."
   },
   {
    "id": "gs2-l1-38",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "照鏡子時看到自己的影像，主要是光的甚麼現象？",
+   "question": "When you see your image in a mirror, what is mainly happening to the light?",
    "options": [
-    "反射",
-    "折射",
-    "蒸發",
-    "磁力"
+    "Reflection",
+    "Refraction",
+    "Evaporation",
+    "Magnetism"
    ],
    "visual": "🪞☀️👀",
-   "explanation": "鏡面反射光形成影像。"
+   "explanation": "A mirror reflects light to form an image."
   },
   {
    "id": "gs2-l1-39",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "聲音主要由甚麼產生？",
+   "question": "What mainly produces sound?",
    "options": [
-    "物體振動",
-    "光線移動",
-    "磁鐵吸引",
-    "水流靜止"
+    "Vibrating objects",
+    "Moving light",
+    "Magnetic attraction",
+    "Still water"
    ],
    "visual": "🎸🔊〰️",
-   "explanation": "物體振動產生聲音。"
+   "explanation": "Vibrating objects produce sound."
   },
   {
    "id": "gs2-l1-40",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "熱通常由哪裏傳到哪裏？",
+   "question": "Heat usually travels from where to where?",
    "options": [
-    "高溫處到低溫處",
-    "低溫處到高溫處",
-    "只向上傳",
-    "只向左傳"
+    "From a hotter place to a colder place",
+    "From a colder place to a hotter place",
+    "Only upwards",
+    "Only to the left"
    ],
    "visual": "🔥🌡️➡️",
-   "explanation": "熱由高溫傳向低溫。"
+   "explanation": "Heat travels from hotter places to colder places."
   },
   {
    "id": "gs2-l1-41",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "下列哪種物料最容易導熱？",
+   "question": "Which material conducts heat most easily?",
    "options": [
-    "金屬匙羹",
-    "木匙羹",
-    "塑膠匙羹",
-    "紙杯"
+    "A metal spoon",
+    "A wooden spoon",
+    "A plastic spoon",
+    "A paper cup"
    ],
    "visual": "🥄🔥♨️",
-   "explanation": "金屬是良好導熱體。"
+   "explanation": "Metal is a good conductor of heat."
   },
   {
    "id": "gs2-l1-42",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "塑膠包着電線外層，主要作用是甚麼？",
+   "question": "What is the main purpose of the plastic covering around an electric wire?",
    "options": [
-    "絕緣和保護",
-    "導電更快",
-    "製造磁力",
-    "產生熱力"
+    "Insulation and protection",
+    "To conduct electricity faster",
+    "To create magnetism",
+    "To produce heat"
    ],
    "visual": "🔌⚡🛡️",
-   "explanation": "塑膠絕緣，防止觸電。"
+   "explanation": "Plastic insulates the wire and helps prevent electric shocks."
   },
   {
    "id": "gs2-l1-43",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "電池在電路中主要提供甚麼？",
+   "question": "What does a battery mainly provide in an electric circuit?",
    "options": [
-    "電能",
-    "光能直接",
-    "聲音",
-    "磁石"
+    "Electrical energy",
+    "Light energy directly",
+    "Sound",
+    "A magnet"
    ],
    "visual": "🔋💡⚡",
-   "explanation": "電池提供電能。"
+   "explanation": "A battery provides electrical energy."
   },
   {
    "id": "gs2-l1-44",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "電燈亮着時，電能主要轉化為甚麼？",
+   "question": "When an electric lamp is on, electrical energy is mainly changed into what?",
    "options": [
-    "光能和熱能",
-    "化學能",
-    "位能",
-    "聲能為主"
+    "Light energy and heat energy",
+    "Chemical energy",
+    "Potential energy",
+    "Mainly sound energy"
    ],
    "visual": "💡⚡🔥",
-   "explanation": "燈泡把電能轉為光和熱。"
+   "explanation": "A light bulb changes electrical energy into light and heat."
   },
   {
    "id": "gs2-l1-45",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "電路中的開關有甚麼作用？",
+   "question": "What does a switch do in an electric circuit?",
    "options": [
-    "控制電路通斷",
-    "製造電池",
-    "增加電線長度",
-    "改變燈泡顏色"
+    "It turns the circuit on and off",
+    "It makes batteries",
+    "It makes the wire longer",
+    "It changes the colour of the bulb"
    ],
    "visual": "🔘💡🔌",
-   "explanation": "開關控制電流通斷。"
+   "explanation": "A switch controls whether electric current flows."
   },
   {
    "id": "gs2-l1-46",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "月球主要圍繞哪個天體運行？",
+   "question": "Which body does the Moon mainly orbit?",
    "options": [
-    "地球",
-    "太陽直接作衛星",
-    "火星",
-    "金星"
+    "Earth",
+    "The Sun, directly as its satellite",
+    "Mars",
+    "Venus"
    ],
    "visual": "🌙🌍🔄",
-   "explanation": "月球是地球的衛星。"
+   "explanation": "The Moon is a satellite of Earth."
   },
   {
    "id": "gs2-l1-47",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "地球自轉一周大約需時多久？",
+   "question": "How long does Earth take to rotate once?",
    "options": [
-    "一天",
-    "一個月",
-    "一年",
-    "一小時"
+    "One day",
+    "One month",
+    "One year",
+    "One hour"
    ],
    "visual": "🌍🔄☀️",
-   "explanation": "地球自轉一周約24小時。"
+   "explanation": "Earth takes about 24 hours to rotate once."
   },
   {
    "id": "gs2-l1-48",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "地球公轉太陽一周大約需時多久？",
+   "question": "How long does Earth take to orbit the Sun once?",
    "options": [
-    "一年",
-    "一天",
-    "一星期",
-    "十年"
+    "One year",
+    "One day",
+    "One week",
+    "Ten years"
    ],
    "visual": "🌍☀️📅",
-   "explanation": "地球公轉一周約一年。"
+   "explanation": "Earth takes about one year to orbit the Sun once."
   },
   {
    "id": "gs2-l1-49",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "太陽屬於哪一類天體？",
+   "question": "What type of celestial body is the Sun?",
    "options": [
-    "恆星",
-    "行星",
-    "衛星",
-    "彗星"
+    "A star",
+    "A planet",
+    "A satellite",
+    "A comet"
    ],
    "visual": "☀️⭐🌌",
-   "explanation": "太陽是恆星，能自行發光。"
+   "explanation": "The Sun is a star and gives out its own light."
   },
   {
    "id": "gs2-l1-50",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "我們在一個月內看到月亮形狀變化，稱為甚麼？",
+   "question": "What do we call the changing shape of the Moon that we see during a month?",
    "options": [
-    "月相變化",
-    "日食",
-    "潮汐",
-    "極光"
+    "The phases of the Moon",
+    "A solar eclipse",
+    "Tides",
+    "The aurora"
    ],
    "visual": "🌙🌕🌑",
-   "explanation": "月相隨日地月位置改變。"
+   "explanation": "The Moon's phase changes as the positions of the Sun, Earth and Moon change."
   },
   {
    "id": "gs2-l1-51",
-   "subject": "常識",
+   "subject": "Science",
    "level": 1,
-   "question": "太陽通常從哪個方向升起？",
+   "question": "In which direction does the Sun usually rise?",
    "options": [
-    "東方",
-    "西方",
-    "北方",
-    "南方正中"
+    "The east",
+    "The west",
+    "The north",
+    "Due south"
    ],
    "visual": "🌅🧭☀️",
-   "explanation": "太陽東升西落。"
+   "explanation": "The Sun rises in the east and sets in the west."
   },
   {
    "id": "gs2-l1-52",
@@ -17799,479 +17799,479 @@
   },
   {
    "id": "gs2-l2-12",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "黑臉琵鷺屬於哪一類動物？",
+   "question": "The black-faced spoonbill is which type of animal?",
    "options": [
-    "候鳥",
-    "哺乳類",
-    "爬行類",
-    "兩棲類"
+    "A migratory bird",
+    "A mammal",
+    "A reptile",
+    "An amphibian"
    ],
    "visual": "🦩🌾🔭",
-   "explanation": "黑臉琵鷺是遷徙水鳥。"
+   "explanation": "The black-faced spoonbill is a migratory waterbird."
   },
   {
    "id": "gs2-l2-13",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "植物葉片把水分散失到空氣中的過程叫甚麼？",
+   "question": "What is the process called when plant leaves lose water to the air?",
    "options": [
-    "蒸騰作用",
-    "光合作用",
-    "呼吸作用",
-    "授粉"
+    "Transpiration",
+    "Photosynthesis",
+    "Respiration",
+    "Pollination"
    ],
    "visual": "🍃💧☀️",
-   "explanation": "葉片散失水分稱蒸騰作用。"
+   "explanation": "The loss of water from leaves is called transpiration."
   },
   {
    "id": "gs2-l2-14",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "生物呼吸作用主要釋放甚麼供生命活動使用？",
+   "question": "What does respiration in living things mainly release for life activities?",
    "options": [
-    "能量",
-    "氧氣",
-    "葡萄糖",
-    "二氧化碳作能量"
+    "Energy",
+    "Oxygen",
+    "Glucose",
+    "Carbon dioxide as energy"
    ],
    "visual": "🌿⚡🧬",
-   "explanation": "呼吸作用分解食物釋放能量。"
+   "explanation": "Respiration breaks down food to release energy."
   },
   {
    "id": "gs2-l2-15",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "食物鏈中，吃植物或動物的生物稱為甚麼？",
+   "question": "In a food chain, what are living things that eat plants or animals called?",
    "options": [
-    "消費者",
-    "生產者",
-    "分解者",
-    "傳粉者"
+    "Consumers",
+    "Producers",
+    "Decomposers",
+    "Pollinators"
    ],
    "visual": "🦁🌿🐰",
-   "explanation": "消費者靠進食其他生物維生。"
+   "explanation": "Consumers get their food by eating other living things."
   },
   {
    "id": "gs2-l2-16",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "把枯葉和動物遺體分解的細菌和真菌稱為甚麼？",
+   "question": "What are bacteria and fungi that break down dead leaves and animal remains called?",
    "options": [
-    "分解者",
-    "生產者",
-    "捕食者",
-    "寄生者"
+    "Decomposers",
+    "Producers",
+    "Predators",
+    "Parasites"
    ],
    "visual": "🍂🍄🦠",
-   "explanation": "分解者把有機物分解回環境。"
+   "explanation": "Decomposers break down organic matter and return it to the environment."
   },
   {
    "id": "gs2-l2-17",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "仙人掌葉變成刺，主要有助甚麼？",
+   "question": "How do a cactus's leaves turning into spines mainly help it?",
    "options": [
-    "減少水分散失",
-    "吸引蜜蜂",
-    "製造更多氧氣",
-    "在水中漂浮"
+    "Reduce water loss",
+    "Attract bees",
+    "Make more oxygen",
+    "Float on water"
    ],
    "visual": "🌵🏜️💧",
-   "explanation": "刺狀葉減少水分散失。"
+   "explanation": "Spine-like leaves reduce water loss."
   },
   {
    "id": "gs2-l2-18",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "蝴蝶由卵、幼蟲、蛹變成成蟲，稱為甚麼？",
+   "question": "What is it called when a butterfly changes from an egg to a larva, then a pupa, then an adult?",
    "options": [
-    "完全變態",
-    "不完全變態",
-    "冬眠",
-    "蛻皮生長"
+    "Complete metamorphosis",
+    "Incomplete metamorphosis",
+    "Hibernation",
+    "Moulting to grow"
    ],
    "visual": "🦋🐛✨",
-   "explanation": "蝴蝶經歷完全變態。"
+   "explanation": "A butterfly undergoes complete metamorphosis."
   },
   {
    "id": "gs2-l2-19",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "蜜蜂在花間活動時，間接幫助植物甚麼？",
+   "question": "When bees move among flowers, how do they indirectly help plants?",
    "options": [
-    "授粉",
-    "光合作用",
-    "蒸騰作用",
-    "吸收礦物質"
+    "Pollination",
+    "Photosynthesis",
+    "Transpiration",
+    "Absorbing minerals"
    ],
    "visual": "🐝🌸🌱",
-   "explanation": "蜜蜂傳播花粉助授粉。"
+   "explanation": "Bees spread pollen and help with pollination."
   },
   {
    "id": "gs2-l2-20",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "蒲公英種子主要靠甚麼傳播？",
+   "question": "How are dandelion seeds mainly dispersed?",
    "options": [
-    "風",
-    "水流",
-    "動物吞食",
-    "爆炸彈射"
+    "By wind",
+    "By water currents",
+    "By being eaten by animals",
+    "By explosive ejection"
    ],
    "visual": "🌼🌬️🌱",
-   "explanation": "蒲公英種子有冠毛，靠風傳播。"
+   "explanation": "Dandelion seeds have a pappus and are dispersed by wind."
   },
   {
    "id": "gs2-l2-21",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "椰子果實主要靠甚麼傳播到遠處？",
+   "question": "How is a coconut mainly dispersed over long distances?",
    "options": [
-    "海水漂流",
-    "風吹",
-    "鳥類吞食",
-    "昆蟲搬運"
+    "By drifting in seawater",
+    "By wind",
+    "By being eaten by birds",
+    "By being carried by insects"
    ],
    "visual": "🥥🌊🏝️",
-   "explanation": "椰子可隨海水漂流。"
+   "explanation": "Coconuts can drift with seawater."
   },
   {
    "id": "gs2-l2-22",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "推箱子時，地面阻礙箱子滑動的力叫甚麼？",
+   "question": "When you push a box, what is the force from the ground that resists the box sliding called?",
    "options": [
-    "摩擦力",
-    "磁力",
-    "浮力",
-    "彈力"
+    "Friction",
+    "Magnetic force",
+    "Buoyant force",
+    "Elastic force"
    ],
    "visual": "📦➡️🛑",
-   "explanation": "接觸面阻礙滑動的是摩擦力。"
+   "explanation": "The force resisting sliding at a contact surface is friction."
   },
   {
    "id": "gs2-l2-23",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "船能在水面浮起，與哪種力有關？",
+   "question": "Which force is related to a boat being able to float on water?",
    "options": [
-    "浮力",
-    "摩擦力",
-    "磁力",
-    "彈力"
+    "Buoyant force",
+    "Friction",
+    "Magnetic force",
+    "Elastic force"
    ],
    "visual": "⛵🌊⬆️",
-   "explanation": "水對船產生向上浮力。"
+   "explanation": "Water exerts an upward buoyant force on the boat."
   },
   {
    "id": "gs2-l2-24",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "蹺蹺板繞着轉動的固定點叫甚麼？",
+   "question": "What is the fixed point around which a seesaw turns called?",
    "options": [
-    "支點",
-    "力點",
-    "重點",
-    "起點"
+    "Fulcrum",
+    "Effort point",
+    "Load point",
+    "Starting point"
    ],
    "visual": "⚖️🎠📍",
-   "explanation": "槓桿繞支點轉動。"
+   "explanation": "A lever turns around its fulcrum."
   },
   {
    "id": "gs2-l2-25",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "使用滑輪升起旗幟，主要好處是甚麼？",
+   "question": "What is the main advantage of using a pulley to raise a flag?",
    "options": [
-    "改變施力方向",
-    "消除重力",
-    "製造能量",
-    "令旗變輕一半必然"
+    "It changes the direction of the applied force",
+    "It eliminates gravity",
+    "It creates energy",
+    "It always makes the flag half as heavy"
    ],
    "visual": "🚩⚙️⬆️",
-   "explanation": "定滑輪可改變施力方向。"
+   "explanation": "A fixed pulley can change the direction of the applied force."
   },
   {
    "id": "gs2-l2-26",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "斜坡讓人把重物推上高處，主要好處是甚麼？",
+   "question": "What is the main advantage of a slope for pushing a heavy object to a higher place?",
    "options": [
-    "較省力但路程較長",
-    "完全不用力",
-    "縮短路程又省力",
-    "消除摩擦"
+    "It takes less force but a longer distance",
+    "It takes no force at all",
+    "It shortens the distance and saves force",
+    "It eliminates friction"
    ],
    "visual": "🛒📐⬆️",
-   "explanation": "斜面省力但增加距離。"
+   "explanation": "An inclined plane saves force but increases the distance."
   },
   {
    "id": "gs2-l2-27",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "光在同一均勻介質中通常怎樣傳播？",
+   "question": "How does light usually travel in the same uniform medium?",
    "options": [
-    "沿直線傳播",
-    "沿曲線傳播",
-    "只向下傳播",
-    "隨機跳躍"
+    "In a straight line",
+    "In a curve",
+    "Only downwards",
+    "In random jumps"
    ],
    "visual": "🔦➡️✨",
-   "explanation": "光沿直線傳播。"
+   "explanation": "Light travels in a straight line."
   },
   {
    "id": "gs2-l2-28",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "吸管放入水中看似折斷，主要是光的甚麼現象？",
+   "question": "A straw in water looks broken mainly because of which phenomenon of light?",
    "options": [
-    "折射",
-    "反射",
-    "吸收",
-    "散射"
+    "Refraction",
+    "Reflection",
+    "Absorption",
+    "Scattering"
    ],
    "visual": "🥤💧👀",
-   "explanation": "光在水和空氣界面折射。"
+   "explanation": "Light is refracted at the boundary between water and air."
   },
   {
    "id": "gs2-l2-29",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "聲音的高低主要由甚麼決定？",
+   "question": "What mainly determines how high or low a sound is?",
    "options": [
-    "振動頻率",
-    "振幅大小",
-    "傳播距離",
-    "物體顏色"
+    "The frequency of vibration",
+    "The size of the amplitude",
+    "The distance it travels",
+    "The colour of the object"
    ],
    "visual": "🎵〰️🔊",
-   "explanation": "頻率越高，音調越高。"
+   "explanation": "The higher the frequency, the higher the pitch."
   },
   {
    "id": "gs2-l2-30",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "聲音的響亮程度主要與甚麼有關？",
+   "question": "What is the loudness of a sound mainly related to?",
    "options": [
-    "振幅",
-    "頻率必然",
-    "音色",
-    "介質顏色"
+    "Amplitude",
+    "Frequency, necessarily",
+    "Timbre",
+    "The colour of the medium"
    ],
    "visual": "🔊〰️📢",
-   "explanation": "振幅越大，聲音越響。"
+   "explanation": "The larger the amplitude, the louder the sound."
   },
   {
    "id": "gs2-l2-31",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "兩個燈泡串聯在同一電路，拆去一個，另一個會怎樣？",
+   "question": "Two light bulbs are connected in series in the same circuit. If one is removed, what happens to the other?",
    "options": [
-    "熄滅",
-    "更光亮",
-    "照常亮着",
-    "變成電池"
+    "It goes out",
+    "It becomes brighter",
+    "It stays lit as usual",
+    "It turns into a battery"
    ],
    "visual": "💡💡🔌",
-   "explanation": "串聯電路中斷，全部熄滅。"
+   "explanation": "The series circuit is broken, so all the bulbs go out."
   },
   {
    "id": "gs2-l2-32",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "家庭電器多採用並聯，主要好處是甚麼？",
+   "question": "Household appliances are mostly connected in parallel. What is the main advantage?",
    "options": [
-    "各電器可獨立開關",
-    "電流完全不流動",
-    "不用電源",
-    "電壓變成零"
+    "Each appliance can be switched on and off independently",
+    "Electric current does not flow at all",
+    "No power source is needed",
+    "The voltage becomes zero"
    ],
    "visual": "🏠💡🔌",
-   "explanation": "並聯各支路可獨立運作。"
+   "explanation": "Each branch of a parallel circuit can operate independently."
   },
   {
    "id": "gs2-l2-33",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "兩塊磁鐵的北極互相靠近時會怎樣？",
+   "question": "What happens when the north poles of two magnets are brought close together?",
    "options": [
-    "互相排斥",
-    "互相吸引",
-    "合併成一塊",
-    "失去磁力"
+    "They repel each other",
+    "They attract each other",
+    "They merge into one magnet",
+    "They lose their magnetism"
    ],
    "visual": "🧲🧲↔️",
-   "explanation": "同極相斥，異極相吸。"
+   "explanation": "Like poles repel and unlike poles attract."
   },
   {
    "id": "gs2-l2-34",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "下列哪個變化屬於化學變化？",
+   "question": "Which of the following changes is a chemical change?",
    "options": [
-    "鐵生鏽",
-    "冰熔化",
-    "紙被剪碎",
-    "糖溶解"
+    "Iron rusting",
+    "Ice melting",
+    "Paper being cut into pieces",
+    "Sugar dissolving"
    ],
    "visual": "🔩🟠🧪",
-   "explanation": "生鏽生成新物質，是化學變化。"
+   "explanation": "Rusting produces a new substance, so it is a chemical change."
   },
   {
    "id": "gs2-l2-35",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "把鹽從鹽水中分離出來，簡單方法是甚麼？",
+   "question": "What is a simple way to separate salt from salt water?",
    "options": [
-    "蒸發水分",
-    "過濾鹽水",
-    "用磁鐵吸引",
-    "冷凍成冰"
+    "Evaporate the water",
+    "Filter the salt water",
+    "Attract it with a magnet",
+    "Freeze it into ice"
    ],
    "visual": "🧂💧☀️",
-   "explanation": "蒸發水分後留下鹽。"
+   "explanation": "Salt is left behind after the water evaporates."
   },
   {
    "id": "gs2-l2-36",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "過濾泥水時，濾紙主要阻隔甚麼？",
+   "question": "When muddy water is filtered, what does the filter paper mainly block?",
    "options": [
-    "不溶的泥沙",
-    "水分子",
-    "溶解的鹽",
-    "氧氣"
+    "Insoluble mud and sand",
+    "Water molecules",
+    "Dissolved salt",
+    "Oxygen"
    ],
    "visual": "🧪💧🗑️",
-   "explanation": "過濾除去不溶固體。"
+   "explanation": "Filtration removes insoluble solids."
   },
   {
    "id": "gs2-l2-37",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "燃燒通常需要燃料、熱和甚麼？",
+   "question": "Burning usually needs fuel, heat and what else?",
    "options": [
-    "氧氣",
-    "二氧化碳",
-    "氮氣",
-    "水蒸氣"
+    "Oxygen",
+    "Carbon dioxide",
+    "Nitrogen",
+    "Water vapour"
    ],
    "visual": "🔥🪵🌬️",
-   "explanation": "燃燒需要氧氣助燃。"
+   "explanation": "Burning needs oxygen to support combustion."
   },
   {
    "id": "gs2-l2-38",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "鐵生鏽需要同時接觸水和甚麼？",
+   "question": "Iron rusts when it is in contact with water and what else at the same time?",
    "options": [
-    "氧氣",
-    "二氧化碳",
-    "氮氣",
-    "氫氣"
+    "Oxygen",
+    "Carbon dioxide",
+    "Nitrogen",
+    "Hydrogen"
    ],
    "visual": "🔩💧🌬️",
-   "explanation": "鐵與水和氧反應生鏽。"
+   "explanation": "Iron reacts with water and oxygen to rust."
   },
   {
    "id": "gs2-l2-39",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "地球內部由外到內大致分為地殼、地幔和甚麼？",
+   "question": "From outside to inside, Earth's interior is roughly divided into the crust, the mantle and what?",
    "options": [
-    "地核",
-    "大氣層",
-    "海洋",
-    "岩石圈"
+    "The core",
+    "The atmosphere",
+    "The oceans",
+    "The lithosphere"
    ],
    "visual": "🌍🔥🧅",
-   "explanation": "地球內部最深是地核。"
+   "explanation": "The deepest part of Earth's interior is the core."
   },
   {
    "id": "gs2-l2-40",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "海水潮汐主要受哪個天體的引力影響？",
+   "question": "Ocean tides are mainly affected by the gravitational pull of which celestial body?",
    "options": [
-    "月球",
-    "火星",
-    "金星",
-    "木星"
+    "The Moon",
+    "Mars",
+    "Venus",
+    "Jupiter"
    ],
    "visual": "🌊🌙⬆️",
-   "explanation": "月球引力是潮汐主因。"
+   "explanation": "The Moon's gravity is the main cause of tides."
   },
   {
    "id": "gs2-l2-41",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "月球運行到太陽和地球之間並遮擋陽光，可能形成甚麼？",
+   "question": "When the Moon moves between the Sun and Earth and blocks sunlight, what may occur?",
    "options": [
-    "日食",
-    "月食",
-    "極光",
-    "流星雨"
+    "A solar eclipse",
+    "A lunar eclipse",
+    "An aurora",
+    "A meteor shower"
    ],
    "visual": "☀️🌙🌍",
-   "explanation": "月球遮擋陽光形成日食。"
+   "explanation": "The Moon blocking sunlight causes a solar eclipse."
   },
   {
    "id": "gs2-l2-42",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "地球運行到太陽和月球之間，可能形成甚麼？",
+   "question": "When Earth moves between the Sun and the Moon, what may occur?",
    "options": [
-    "月食",
-    "日食",
-    "日出",
-    "彩虹"
+    "A lunar eclipse",
+    "A solar eclipse",
+    "Sunrise",
+    "A rainbow"
    ],
    "visual": "☀️🌍🌙",
-   "explanation": "地球影子遮月形成月食。"
+   "explanation": "Earth's shadow covering the Moon causes a lunar eclipse."
   },
   {
    "id": "gs2-l2-43",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "離太陽最近的行星是哪一顆？",
+   "question": "Which planet is closest to the Sun?",
    "options": [
-    "水星",
-    "金星",
-    "地球",
-    "火星"
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars"
    ],
    "visual": "☀️🪐🔭",
-   "explanation": "水星最接近太陽。"
+   "explanation": "Mercury is closest to the Sun."
   },
   {
    "id": "gs2-l2-44",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "表面呈紅色、被稱為紅色行星的是哪一顆？",
+   "question": "Which planet has a reddish surface and is called the Red Planet?",
    "options": [
-    "火星",
-    "金星",
-    "木星",
-    "土星"
+    "Mars",
+    "Venus",
+    "Jupiter",
+    "Saturn"
    ],
    "visual": "🔴🪐🔭",
-   "explanation": "火星表面含氧化鐵，呈紅色。"
+   "explanation": "Mars has iron oxide on its surface, making it appear red."
   },
   {
    "id": "gs2-l2-45",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "哪顆行星有最明顯的光環系統？",
+   "question": "Which planet has the most prominent ring system?",
    "options": [
-    "土星",
-    "地球",
-    "水星",
-    "火星"
+    "Saturn",
+    "Earth",
+    "Mercury",
+    "Mars"
    ],
    "visual": "🪐💫🔭",
-   "explanation": "土星光環最明顯。"
+   "explanation": "Saturn's rings are the most prominent."
   },
   {
    "id": "gs2-l2-46",
@@ -18373,59 +18373,59 @@
   },
   {
    "id": "gs2-l2-53",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "人體消化食物後，養分主要在哪裏被吸收進血液？",
+   "question": "After food is digested in the human body, where are nutrients mainly absorbed into the blood?",
    "options": [
-    "小腸",
-    "胃",
-    "食道",
-    "大腸主要吸收水分"
+    "The small intestine",
+    "The stomach",
+    "The oesophagus",
+    "The large intestine, which mainly absorbs water"
    ],
    "visual": "🧍🍽️🩸",
-   "explanation": "小腸是主要吸收養分的地方。"
+   "explanation": "The small intestine is the main place where nutrients are absorbed."
   },
   {
    "id": "gs2-l2-54",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "肺部進行氣體交換的微小氣囊叫甚麼？",
+   "question": "What are the tiny air sacs in the lungs where gas exchange takes place called?",
    "options": [
-    "肺泡",
-    "氣管",
-    "支氣管",
-    "橫膈膜"
+    "Alveoli",
+    "Trachea",
+    "Bronchi",
+    "Diaphragm"
    ],
    "visual": "🫁🫧💨",
-   "explanation": "肺泡負責氣體交換。"
+   "explanation": "The alveoli are responsible for gas exchange."
   },
   {
    "id": "gs2-l2-55",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "血液中幫助止血凝固的成分是甚麼？",
+   "question": "Which component of blood helps stop bleeding by clotting?",
    "options": [
-    "血小板",
-    "紅血球",
-    "白血球",
-    "血漿蛋白作凝塊"
+    "Platelets",
+    "Red blood cells",
+    "White blood cells",
+    "Plasma proteins forming a clot"
    ],
    "visual": "🩸🩹🧬",
-   "explanation": "血小板幫助血液凝固。"
+   "explanation": "Platelets help blood to clot."
   },
   {
    "id": "gs2-l2-56",
-   "subject": "常識",
+   "subject": "Science",
    "level": 2,
-   "question": "血液中主要負責抵抗病原體的細胞是甚麼？",
+   "question": "Which cells in blood are mainly responsible for fighting pathogens?",
    "options": [
-    "白血球",
-    "紅血球",
-    "血小板",
-    "肌肉細胞"
+    "White blood cells",
+    "Red blood cells",
+    "Platelets",
+    "Muscle cells"
    ],
    "visual": "🩸🛡️🦠",
-   "explanation": "白血球參與免疫防禦。"
+   "explanation": "White blood cells take part in immune defence."
   },
   {
    "id": "gs2-l2-57",
@@ -18611,353 +18611,353 @@
   },
   {
    "id": "gs2-l3-10",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "細胞膜的主要作用是甚麼？",
+   "question": "What is the main function of the cell membrane?",
    "options": [
-    "控制物質進出細胞",
-    "製造陽光",
-    "儲存遺傳物質",
-    "產生骨骼"
+    "To control what enters and leaves the cell",
+    "To make sunlight",
+    "To store genetic material",
+    "To produce bones"
    ],
    "visual": "🔬🧫🚪",
-   "explanation": "細胞膜控制物質進出。"
+   "explanation": "The cell membrane controls what enters and leaves the cell."
   },
   {
    "id": "gs2-l3-11",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "植物細胞中進行光合作用的結構是甚麼？",
+   "question": "In a plant cell, which structure carries out photosynthesis?",
    "options": [
-    "葉綠體",
-    "線粒體",
-    "細胞核",
-    "液泡"
+    "Chloroplast",
+    "Mitochondrion",
+    "Nucleus",
+    "Vacuole"
    ],
    "visual": "🌿🔬☀️",
-   "explanation": "葉綠體含葉綠素，進行光合作用。"
+   "explanation": "Chloroplasts contain chlorophyll and carry out photosynthesis."
   },
   {
    "id": "gs2-l3-12",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "植物細胞與動物細胞相比，通常多出哪兩種結構？",
+   "question": "Compared with animal cells, which two structures do plant cells usually have in addition?",
    "options": [
-    "細胞壁和葉綠體",
-    "細胞核和細胞膜",
-    "線粒體和細胞質",
-    "液泡和細胞核"
+    "Cell wall and chloroplasts",
+    "Nucleus and cell membrane",
+    "Mitochondria and cytoplasm",
+    "Vacuole and nucleus"
    ],
    "visual": "🌿🐾🔬",
-   "explanation": "植物細胞有細胞壁和葉綠體。"
+   "explanation": "Plant cells have a cell wall and chloroplasts."
   },
   {
    "id": "gs2-l3-13",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "病毒與細菌的主要分別之一是甚麼？",
+   "question": "What is one main difference between viruses and bacteria?",
    "options": [
-    "病毒需要宿主細胞才能繁殖",
-    "病毒比細菌大得多",
-    "細菌沒有遺傳物質",
-    "病毒能自行光合作用"
+    "Viruses need a host cell in order to reproduce",
+    "Viruses are much larger than bacteria",
+    "Bacteria have no genetic material",
+    "Viruses can carry out photosynthesis by themselves"
    ],
    "visual": "🦠🔬🧬",
-   "explanation": "病毒需入侵宿主細胞繁殖。"
+   "explanation": "Viruses need to invade host cells to reproduce."
   },
   {
    "id": "gs2-l3-14",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "真菌如蘑菇主要怎樣取得養分？",
+   "question": "How do fungi such as mushrooms mainly obtain nutrients?",
    "options": [
-    "分解其他有機物",
-    "光合作用",
-    "捕食昆蟲為主",
-    "吸收陽光製造食物"
+    "By breaking down other organic matter",
+    "By photosynthesis",
+    "Mainly by preying on insects",
+    "By absorbing sunlight to make food"
    ],
    "visual": "🍄🍂🌿",
-   "explanation": "多數真菌分解有機物。"
+   "explanation": "Most fungi break down organic matter."
   },
   {
    "id": "gs2-l3-15",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "食物網比食物鏈更能顯示甚麼？",
+   "question": "What does a food web show better than a food chain?",
    "options": [
-    "生物之間多重的食性關係",
-    "單一生物的顏色",
-    "植物高度",
-    "動物壽命"
+    "The multiple feeding relationships among organisms",
+    "The colour of a single organism",
+    "The height of plants",
+    "The lifespan of animals"
    ],
    "visual": "🕸️🌿🦁",
-   "explanation": "食物網顯示多條食物鏈交織。"
+   "explanation": "A food web shows many food chains interwoven."
   },
   {
    "id": "gs2-l3-16",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "碳循環中，植物光合作用把二氧化碳轉化為甚麼？",
+   "question": "In the carbon cycle, what does photosynthesis in plants convert carbon dioxide into?",
    "options": [
-    "有機物如葡萄糖",
-    "氧氣作碳儲存",
-    "岩石",
-    "氮氣"
+    "Organic matter such as glucose",
+    "Oxygen as a store of carbon",
+    "Rock",
+    "Nitrogen"
    ],
    "visual": "🌿♻️🌍",
-   "explanation": "光合作用固定碳成有機物。"
+   "explanation": "Photosynthesis fixes carbon into organic matter."
   },
   {
    "id": "gs2-l3-17",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "水循環中，雲形成主要涉及水蒸氣的甚麼過程？",
+   "question": "In the water cycle, cloud formation mainly involves which process of water vapour?",
    "options": [
-    "凝結",
-    "蒸發",
-    "熔化",
-    "沉積"
+    "Condensation",
+    "Evaporation",
+    "Melting",
+    "Deposition"
    ],
    "visual": "☁️💧🌡️",
-   "explanation": "水蒸氣凝結成雲滴。"
+   "explanation": "Water vapour condenses into cloud droplets."
   },
   {
    "id": "gs2-l3-18",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "速度的計算方法是甚麼？",
+   "question": "How is speed calculated?",
    "options": [
-    "距離 ÷ 時間",
-    "時間 ÷ 距離",
-    "距離 × 時間",
-    "質量 ÷ 體積"
+    "Distance divided by time",
+    "Time divided by distance",
+    "Distance multiplied by time",
+    "Mass divided by volume"
    ],
    "visual": "🏃📏⏱️",
-   "explanation": "速度等於距離除以時間。"
+   "explanation": "Speed equals distance divided by time."
   },
   {
    "id": "gs2-l3-19",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "力的國際單位是甚麼？",
+   "question": "What is the SI unit of force?",
    "options": [
-    "牛頓",
-    "焦耳",
-    "瓦特",
-    "帕斯卡"
+    "Newton",
+    "Joule",
+    "Watt",
+    "Pascal"
    ],
    "visual": "💪📐⚖️",
-   "explanation": "力的單位是牛頓。"
+   "explanation": "The unit of force is the newton."
   },
   {
    "id": "gs2-l3-20",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "同一物體放在較大面積上，對地面的壓強會怎樣？",
+   "question": "If the same object rests on a larger area, what happens to the pressure on the ground?",
    "options": [
-    "較小",
-    "較大",
-    "不變必然",
-    "變成零"
+    "It becomes smaller",
+    "It becomes larger",
+    "It necessarily stays the same",
+    "It becomes zero"
    ],
    "visual": "👟⬇️📐",
-   "explanation": "壓強隨受力面積增大而減小。"
+   "explanation": "Pressure decreases as the area over which the force acts increases."
   },
   {
    "id": "gs2-l3-21",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "物體能浮在水面，通常因為它的平均密度怎樣？",
+   "question": "An object can float on water usually because its average density is what?",
    "options": [
-    "小於水",
-    "大於水",
-    "等於鐵",
-    "與密度無關"
+    "Less than that of water",
+    "Greater than that of water",
+    "Equal to that of iron",
+    "Unrelated to density"
    ],
    "visual": "🛟💧⚖️",
-   "explanation": "平均密度小於水可浮起。"
+   "explanation": "An object with an average density less than water can float."
   },
   {
    "id": "gs2-l3-22",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "平面鏡成像的特點之一是甚麼？",
+   "question": "What is one feature of the image formed by a plane mirror?",
    "options": [
-    "像與物大小相同",
-    "像比物大一倍",
-    "像上下倒轉",
-    "像在鏡面前方"
+    "The image is the same size as the object",
+    "The image is twice as large as the object",
+    "The image is upside down",
+    "The image is in front of the mirror"
    ],
    "visual": "🪞👀📐",
-   "explanation": "平面鏡像與物等大。"
+   "explanation": "The image in a plane mirror is the same size as the object."
   },
   {
    "id": "gs2-l3-23",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "凸透鏡可用作放大鏡，因為它能怎樣處理光線？",
+   "question": "A convex lens can be used as a magnifying glass because it does what to light rays?",
    "options": [
-    "會聚光線",
-    "發散光線",
-    "吸收所有光",
-    "令光停止"
+    "Converges them",
+    "Diverges them",
+    "Absorbs all light",
+    "Stops light"
    ],
    "visual": "🔍☀️👀",
-   "explanation": "凸透鏡會聚光線。"
+   "explanation": "A convex lens converges light rays."
   },
   {
    "id": "gs2-l3-24",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "光的三原色是哪三種？",
+   "question": "What are the three primary colours of light?",
    "options": [
-    "紅、綠、藍",
-    "紅、黃、藍",
-    "青、黃、黑",
-    "白、黑、灰"
+    "Red, green and blue",
+    "Red, yellow and blue",
+    "Cyan, yellow and black",
+    "White, black and grey"
    ],
    "visual": "🔴🟢🔵",
-   "explanation": "光的三原色是紅綠藍。"
+   "explanation": "The primary colours of light are red, green and blue."
   },
   {
    "id": "gs2-l3-25",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "聲音在空氣中的速率大約是每秒多少米？",
+   "question": "About how many metres per second is the speed of sound in air?",
    "options": [
-    "340米",
-    "30米",
-    "3000米",
-    "300000米"
+    "340 metres",
+    "30 metres",
+    "3,000 metres",
+    "300,000 metres"
    ],
    "visual": "🔊💨⏱️",
-   "explanation": "聲速約340米每秒。"
+   "explanation": "The speed of sound is about 340 metres per second."
   },
   {
    "id": "gs2-l3-26",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "電壓的單位是甚麼？",
+   "question": "What is the unit of voltage?",
    "options": [
-    "伏特",
-    "安培",
-    "歐姆",
-    "瓦特"
+    "Volt",
+    "Ampere",
+    "Ohm",
+    "Watt"
    ],
    "visual": "🔋⚡📐",
-   "explanation": "電壓單位是伏特。"
+   "explanation": "The unit of voltage is the volt."
   },
   {
    "id": "gs2-l3-27",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "電阻的單位是甚麼？",
+   "question": "What is the unit of electrical resistance?",
    "options": [
-    "歐姆",
-    "伏特",
-    "安培",
-    "焦耳"
+    "Ohm",
+    "Volt",
+    "Ampere",
+    "Joule"
    ],
    "visual": "⚡🧱📐",
-   "explanation": "電阻單位是歐姆。"
+   "explanation": "The unit of electrical resistance is the ohm."
   },
   {
    "id": "gs2-l3-28",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "pH值等於7的溶液通常屬於甚麼性？",
+   "question": "A solution with a pH value of 7 is usually what?",
    "options": [
-    "中性",
-    "酸性",
-    "鹼性",
-    "強酸性"
+    "Neutral",
+    "Acidic",
+    "Alkaline",
+    "Strongly acidic"
    ],
    "visual": "🧪⚖️💧",
-   "explanation": "pH7為中性。"
+   "explanation": "pH 7 is neutral."
   },
   {
    "id": "gs2-l3-29",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "石蕊試紙遇酸性溶液會變成甚麼顏色？",
+   "question": "What colour does litmus paper turn in an acidic solution?",
    "options": [
-    "紅色",
-    "藍色",
-    "綠色",
-    "無色必然"
+    "Red",
+    "Blue",
+    "Green",
+    "Necessarily colourless"
    ],
    "visual": "🧪🔴📄",
-   "explanation": "酸令石蕊變紅。"
+   "explanation": "Acid turns litmus red."
   },
   {
    "id": "gs2-l3-30",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "石蕊試紙遇鹼性溶液會變成甚麼顏色？",
+   "question": "What colour does litmus paper turn in an alkaline solution?",
    "options": [
-    "藍色",
-    "紅色",
-    "黃色",
-    "黑色"
+    "Blue",
+    "Red",
+    "Yellow",
+    "Black"
    ],
    "visual": "🧪🔵📄",
-   "explanation": "鹼令石蕊變藍。"
+   "explanation": "Alkali turns litmus blue."
   },
   {
    "id": "gs2-l3-31",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "元素週期表主要按甚麼排列元素？",
+   "question": "By what are the elements mainly arranged in the periodic table?",
    "options": [
-    "原子序",
-    "發現年份",
-    "顏色",
-    "密度大小必然"
+    "Atomic number",
+    "Year of discovery",
+    "Colour",
+    "Density, necessarily"
    ],
    "visual": "🧪📊🔬",
-   "explanation": "週期表按原子序排列。"
+   "explanation": "The periodic table arranges elements by atomic number."
   },
   {
    "id": "gs2-l3-32",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "下列哪項屬於物理變化？",
+   "question": "Which of the following is a physical change?",
    "options": [
-    "水結成冰",
-    "木材燃燒",
-    "牛奶變酸",
-    "鐵生鏽"
+    "Water freezing into ice",
+    "Wood burning",
+    "Milk turning sour",
+    "Iron rusting"
    ],
    "visual": "🧊💧🔬",
-   "explanation": "結冰無新物質，是物理變化。"
+   "explanation": "Freezing produces no new substance, so it is a physical change."
   },
   {
    "id": "gs2-l3-33",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "河流上游流速快，最常發生甚麼作用？",
+   "question": "In the upper course of a river, where the water flows fast, what process happens most often?",
    "options": [
-    "侵蝕作用",
-    "沉積作用為主",
-    "形成三角洲",
-    "形成沙灘"
+    "Erosion",
+    "Mainly deposition",
+    "Forming a delta",
+    "Forming a beach"
    ],
    "visual": "🏞️💧⛰️",
-   "explanation": "上游以侵蝕為主。"
+   "explanation": "Erosion is the main process in the upper course."
   },
   {
    "id": "gs2-l3-34",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "岩石受日夜溫差和水等作用逐漸破裂，稱為甚麼？",
+   "question": "What is it called when rocks gradually crack and break down because of day-night temperature changes, water and other effects?",
    "options": [
-    "風化作用",
-    "沉積作用",
-    "火山作用",
-    "潮汐作用"
+    "Weathering",
+    "Deposition",
+    "Volcanic activity",
+    "Tidal action"
    ],
    "visual": "🪨☀️💧",
-   "explanation": "風化令岩石破裂分解。"
+   "explanation": "Weathering makes rocks crack and break down."
   },
   {
    "id": "gs2-l3-35",
@@ -18989,157 +18989,157 @@
   },
   {
    "id": "gs2-l3-37",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "世界各地時間不同，主要因為甚麼？",
+   "question": "Why is the time different in different parts of the world?",
    "options": [
-    "地球自轉令各地日出時間不同",
-    "太陽繞地球運行",
-    "月球遮擋陽光",
-    "海洋潮汐"
+    "The Earth rotates, so sunrise happens at different times in different places",
+    "The Sun travels around the Earth",
+    "The Moon blocks the sunlight",
+    "Ocean tides"
    ],
    "visual": "🌍🕐☀️",
-   "explanation": "地球自轉造成時差。"
+   "explanation": "The Earth's rotation causes time differences."
   },
   {
    "id": "gs2-l3-38",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "赤道附近地區通常較炎熱，主要原因是甚麼？",
+   "question": "Why are places near the equator usually hotter?",
    "options": [
-    "太陽光照射較直接",
-    "離太陽距離近很多",
-    "沒有海洋",
-    "地勢必然最高"
+    "Sunlight shines on them more directly",
+    "They are much closer to the Sun",
+    "There is no ocean there",
+    "The land there is necessarily the highest"
    ],
    "visual": "☀️🌍🔥",
-   "explanation": "赤道受陽光直射較多。"
+   "explanation": "The equator receives more direct sunlight."
   },
   {
    "id": "gs2-l3-39",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "提出大陸漂移學說的科學家是誰？",
+   "question": "Which scientist proposed the theory of continental drift?",
    "options": [
-    "魏格納",
-    "達爾文",
-    "牛頓",
-    "愛因斯坦"
+    "Alfred Wegener",
+    "Charles Darwin",
+    "Isaac Newton",
+    "Albert Einstein"
    ],
    "visual": "🌍🧩🔬",
-   "explanation": "魏格納提出大陸漂移。"
+   "explanation": "Wegener proposed continental drift."
   },
   {
    "id": "gs2-l3-40",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "颱風主要在甚麼海面形成和增強？",
+   "question": "Over what kind of sea surface do typhoons mainly form and grow stronger?",
    "options": [
-    "溫暖的海洋",
-    "冰冷的極地海面",
-    "內陸湖泊",
-    "沙漠上空"
+    "Warm oceans",
+    "Cold polar seas",
+    "Inland lakes",
+    "Above deserts"
    ],
    "visual": "🌀🌊☀️",
-   "explanation": "暖海水提供颱風能量。"
+   "explanation": "Warm sea water provides energy for typhoons."
   },
   {
    "id": "gs2-l3-41",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "高氣壓區的天氣通常怎樣？",
+   "question": "What is the weather usually like in a high-pressure area?",
    "options": [
-    "較晴朗穩定",
-    "必然暴雨",
-    "必然下雪",
-    "風力必然最強"
+    "Fairly sunny and settled",
+    "Necessarily heavy rain",
+    "Necessarily snow",
+    "Necessarily the strongest winds"
    ],
    "visual": "☀️🌤️📈",
-   "explanation": "高氣壓多帶來晴朗天氣。"
+   "explanation": "High pressure usually brings sunny weather."
   },
   {
    "id": "gs2-l3-42",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "低氣壓區通常容易帶來甚麼天氣？",
+   "question": "What weather does a low-pressure area usually bring?",
    "options": [
-    "多雲有雨",
-    "持續晴朗乾燥",
-    "無風無雲必然",
-    "極端寒冷必然"
+    "Cloudy weather with rain",
+    "Continuously sunny and dry weather",
+    "Necessarily no wind and no clouds",
+    "Necessarily extreme cold"
    ],
    "visual": "🌧️☁️📉",
-   "explanation": "低氣壓空氣上升易成雲雨。"
+   "explanation": "In low pressure, air rises and easily forms clouds and rain."
   },
   {
    "id": "gs2-l3-43",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "人體胰島素主要調節血液中甚麼物質的水平？",
+   "question": "Insulin in the human body mainly regulates the level of which substance in the blood?",
    "options": [
-    "葡萄糖",
-    "氧氣",
-    "鈣質",
-    "尿素"
+    "Glucose",
+    "Oxygen",
+    "Calcium",
+    "Urea"
    ],
    "visual": "🩸🍬⚖️",
-   "explanation": "胰島素調節血糖。"
+   "explanation": "Insulin regulates blood glucose."
   },
   {
    "id": "gs2-l3-44",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "腦和脊髓合稱為甚麼系統？",
+   "question": "The brain and spinal cord together are called what system?",
    "options": [
-    "中樞神經系統",
-    "消化系統",
-    "循環系統",
-    "呼吸系統"
+    "The central nervous system",
+    "The digestive system",
+    "The circulatory system",
+    "The respiratory system"
    ],
    "visual": "🧠🦴⚡",
-   "explanation": "腦和脊髓是中樞神經系統。"
+   "explanation": "The brain and spinal cord form the central nervous system."
   },
   {
    "id": "gs2-l3-45",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "疫苗刺激身體產生甚麼來抵抗病原體？",
+   "question": "A vaccine stimulates the body to produce what to fight pathogens?",
    "options": [
-    "抗體和免疫記憶",
-    "紅血球",
-    "血小板",
-    "胃酸"
+    "Antibodies and immune memory",
+    "Red blood cells",
+    "Platelets",
+    "Stomach acid"
    ],
    "visual": "💉🛡️🦠",
-   "explanation": "疫苗令免疫系統產生抗體。"
+   "explanation": "A vaccine makes the immune system produce antibodies."
   },
   {
    "id": "gs2-l3-46",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "消化酶的主要作用是甚麼？",
+   "question": "What is the main job of digestive enzymes?",
    "options": [
-    "分解大分子食物",
-    "製造血液",
-    "吸收氧氣",
-    "傳送神經訊息"
+    "To break down large food molecules",
+    "To make blood",
+    "To absorb oxygen",
+    "To carry nerve messages"
    ],
    "visual": "🍽️🧪🧬",
-   "explanation": "酶分解食物大分子。"
+   "explanation": "Enzymes break down large food molecules."
   },
   {
    "id": "gs2-l3-47",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "心臟左邊和右邊由甚麼分隔，避免含氧血與缺氧血混合？",
+   "question": "What separates the left and right sides of the heart, preventing oxygenated and deoxygenated blood from mixing?",
    "options": [
-    "心臟中隔",
-    "瓣膜作分隔牆",
-    "肋骨",
-    "橫膈膜"
+    "The heart septum",
+    "Valves acting as a dividing wall",
+    "The ribs",
+    "The diaphragm"
    ],
    "visual": "❤️🧱🩸",
-   "explanation": "中隔分隔左右心。"
+   "explanation": "The septum separates the left and right sides of the heart."
   },
   {
    "id": "gs2-l3-48",
@@ -19213,17 +19213,17 @@
   },
   {
    "id": "gs2-l3-53",
-   "subject": "常識",
+   "subject": "Science",
    "level": 3,
-   "question": "塑膠垃圾在海洋中分解成微小顆粒，稱為甚麼？",
+   "question": "When plastic waste in the ocean breaks down into tiny particles, what are they called?",
    "options": [
-    "微塑膠",
-    "浮游生物",
-    "珊瑚碎屑",
-    "海鹽"
+    "Microplastics",
+    "Plankton",
+    "Coral fragments",
+    "Sea salt"
    ],
    "visual": "🌊🧴🔬",
-   "explanation": "微塑膠污染海洋生態。"
+   "explanation": "Microplastics pollute ocean ecosystems."
   },
   {
    "id": "gs2-l3-54",
@@ -19325,317 +19325,317 @@
   },
   {
    "id": "gs2-l4-01",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "使用本生燈時，較高溫的火焰通常呈甚麼顏色？",
+   "question": "When using a Bunsen burner, what colour is the hotter flame usually?",
    "options": [
-    "藍色",
-    "黃色",
-    "橙色",
-    "紅色"
+    "Blue",
+    "Yellow",
+    "Orange",
+    "Red"
    ],
    "visual": "🔥🧪🌡️",
-   "explanation": "藍色火焰溫度較高。"
+   "explanation": "A blue flame is hotter."
   },
   {
    "id": "gs2-l4-02",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "顯微鏡下觀察細胞前，載玻片上的標本通常要怎樣處理？",
+   "question": "Before observing cells under a microscope, what is usually done to the specimen on the slide?",
    "options": [
-    "蓋上蓋玻片",
-    "加熱至沸騰",
-    "塗上油漆",
-    "完全風乾數天"
+    "It is covered with a cover slip",
+    "It is heated until it boils",
+    "It is painted",
+    "It is left to dry completely for several days"
    ],
    "visual": "🔬🧫👀",
-   "explanation": "蓋玻片保護標本並壓平。"
+   "explanation": "A cover slip protects the specimen and flattens it."
   },
   {
    "id": "gs2-l4-03",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "生物的組織由甚麼組成？",
+   "question": "What is a tissue in a living organism made of?",
    "options": [
-    "相似的細胞",
-    "不同器官",
-    "骨骼和肌肉必然",
-    "只有一種化學物質"
+    "Similar cells",
+    "Different organs",
+    "Necessarily bones and muscles",
+    "Only one chemical substance"
    ],
    "visual": "🧫🧬🔬",
-   "explanation": "組織由相似細胞組成。"
+   "explanation": "A tissue is made of similar cells."
   },
   {
    "id": "gs2-l4-04",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "多個器官協調工作，形成甚麼？",
+   "question": "When several organs work together in coordination, what do they form?",
    "options": [
-    "器官系統",
-    "細胞",
-    "組織",
-    "分子"
+    "An organ system",
+    "A cell",
+    "A tissue",
+    "A molecule"
    ],
    "visual": "❤️🫁🧍",
-   "explanation": "器官組成系統。"
+   "explanation": "Organs together form a system."
   },
   {
    "id": "gs2-l4-05",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "碘液滴在澱粉上會變成甚麼顏色？",
+   "question": "What colour does iodine solution turn when dropped on starch?",
    "options": [
-    "藍黑色",
-    "紅色",
-    "綠色",
-    "無色"
+    "Blue-black",
+    "Red",
+    "Green",
+    "Colourless"
    ],
    "visual": "🧪🍞🔵",
-   "explanation": "碘液測澱粉變藍黑色。"
+   "explanation": "Iodine solution turns blue-black with starch."
   },
   {
    "id": "gs2-l4-06",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "本立德試劑加熱後可用來測試食物中的甚麼？",
+   "question": "After heating, Benedict's solution can be used to test food for what?",
    "options": [
-    "還原糖如葡萄糖",
-    "澱粉",
-    "脂肪",
-    "維生素C"
+    "Reducing sugars such as glucose",
+    "Starch",
+    "Fat",
+    "Vitamin C"
    ],
    "visual": "🧪🍬🔥",
-   "explanation": "本立德試劑測還原糖。"
+   "explanation": "Benedict's solution tests for reducing sugars."
   },
   {
    "id": "gs2-l4-07",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "雙縮脲試劑可用來測試食物中的甚麼？",
+   "question": "Biuret solution can be used to test food for what?",
    "options": [
-    "蛋白質",
-    "澱粉",
-    "脂肪",
-    "葡萄糖"
+    "Protein",
+    "Starch",
+    "Fat",
+    "Glucose"
    ],
    "visual": "🧪🥚🟣",
-   "explanation": "雙縮脲試劑測蛋白質。"
+   "explanation": "Biuret solution tests for protein."
   },
   {
    "id": "gs2-l4-08",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "熱傳遞的三種方式是傳導、對流和甚麼？",
+   "question": "The three ways heat is transferred are conduction, convection and what?",
    "options": [
-    "輻射",
-    "蒸發",
-    "凝結",
-    "摩擦"
+    "Radiation",
+    "Evaporation",
+    "Condensation",
+    "Friction"
    ],
    "visual": "🔥☀️〰️",
-   "explanation": "熱以傳導對流輻射傳遞。"
+   "explanation": "Heat is transferred by conduction, convection and radiation."
   },
   {
    "id": "gs2-l4-09",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "保溫瓶兩層玻璃之間抽真空，主要減少哪種熱傳遞？",
+   "question": "A vacuum flask has a vacuum between its two glass layers. Which kinds of heat transfer does this mainly reduce?",
    "options": [
-    "傳導和對流",
-    "輻射完全消失",
-    "蒸發",
-    "光合作用"
+    "Conduction and convection",
+    "Radiation disappears completely",
+    "Evaporation",
+    "Photosynthesis"
    ],
    "visual": "🍶🌡️🛡️",
-   "explanation": "真空減少傳導對流。"
+   "explanation": "A vacuum reduces conduction and convection."
   },
   {
    "id": "gs2-l4-10",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "物質粒子模型認為，氣體粒子之間的距離怎樣？",
+   "question": "According to the particle model of matter, how are gas particles spaced?",
    "options": [
-    "較大且移動快速",
-    "緊密排列不能移動",
-    "完全靜止",
-    "比固體更緊密"
+    "Far apart and moving fast",
+    "Closely packed and unable to move",
+    "Completely still",
+    "More closely packed than in a solid"
    ],
    "visual": "💨⚛️↔️",
-   "explanation": "氣體粒子距離大、移動快。"
+   "explanation": "Gas particles are far apart and move fast."
   },
   {
    "id": "gs2-l4-11",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "密封容器內氣體受熱，壓強通常會怎樣？",
+   "question": "When a gas in a sealed container is heated, what usually happens to its pressure?",
    "options": [
-    "增加",
-    "減少",
-    "變成零",
-    "與溫度無關"
+    "It increases",
+    "It decreases",
+    "It becomes zero",
+    "It is unrelated to temperature"
    ],
    "visual": "🎈🔥📈",
-   "explanation": "粒子碰撞更頻密，壓強增加。"
+   "explanation": "The particles collide more often, so the pressure increases."
   },
   {
    "id": "gs2-l4-12",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "多數固體在水中的溶解度隨溫度上升通常怎樣？",
+   "question": "For most solids, what usually happens to their solubility in water as the temperature rises?",
    "options": [
-    "增加",
-    "減少必然",
-    "完全不變",
-    "變成零"
+    "It increases",
+    "It necessarily decreases",
+    "It does not change at all",
+    "It becomes zero"
    ],
    "visual": "🧂💧🌡️",
-   "explanation": "多數固體溶解度隨溫度上升。"
+   "explanation": "The solubility of most solids increases with temperature."
   },
   {
    "id": "gs2-l4-13",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "物體受平衡力作用時，其運動狀態會怎樣？",
+   "question": "When balanced forces act on an object, what happens to its motion?",
    "options": [
-    "保持靜止或勻速直線運動",
-    "必然加速",
-    "必然轉彎",
-    "必然停止"
+    "It stays at rest or keeps moving in a straight line at constant speed",
+    "It necessarily speeds up",
+    "It necessarily turns",
+    "It necessarily stops"
    ],
    "visual": "⚖️➡️🏃",
-   "explanation": "平衡力不改變運動狀態。"
+   "explanation": "Balanced forces do not change an object's motion."
   },
   {
    "id": "gs2-l4-14",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "摩擦力的方向通常與物體相對滑動方向怎樣？",
+   "question": "In which direction does friction usually act compared with the direction of relative sliding?",
    "options": [
-    "相反",
-    "相同",
-    "垂直向上必然",
-    "指向地心"
+    "Opposite to it",
+    "The same as it",
+    "Necessarily vertically upwards",
+    "Towards the centre of the Earth"
    ],
    "visual": "📦⬅️➡️",
-   "explanation": "摩擦力阻礙相對滑動。"
+   "explanation": "Friction opposes relative sliding."
   },
   {
    "id": "gs2-l4-15",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "同一物體在月球上的重量比在地球上怎樣？",
+   "question": "How does the weight of the same object on the Moon compare with its weight on Earth?",
    "options": [
-    "較小",
-    "較大",
-    "相同",
-    "變成零"
+    "It is smaller",
+    "It is larger",
+    "It is the same",
+    "It becomes zero"
    ],
    "visual": "🌙⚖️🌍",
-   "explanation": "月球引力較小，重量較小。"
+   "explanation": "The Moon's gravity is weaker, so weight is smaller there."
   },
   {
    "id": "gs2-l4-16",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "物體的質量在月球和地球上怎樣？",
+   "question": "How does an object's mass compare on the Moon and on Earth?",
    "options": [
-    "相同",
-    "月球上較小",
-    "月球上較大",
-    "取決於顏色"
+    "It is the same",
+    "It is smaller on the Moon",
+    "It is larger on the Moon",
+    "It depends on colour"
    ],
    "visual": "⚖️🌙🌍",
-   "explanation": "質量不隨地點改變。"
+   "explanation": "Mass does not change with location."
   },
   {
    "id": "gs2-l4-17",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "彈簧受力伸長，在彈性限度內伸長與拉力成甚麼關係？",
+   "question": "When a spring is stretched by a force, within its elastic limit, how is the extension related to the pulling force?",
    "options": [
-    "正比",
-    "反比",
-    "無關係",
-    "平方反比"
+    "Directly proportional to it",
+    "Inversely proportional to it",
+    "Unrelated to it",
+    "Inversely proportional to its square"
    ],
    "visual": "🌀💪📏",
-   "explanation": "虎克定律：伸長與力成正比。"
+   "explanation": "Hooke's law: extension is directly proportional to the force."
   },
   {
    "id": "gs2-l4-18",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "水壓隨水深增加而怎樣？",
+   "question": "What happens to water pressure as the depth of water increases?",
    "options": [
-    "增加",
-    "減少",
-    "不變",
-    "變成零"
+    "It increases",
+    "It decreases",
+    "It stays the same",
+    "It becomes zero"
    ],
    "visual": "💧⬇️📈",
-   "explanation": "水越深壓強越大。"
+   "explanation": "The deeper the water, the greater the pressure."
   },
   {
    "id": "gs2-l4-19",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "浮力大小等於物體排開液體的甚麼？",
+   "question": "The size of the upthrust on an object is equal to what of the liquid it displaces?",
    "options": [
-    "重量",
-    "體積本身",
-    "溫度",
-    "顏色"
+    "Its weight",
+    "Its volume itself",
+    "Its temperature",
+    "Its colour"
    ],
    "visual": "🛟💧⚖️",
-   "explanation": "阿基米德原理。"
+   "explanation": "This is Archimedes' principle."
   },
   {
    "id": "gs2-l4-20",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "回聲是聲音的甚麼現象？",
+   "question": "An echo is which phenomenon of sound?",
    "options": [
-    "反射",
-    "折射",
-    "吸收",
-    "共振必然"
+    "Reflection",
+    "Refraction",
+    "Absorption",
+    "Necessarily resonance"
    ],
    "visual": "🔊🏔️↩️",
-   "explanation": "聲音反射形成回聲。"
+   "explanation": "Sound reflecting forms an echo."
   },
   {
    "id": "gs2-l4-21",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "歐姆定律表示電壓等於甚麼？",
+   "question": "According to Ohm's law, voltage is equal to what?",
    "options": [
-    "電流 × 電阻",
-    "電流 ÷ 電阻",
-    "電阻 ÷ 電流",
-    "電流 + 電阻"
+    "Current × resistance",
+    "Current ÷ resistance",
+    "Resistance ÷ current",
+    "Current + resistance"
    ],
    "visual": "⚡🔌📐",
-   "explanation": "V = I × R。"
+   "explanation": "V = I × R."
   },
   {
    "id": "gs2-l4-22",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "電磁鐵的磁力可透過甚麼控制開關？",
+   "question": "The magnetism of an electromagnet can be switched on and off by controlling what?",
    "options": [
-    "電流",
-    "溫度必然",
-    "光線",
-    "聲音"
+    "Electric current",
+    "Necessarily temperature",
+    "Light",
+    "Sound"
    ],
    "visual": "🧲⚡🔘",
-   "explanation": "通電產生磁力，斷電消失。"
+   "explanation": "Magnetism is produced when current flows and disappears when it stops."
   },
   {
    "id": "gs2-l4-23",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "鐵的元素符號是甚麼？",
+   "question": "What is the chemical symbol for iron?",
    "options": [
     "Fe",
     "Ir",
@@ -19643,13 +19643,13 @@
     "F"
    ],
    "visual": "🧪🔩🔤",
-   "explanation": "鐵的符號是Fe。"
+   "explanation": "The symbol for iron is Fe."
   },
   {
    "id": "gs2-l4-24",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "鈉的元素符號是甚麼？",
+   "question": "What is the chemical symbol for sodium?",
    "options": [
     "Na",
     "So",
@@ -19657,13 +19657,13 @@
     "N"
    ],
    "visual": "🧪🧂🔤",
-   "explanation": "鈉的符號是Na。"
+   "explanation": "The symbol for sodium is Na."
   },
   {
    "id": "gs2-l4-25",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "水的化學式是甚麼？",
+   "question": "What is the chemical formula for water?",
    "options": [
     "H₂O",
     "CO₂",
@@ -19671,13 +19671,13 @@
     "H₂O₂"
    ],
    "visual": "💧🧪⚛️",
-   "explanation": "水由兩個氫一個氧組成。"
+   "explanation": "Water is made of two hydrogen atoms and one oxygen atom."
   },
   {
    "id": "gs2-l4-26",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "二氧化碳的化學式是甚麼？",
+   "question": "What is the chemical formula for carbon dioxide?",
    "options": [
     "CO₂",
     "CO",
@@ -19685,231 +19685,231 @@
     "O₂C₂"
    ],
    "visual": "🌫️🧪⚛️",
-   "explanation": "二氧化碳是CO₂。"
+   "explanation": "Carbon dioxide is CO₂."
   },
   {
    "id": "gs2-l4-27",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "分離酒精和水的混合物，常用甚麼方法？",
+   "question": "Which method is commonly used to separate a mixture of alcohol and water?",
    "options": [
-    "蒸餾",
-    "過濾",
-    "磁力分離",
-    "沉澱"
+    "Distillation",
+    "Filtration",
+    "Magnetic separation",
+    "Sedimentation"
    ],
    "visual": "🧪🔥💧",
-   "explanation": "利用沸點不同蒸餾。"
+   "explanation": "Distillation uses their different boiling points."
   },
   {
    "id": "gs2-l4-28",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "色層分析法主要利用物質甚麼差異來分離？",
+   "question": "Chromatography mainly separates substances by using which difference between them?",
    "options": [
-    "在溶劑中移動速度不同",
-    "磁力不同",
-    "重量完全相同",
-    "顏色必然相同"
+    "They move at different speeds in a solvent",
+    "They have different magnetism",
+    "They have exactly the same weight",
+    "They necessarily have the same colour"
    ],
    "visual": "🎨🧪📄",
-   "explanation": "不同物質移動速度不同。"
+   "explanation": "Different substances move at different speeds."
   },
   {
    "id": "gs2-l4-29",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "酸與活潑金屬反應通常產生甚麼氣體？",
+   "question": "When an acid reacts with a reactive metal, which gas is usually produced?",
    "options": [
-    "氫氣",
-    "氧氣",
-    "二氧化碳",
-    "氮氣"
+    "Hydrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Nitrogen"
    ],
    "visual": "🧪🔩🫧",
-   "explanation": "酸加金屬產生氫氣。"
+   "explanation": "An acid reacting with a metal produces hydrogen."
   },
   {
    "id": "gs2-l4-30",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "燃燒三角形包括燃料、氧氣和甚麼？",
+   "question": "The fire triangle consists of fuel, oxygen and what?",
    "options": [
-    "熱源",
-    "水",
-    "二氧化碳",
-    "灰燼"
+    "A heat source",
+    "Water",
+    "Carbon dioxide",
+    "Ash"
    ],
    "visual": "🔥🔺🌬️",
-   "explanation": "滅火可移除其中一項。"
+   "explanation": "A fire can be put out by removing one of these."
   },
   {
    "id": "gs2-l4-31",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "光合作用的文字方程式，產物是葡萄糖和甚麼？",
+   "question": "In the word equation for photosynthesis, the products are glucose and what?",
    "options": [
-    "氧氣",
-    "二氧化碳",
-    "水作唯一產物",
-    "氮氣"
+    "Oxygen",
+    "Carbon dioxide",
+    "Water as the only product",
+    "Nitrogen"
    ],
    "visual": "🌿☀️🫧",
-   "explanation": "光合作用釋放氧氣。"
+   "explanation": "Photosynthesis releases oxygen."
   },
   {
    "id": "gs2-l4-32",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "有氧呼吸作用的反應物是葡萄糖和甚麼？",
+   "question": "The reactants in aerobic respiration are glucose and what?",
    "options": [
-    "氧氣",
-    "二氧化碳",
-    "水作反應物",
-    "陽光"
+    "Oxygen",
+    "Carbon dioxide",
+    "Water as a reactant",
+    "Sunlight"
    ],
    "visual": "🧬🫧⚡",
-   "explanation": "呼吸作用用氧分解葡萄糖。"
+   "explanation": "Respiration uses oxygen to break down glucose."
   },
   {
    "id": "gs2-l4-33",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "酶的活性受溫度過高影響時，通常會怎樣？",
+   "question": "What usually happens to an enzyme when the temperature becomes too high?",
    "options": [
-    "變性而失去活性",
-    "活性無限增加",
-    "變成DNA",
-    "轉化為細胞"
+    "It denatures and loses its activity",
+    "Its activity increases without limit",
+    "It turns into DNA",
+    "It turns into a cell"
    ],
    "visual": "🧪🌡️🧬",
-   "explanation": "高溫令酶變性。"
+   "explanation": "High temperature denatures enzymes."
   },
   {
    "id": "gs2-l4-34",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "水分子由高水勢區向低水勢區經半透膜移動，稱為甚麼？",
+   "question": "What is it called when water molecules move through a partially permeable membrane from a region of higher water potential to a region of lower water potential?",
    "options": [
-    "滲透作用",
-    "擴散作用的氣體版",
-    "主動運輸",
-    "蒸騰作用"
+    "Osmosis",
+    "The gas version of diffusion",
+    "Active transport",
+    "Transpiration"
    ],
    "visual": "💧🧫↔️",
-   "explanation": "滲透是水經半透膜移動。"
+   "explanation": "Osmosis is the movement of water through a partially permeable membrane."
   },
   {
    "id": "gs2-l4-35",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "香水氣味在房間擴散，是因為粒子甚麼？",
+   "question": "Why does the smell of perfume spread through a room?",
    "options": [
-    "隨機運動並擴散",
-    "靜止不動",
-    "只向下移動",
-    "被磁力吸引"
+    "Its particles move randomly and diffuse",
+    "Its particles stay still",
+    "Its particles only move downwards",
+    "Its particles are attracted by magnetism"
    ],
    "visual": "🌸💨🏠",
-   "explanation": "粒子擴散令氣味散開。"
+   "explanation": "Diffusion of particles spreads the smell."
   },
   {
    "id": "gs2-l4-36",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "植物木質部主要運送甚麼？",
+   "question": "What does the xylem in a plant mainly transport?",
    "options": [
-    "水和礦物質",
-    "糖分到根部",
-    "花粉",
-    "氧氣到葉"
+    "Water and minerals",
+    "Sugar to the roots",
+    "Pollen",
+    "Oxygen to the leaves"
    ],
    "visual": "🌳💧⬆️",
-   "explanation": "木質部向上運水和礦物質。"
+   "explanation": "Xylem carries water and minerals upwards."
   },
   {
    "id": "gs2-l4-37",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "植物韌皮部主要運送甚麼？",
+   "question": "What does the phloem in a plant mainly transport?",
    "options": [
-    "葉製造的糖分",
-    "水由根向上",
-    "礦物質由根向上",
-    "種子"
+    "Sugar made by the leaves",
+    "Water upwards from the roots",
+    "Minerals upwards from the roots",
+    "Seeds"
    ],
    "visual": "🌿🍬↕️",
-   "explanation": "韌皮部運送糖分。"
+   "explanation": "Phloem transports sugar."
   },
   {
    "id": "gs2-l4-38",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "小腸內壁有大量絨毛，主要作用是甚麼？",
+   "question": "The inner wall of the small intestine has many villi. What is their main function?",
    "options": [
-    "增加吸收面積",
-    "製造胃酸",
-    "阻擋食物",
-    "產生膽汁"
+    "To increase the surface area for absorption",
+    "To make stomach acid",
+    "To block food",
+    "To produce bile"
    ],
    "visual": "🧍🍽️📐",
-   "explanation": "絨毛增加吸收表面積。"
+   "explanation": "Villi increase the surface area for absorption."
   },
   {
    "id": "gs2-l4-39",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "肺泡壁很薄和佈滿微血管，有利甚麼？",
+   "question": "Alveoli have very thin walls covered with many capillaries. What does this help with?",
    "options": [
-    "氣體交換",
-    "製造血液",
-    "過濾尿液",
-    "消化食物"
+    "Gas exchange",
+    "Making blood",
+    "Filtering urine",
+    "Digesting food"
    ],
    "visual": "🫁🩸💨",
-   "explanation": "薄壁利氧氣二氧化碳交換。"
+   "explanation": "Thin walls help oxygen and carbon dioxide to be exchanged."
   },
   {
    "id": "gs2-l4-40",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "火成岩主要由甚麼冷卻凝固形成？",
+   "question": "Igneous rock mainly forms when what cools and solidifies?",
    "options": [
-    "岩漿或熔岩",
-    "沉積物壓實",
-    "舊岩石變質",
-    "化石堆積"
+    "Magma or lava",
+    "Sediment being compacted",
+    "Old rock being changed",
+    "Fossils piling up"
    ],
    "visual": "🌋🪨❄️",
-   "explanation": "火成岩由岩漿冷卻形成。"
+   "explanation": "Igneous rock forms as magma cools."
   },
   {
    "id": "gs2-l4-41",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "化石最常在甚麼岩石中發現？",
+   "question": "In which kind of rock are fossils most commonly found?",
    "options": [
-    "沉積岩",
-    "火成岩",
-    "變質岩必然",
-    "花崗岩"
+    "Sedimentary rock",
+    "Igneous rock",
+    "Necessarily metamorphic rock",
+    "Granite"
    ],
    "visual": "🦴🪨⏳",
-   "explanation": "沉積岩保存化石較佳。"
+   "explanation": "Sedimentary rock preserves fossils best."
   },
   {
    "id": "gs2-l4-42",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "變質岩是由原有岩石受甚麼作用形成？",
+   "question": "Metamorphic rock forms when existing rock is acted on by what?",
    "options": [
-    "高溫和高壓",
-    "風吹日曬",
-    "水流沉積",
-    "生物分解"
+    "High temperature and high pressure",
+    "Wind and sunlight",
+    "Deposition by flowing water",
+    "Decomposition by living things"
    ],
    "visual": "🪨🔥⬇️",
-   "explanation": "高溫高壓令岩石變質。"
+   "explanation": "High temperature and pressure change rock into metamorphic rock."
   },
   {
    "id": "gs2-l4-43",
@@ -20137,513 +20137,513 @@
   },
   {
    "id": "gs2-l4-59",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "海水化淡主要把海水轉化為甚麼？",
+   "question": "What does desalination mainly turn seawater into?",
    "options": [
-    "淡水",
-    "鹽作唯一產品",
-    "電能",
-    "氧氣"
+    "Fresh water",
+    "Salt as the only product",
+    "Electrical energy",
+    "Oxygen"
    ],
    "visual": "🌊💧🏭",
-   "explanation": "海水化淡生產淡水。"
+   "explanation": "Desalination produces fresh water."
   },
   {
    "id": "gs2-l4-60",
-   "subject": "常識",
+   "subject": "Science",
    "level": 4,
-   "question": "下列哪種發電方式不直接排放二氧化碳？",
+   "question": "Which way of generating electricity does not directly emit carbon dioxide?",
    "options": [
-    "風力發電",
-    "燃煤發電",
-    "燃氣發電",
-    "燃油發電"
+    "Wind power",
+    "Coal-fired power",
+    "Gas-fired power",
+    "Oil-fired power"
    ],
    "visual": "🌬️⚡🌍",
-   "explanation": "風電運作時不排二氧化碳。"
+   "explanation": "Wind power emits no carbon dioxide while operating."
   },
   {
    "id": "gs2-l5-01",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "DNA主要儲存在細胞的哪個結構中？",
+   "question": "In which structure of a cell is DNA mainly stored?",
    "options": [
-    "細胞核",
-    "細胞膜",
-    "線粒體作主要儲存",
-    "液泡"
+    "The nucleus",
+    "The cell membrane",
+    "Mitochondria as the main store",
+    "The vacuole"
    ],
    "visual": "🧬🔬🧫",
-   "explanation": "DNA主要在細胞核。"
+   "explanation": "DNA is mainly in the nucleus."
   },
   {
    "id": "gs2-l5-02",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "基因是DNA上具有甚麼功能的片段？",
+   "question": "A gene is a segment of DNA with what function?",
    "options": [
-    "控制特定性狀",
-    "製造細胞壁",
-    "吸收陽光",
-    "運送氧氣"
+    "Controlling a specific trait",
+    "Making the cell wall",
+    "Absorbing sunlight",
+    "Carrying oxygen"
    ],
    "visual": "🧬👀🌿",
-   "explanation": "基因控制遺傳性狀。"
+   "explanation": "Genes control inherited traits."
   },
   {
    "id": "gs2-l5-03",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "人類體細胞通常有多少條染色體？",
+   "question": "How many chromosomes do human body cells usually have?",
    "options": [
-    "46條",
-    "23條",
-    "44條",
-    "48條"
+    "46",
+    "23",
+    "44",
+    "48"
    ],
    "visual": "🧬👤🔬",
-   "explanation": "人類體細胞有46條染色體。"
+   "explanation": "Human body cells have 46 chromosomes."
   },
   {
    "id": "gs2-l5-04",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "有絲分裂產生的子細胞，染色體數目與母細胞怎樣？",
+   "question": "How does the number of chromosomes in daughter cells produced by mitosis compare with the parent cell?",
    "options": [
-    "相同",
-    "減半",
-    "加倍",
-    "變成零"
+    "The same",
+    "Halved",
+    "Doubled",
+    "Reduced to zero"
    ],
    "visual": "🧫🔄🧬",
-   "explanation": "有絲分裂保持染色體數目。"
+   "explanation": "Mitosis keeps the chromosome number the same."
   },
   {
    "id": "gs2-l5-05",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "減數分裂主要發生在甚麼細胞形成過程中？",
+   "question": "Meiosis mainly occurs during the formation of which cells?",
    "options": [
-    "生殖細胞",
-    "皮膚細胞",
-    "肌肉細胞",
-    "神經細胞"
+    "Reproductive cells",
+    "Skin cells",
+    "Muscle cells",
+    "Nerve cells"
    ],
    "visual": "🧬🥚🔬",
-   "explanation": "減數分裂形成配子。"
+   "explanation": "Meiosis forms gametes."
   },
   {
    "id": "gs2-l5-06",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "顯性基因的特點是甚麼？",
+   "question": "What is a characteristic of a dominant gene?",
    "options": [
-    "一個顯性等位基因已可表現性狀",
-    "必須兩個才表現",
-    "永遠不表現",
-    "只在植物出現"
+    "One dominant allele is enough for the trait to show",
+    "Two are needed for it to show",
+    "It never shows",
+    "It only occurs in plants"
    ],
    "visual": "🧬👁️📊",
-   "explanation": "顯性性狀只需一個等位基因。"
+   "explanation": "A dominant trait needs only one allele to show."
   },
   {
    "id": "gs2-l5-07",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "不同物種有相似骨骼結構，如人手和蝙蝠翼，稱為甚麼證據？",
+   "question": "Similar bone structures in different species, such as a human hand and a bat wing, are known as what kind of evidence?",
    "options": [
-    "同源結構",
-    "化石證據",
-    "胚胎證據作唯一",
-    "地理分布"
+    "Homologous structures",
+    "Fossil evidence",
+    "Embryo evidence as the only kind",
+    "Geographical distribution"
    ],
    "visual": "🦇🖐️🦴",
-   "explanation": "同源結構支持共同祖先。"
+   "explanation": "Homologous structures support a common ancestor."
   },
   {
    "id": "gs2-l5-08",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "生態演替是指甚麼？",
+   "question": "What is ecological succession?",
    "options": [
-    "群落隨時間逐漸改變",
-    "物種突然全部滅絕",
-    "氣候永遠不變",
-    "食物鏈消失"
+    "A community gradually changes over time",
+    "All species suddenly become extinct",
+    "The climate never changes",
+    "The food chain disappears"
    ],
    "visual": "🌿🌳⏳",
-   "explanation": "演替是群落逐步變化。"
+   "explanation": "Succession is the gradual change of a community."
   },
   {
    "id": "gs2-l5-09",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "氮循環中，豆科植物根瘤菌能把空氣中的氮轉化為甚麼？",
+   "question": "In the nitrogen cycle, what can root-nodule bacteria in legumes turn nitrogen in the air into?",
    "options": [
-    "植物可吸收的含氮化合物",
-    "氧氣",
-    "二氧化碳",
-    "葡萄糖"
+    "Nitrogen compounds plants can absorb",
+    "Oxygen",
+    "Carbon dioxide",
+    "Glucose"
    ],
    "visual": "🌱🦠♻️",
-   "explanation": "根瘤菌固氮供植物吸收。"
+   "explanation": "Root-nodule bacteria fix nitrogen for plants to absorb."
   },
   {
    "id": "gs2-l5-10",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "海洋吸收過多二氧化碳會導致甚麼？",
+   "question": "What happens when the ocean absorbs too much carbon dioxide?",
    "options": [
-    "海水酸化",
-    "海水變鹼",
-    "海平面下降",
-    "珊瑚生長必然加快"
+    "The seawater becomes more acidic",
+    "The seawater becomes alkaline",
+    "Sea level falls",
+    "Corals necessarily grow faster"
    ],
    "visual": "🌊🧪🐚",
-   "explanation": "二氧化碳令海水酸化。"
+   "explanation": "Carbon dioxide makes seawater more acidic."
   },
   {
    "id": "gs2-l5-11",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "破壞臭氧層的主要人造化學物曾是甚麼？",
+   "question": "Which man-made chemicals were once the main destroyers of the ozone layer?",
    "options": [
-    "氯氟碳化合物",
-    "二氧化碳作主因",
-    "甲烷作主因",
-    "氮氣"
+    "Chlorofluorocarbons",
+    "Carbon dioxide as the main cause",
+    "Methane as the main cause",
+    "Nitrogen"
    ],
    "visual": "☀️🌍🧪",
-   "explanation": "CFC曾嚴重破壞臭氧層。"
+   "explanation": "CFCs once seriously damaged the ozone layer."
   },
   {
    "id": "gs2-l5-12",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "太陽能和風能發電的主要限制之一是甚麼？",
+   "question": "What is one main limitation of solar and wind power generation?",
    "options": [
-    "受天氣影響，供電間歇",
-    "運作時排放大量二氧化碳",
-    "燃料會耗盡",
-    "不能轉化為電能"
+    "They are affected by weather, so supply is intermittent",
+    "They emit large amounts of carbon dioxide while operating",
+    "Their fuel will run out",
+    "They cannot be converted into electricity"
    ],
    "visual": "☀️🌬️⚡",
-   "explanation": "可再生能源有間歇性。"
+   "explanation": "Renewable energy can be intermittent."
   },
   {
    "id": "gs2-l5-13",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "核電站主要利用甚麼反應產生熱能？",
+   "question": "Which reaction do nuclear power stations mainly use to produce heat energy?",
    "options": [
-    "核裂變",
-    "核聚變作商用反應堆",
-    "燃燒鈾",
-    "光合作用"
+    "Nuclear fission",
+    "Nuclear fusion in commercial reactors",
+    "Burning uranium",
+    "Photosynthesis"
    ],
    "visual": "⚛️🏭⚡",
-   "explanation": "核電利用核裂變。"
+   "explanation": "Nuclear power uses nuclear fission."
   },
   {
    "id": "gs2-l5-14",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "能量轉換效率的計算方法是甚麼？",
+   "question": "How is energy conversion efficiency calculated?",
    "options": [
-    "有用能量輸出 ÷ 總能量輸入",
-    "總輸入 ÷ 有用輸出",
-    "有用輸出 × 總輸入",
-    "總輸入 − 有用輸出作百分比"
+    "Useful energy output ÷ total energy input",
+    "Total input ÷ useful output",
+    "Useful output × total input",
+    "Total input − useful output as a percentage"
    ],
    "visual": "⚡📊🔧",
-   "explanation": "效率是有用輸出佔總輸入比例。"
+   "explanation": "Efficiency is the proportion of total input that becomes useful output."
   },
   {
    "id": "gs2-l5-15",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "功的計算方法是甚麼？",
+   "question": "How is work calculated?",
    "options": [
-    "力 × 沿力方向移動的距離",
-    "力 ÷ 距離",
-    "質量 × 速度",
-    "功率 × 距離作定義"
+    "Force × distance moved in the direction of the force",
+    "Force ÷ distance",
+    "Mass × speed",
+    "Power × distance as the definition"
    ],
    "visual": "💪📏⚙️",
-   "explanation": "功等於力乘距離。"
+   "explanation": "Work equals force multiplied by distance."
   },
   {
    "id": "gs2-l5-16",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "功率表示甚麼？",
+   "question": "What does power represent?",
    "options": [
-    "做功的速率",
-    "做功的總量",
-    "力的大小",
-    "能量的種類"
+    "The rate of doing work",
+    "The total amount of work done",
+    "The size of a force",
+    "A type of energy"
    ],
    "visual": "⚡⏱️🏃",
-   "explanation": "功率是單位時間做的功。"
+   "explanation": "Power is the work done per unit time."
   },
   {
    "id": "gs2-l5-17",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "物體位置越高，其重力勢能通常怎樣？",
+   "question": "The higher an object's position, what usually happens to its gravitational potential energy?",
    "options": [
-    "越大",
-    "越小",
-    "不變必然",
-    "變成動能必然"
+    "It becomes greater",
+    "It becomes smaller",
+    "It necessarily stays the same",
+    "It necessarily becomes kinetic energy"
    ],
    "visual": "⛰️⚖️⬆️",
-   "explanation": "高度越高，重力勢能越大。"
+   "explanation": "The greater the height, the greater the gravitational potential energy."
   },
   {
    "id": "gs2-l5-18",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "力矩的大小取決於力和甚麼？",
+   "question": "The size of a moment depends on the force and what else?",
    "options": [
-    "力臂距離",
-    "物體顏色",
-    "溫度",
-    "時間"
+    "The distance of the lever arm",
+    "The colour of the object",
+    "Temperature",
+    "Time"
    ],
    "visual": "🔧⚖️📏",
-   "explanation": "力矩等於力乘力臂。"
+   "explanation": "Moment equals force multiplied by the lever arm."
   },
   {
    "id": "gs2-l5-19",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "波速、頻率和波長的關係是甚麼？",
+   "question": "What is the relationship between wave speed, frequency and wavelength?",
    "options": [
-    "波速 = 頻率 × 波長",
-    "波速 = 頻率 ÷ 波長",
-    "波長 = 波速 × 頻率",
-    "頻率 = 波速 × 波長"
+    "Wave speed = frequency × wavelength",
+    "Wave speed = frequency ÷ wavelength",
+    "Wavelength = wave speed × frequency",
+    "Frequency = wave speed × wavelength"
    ],
    "visual": "〰️📐⚡",
-   "explanation": "v = fλ。"
+   "explanation": "v = fλ."
   },
   {
    "id": "gs2-l5-20",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "光纖傳送訊號主要利用光的甚麼現象？",
+   "question": "Which phenomenon of light do optical fibres mainly use to transmit signals?",
    "options": [
-    "全內反射",
-    "折射作唯一",
-    "吸收",
-    "散射"
+    "Total internal reflection",
+    "Refraction as the only phenomenon",
+    "Absorption",
+    "Scattering"
    ],
    "visual": "💡🧵🌐",
-   "explanation": "光在光纖內全內反射。"
+   "explanation": "Light undergoes total internal reflection inside an optical fibre."
   },
   {
    "id": "gs2-l5-21",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "凸透鏡把平行光會聚的一點叫甚麼？",
+   "question": "What is the point called where a convex lens brings parallel light together?",
    "options": [
-    "焦點",
-    "光心",
-    "像點必然",
-    "支點"
+    "The focal point",
+    "The optical centre",
+    "Necessarily the image point",
+    "The fulcrum"
    ],
    "visual": "🔍☀️📍",
-   "explanation": "平行光會聚於焦點。"
+   "explanation": "Parallel light converges at the focal point."
   },
   {
    "id": "gs2-l5-22",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "救護車駛近時音調聽起來較高，是甚麼效應？",
+   "question": "An ambulance siren sounds higher in pitch as it approaches. What effect is this?",
    "options": [
-    "多普勒效應",
-    "光電效應",
-    "溫室效應",
-    "磁效應"
+    "The Doppler effect",
+    "The photoelectric effect",
+    "The greenhouse effect",
+    "The magnetic effect"
    ],
    "visual": "🚑🔊〰️",
-   "explanation": "聲源移動造成多普勒效應。"
+   "explanation": "A moving sound source causes the Doppler effect."
   },
   {
    "id": "gs2-l5-23",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "電功率的計算公式是甚麼？",
+   "question": "What is the formula for electrical power?",
    "options": [
-    "電壓 × 電流",
-    "電壓 ÷ 電流",
-    "電流 ÷ 電壓",
-    "電阻 × 時間"
+    "Voltage × current",
+    "Voltage ÷ current",
+    "Current ÷ voltage",
+    "Resistance × time"
    ],
    "visual": "⚡🔌📊",
-   "explanation": "P = V × I。"
+   "explanation": "P = V × I."
   },
   {
    "id": "gs2-l5-24",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "兩個電阻並聯，總電阻比其中任何一個怎樣？",
+   "question": "How does the total resistance of two resistors in parallel compare with either one of them?",
    "options": [
-    "較小",
-    "較大",
-    "相同必然",
-    "等於兩者之和"
+    "It is smaller",
+    "It is larger",
+    "It is necessarily the same",
+    "It equals the sum of the two"
    ],
    "visual": "⚡🔀📐",
-   "explanation": "並聯總電阻較小。"
+   "explanation": "The total resistance in parallel is smaller."
   },
   {
    "id": "gs2-l5-25",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "發電機主要利用甚麼原理產生電流？",
+   "question": "Which principle do generators mainly use to produce an electric current?",
    "options": [
-    "電磁感應",
-    "光合作用",
-    "化學反應必然",
-    "摩擦生電作主原理"
+    "Electromagnetic induction",
+    "Photosynthesis",
+    "Necessarily a chemical reaction",
+    "Friction-generated electricity as the main principle"
    ],
    "visual": "🧲⚡🏭",
-   "explanation": "磁場變化感應電流。"
+   "explanation": "A changing magnetic field induces a current."
   },
   {
    "id": "gs2-l5-26",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "變壓器只能改變哪種電流的電壓？",
+   "question": "A transformer can only change the voltage of which kind of current?",
    "options": [
-    "交流電",
-    "直流電",
-    "靜電",
-    "電池電流直接"
+    "Alternating current",
+    "Direct current",
+    "Static electricity",
+    "Current directly from a battery"
    ],
    "visual": "⚡🔌🏭",
-   "explanation": "變壓器用於交流電。"
+   "explanation": "Transformers are used with alternating current."
   },
   {
    "id": "gs2-l5-27",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "原子中帶負電的粒子是甚麼？",
+   "question": "Which particle in an atom carries a negative charge?",
    "options": [
-    "電子",
-    "質子",
-    "中子",
-    "原子核"
+    "The electron",
+    "The proton",
+    "The neutron",
+    "The atomic nucleus"
    ],
    "visual": "⚛️➖🔬",
-   "explanation": "電子帶負電。"
+   "explanation": "Electrons carry a negative charge."
   },
   {
    "id": "gs2-l5-28",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "離子化合物主要由甚麼鍵結合？",
+   "question": "Ionic compounds are mainly held together by which kind of bond?",
    "options": [
-    "離子鍵",
-    "共價鍵",
-    "金屬鍵",
-    "氫鍵作主鍵"
+    "Ionic bonds",
+    "Covalent bonds",
+    "Metallic bonds",
+    "Hydrogen bonds as the main bond"
    ],
    "visual": "🧂⚛️🧲",
-   "explanation": "正負離子以離子鍵結合。"
+   "explanation": "Positive and negative ions are held together by ionic bonds."
   },
   {
    "id": "gs2-l5-29",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "共價鍵主要涉及原子之間甚麼？",
+   "question": "What does a covalent bond mainly involve between atoms?",
    "options": [
-    "共用電子",
-    "轉移質子",
-    "共用中子",
-    "交換原子核"
+    "Sharing electrons",
+    "Transferring protons",
+    "Sharing neutrons",
+    "Exchanging atomic nuclei"
    ],
    "visual": "⚛️🤝🧪",
-   "explanation": "共價鍵共用電子對。"
+   "explanation": "Covalent bonds share pairs of electrons."
   },
   {
    "id": "gs2-l5-30",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "元素週期表中，同一族元素通常有甚麼相似之處？",
+   "question": "In the periodic table, what do elements in the same group usually have in common?",
    "options": [
-    "化學性質相似",
-    "原子序相同",
-    "質量完全相同",
-    "顏色相同"
+    "Similar chemical properties",
+    "The same atomic number",
+    "Exactly the same mass",
+    "The same colour"
    ],
    "visual": "🧪📊🔬",
-   "explanation": "同族元素性質相似。"
+   "explanation": "Elements in the same group have similar properties."
   },
   {
    "id": "gs2-l5-31",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "提高溫度通常令化學反應速率怎樣？",
+   "question": "What usually happens to the rate of a chemical reaction when the temperature is raised?",
    "options": [
-    "加快",
-    "減慢必然",
-    "停止",
-    "與粒子能量無關"
+    "It speeds up",
+    "It necessarily slows down",
+    "It stops",
+    "It is unrelated to particle energy"
    ],
    "visual": "🧪🌡️📈",
-   "explanation": "粒子能量增加，碰撞更有效。"
+   "explanation": "Particles gain energy, so collisions become more effective."
   },
   {
    "id": "gs2-l5-32",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "催化劑在化學反應中的作用是甚麼？",
+   "question": "What is the role of a catalyst in a chemical reaction?",
    "options": [
-    "加快反應而本身不被消耗",
-    "被反應完全消耗",
-    "令產物消失",
-    "降低溫度必然"
+    "It speeds up the reaction without being used up",
+    "It is completely used up by the reaction",
+    "It makes the products disappear",
+    "It necessarily lowers the temperature"
    ],
    "visual": "🧪⚡♻️",
-   "explanation": "催化劑加快反應不被消耗。"
+   "explanation": "A catalyst speeds up a reaction without being used up."
   },
   {
    "id": "gs2-l5-33",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "化學反應前後總質量不變，稱為甚麼定律？",
+   "question": "What law states that the total mass stays the same before and after a chemical reaction?",
    "options": [
-    "質量守恆定律",
-    "能量消失定律",
-    "氣體定律",
-    "牛頓第一定律"
+    "The law of conservation of mass",
+    "The law of energy disappearance",
+    "The gas laws",
+    "Newton's first law"
    ],
    "visual": "⚖️🧪🔬",
-   "explanation": "反應前後質量守恆。"
+   "explanation": "Mass is conserved before and after a reaction."
   },
   {
    "id": "gs2-l5-34",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "電解水時，負極產生的氣體是甚麼？",
+   "question": "When water is electrolysed, which gas is produced at the negative electrode?",
    "options": [
-    "氫氣",
-    "氧氣",
-    "二氧化碳",
-    "氯氣"
+    "Hydrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Chlorine"
    ],
    "visual": "💧⚡🫧",
-   "explanation": "電解水負極出氫氣。"
+   "explanation": "Electrolysis of water produces hydrogen at the negative electrode."
   },
   {
    "id": "gs2-l5-35",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "電解水產生的氫氣與氧氣體積比大約是甚麼？",
+   "question": "What is the approximate volume ratio of hydrogen to oxygen produced by electrolysing water?",
    "options": [
     "2:1",
     "1:2",
@@ -20651,147 +20651,147 @@
     "3:1"
    ],
    "visual": "💧🫧📐",
-   "explanation": "氫氧體積比約2:1。"
+   "explanation": "The hydrogen-to-oxygen volume ratio is about 2:1."
   },
   {
    "id": "gs2-l5-36",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "煉鐵高爐中，碳的主要作用之一是甚麼？",
+   "question": "In a blast furnace for extracting iron, what is one main role of carbon?",
    "options": [
-    "還原氧化鐵",
-    "氧化鐵礦",
-    "冷卻鐵水",
-    "製造鋼作唯一"
+    "Reducing iron oxide",
+    "Oxidising iron ore",
+    "Cooling molten iron",
+    "Making steel as its only role"
    ],
    "visual": "🏭🔥🔩",
-   "explanation": "碳還原氧化鐵成鐵。"
+   "explanation": "Carbon reduces iron oxide to iron."
   },
   {
    "id": "gs2-l5-37",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "不鏽鋼加入鉻主要為了甚麼？",
+   "question": "Why is chromium added to stainless steel?",
    "options": [
-    "抗腐蝕",
-    "增加重量",
-    "令鋼變透明",
-    "降低熔點必然"
+    "To resist corrosion",
+    "To increase its weight",
+    "To make steel transparent",
+    "Necessarily to lower its melting point"
    ],
    "visual": "🔩✨🛡️",
-   "explanation": "鉻形成保護層抗腐蝕。"
+   "explanation": "Chromium forms a protective layer that resists corrosion."
   },
   {
    "id": "gs2-l5-38",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "合金是甚麼？",
+   "question": "What is an alloy?",
    "options": [
-    "金屬與其他元素混合而成的材料",
-    "純金屬",
-    "非金屬化合物必然",
-    "塑膠的一種"
+    "A material made by mixing a metal with other elements",
+    "A pure metal",
+    "Necessarily a non-metal compound",
+    "A type of plastic"
    ],
    "visual": "🔩🧪⚙️",
-   "explanation": "合金混合金屬與其他元素。"
+   "explanation": "An alloy mixes a metal with other elements."
   },
   {
    "id": "gs2-l5-39",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "太陽能量主要來自核心的甚麼反應？",
+   "question": "The Sun's energy mainly comes from which reaction in its core?",
    "options": [
-    "核聚變",
-    "核裂變",
-    "燃燒氫氣",
-    "化學反應"
+    "Nuclear fusion",
+    "Nuclear fission",
+    "Burning hydrogen gas",
+    "A chemical reaction"
    ],
    "visual": "☀️⚛️🔥",
-   "explanation": "太陽以核聚變產生能量。"
+   "explanation": "The Sun produces energy by nuclear fusion."
   },
   {
    "id": "gs2-l5-40",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "銀河系屬於哪一類天體系統？",
+   "question": "What type of astronomical system is the Milky Way?",
    "options": [
-    "星系",
-    "恆星",
-    "行星系統",
-    "星雲作唯一"
+    "A galaxy",
+    "A star",
+    "A planetary system",
+    "A nebula as the only type"
    ],
    "visual": "🌌⭐🔭",
-   "explanation": "銀河系是星系。"
+   "explanation": "The Milky Way is a galaxy."
   },
   {
    "id": "gs2-l5-41",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "遙遠星系光譜紅移支持甚麼理論？",
+   "question": "The redshift in the spectra of distant galaxies supports which theory?",
    "options": [
-    "宇宙正在膨脹",
-    "宇宙正在收縮必然",
-    "地球是宇宙中心",
-    "星系靜止不動"
+    "The universe is expanding",
+    "The universe is necessarily contracting",
+    "Earth is the centre of the universe",
+    "Galaxies are stationary"
    ],
    "visual": "🌌🔴🔭",
-   "explanation": "紅移顯示星系遠離，宇宙膨脹。"
+   "explanation": "Redshift shows galaxies moving away and the universe expanding."
   },
   {
    "id": "gs2-l5-42",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "月球總是以同一面朝向地球，稱為甚麼？",
+   "question": "What is it called when the Moon always shows the same face to Earth?",
    "options": [
-    "潮汐鎖定",
-    "日食",
-    "月相",
-    "公轉停止"
+    "Tidal locking",
+    "A solar eclipse",
+    "A phase of the Moon",
+    "Its orbit stopping"
    ],
    "visual": "🌙🌍🔒",
-   "explanation": "月球自轉與公轉同步。"
+   "explanation": "The Moon's rotation is synchronised with its orbit."
   },
   {
    "id": "gs2-l5-43",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "地震發生地下的起點叫甚麼？",
+   "question": "What is the underground starting point of an earthquake called?",
    "options": [
-    "震源",
-    "震中",
-    "斷層作起點",
-    "火山口"
+    "The focus (hypocentre)",
+    "The epicentre",
+    "A fault as the starting point",
+    "A volcanic crater"
    ],
    "visual": "🌍📍〰️",
-   "explanation": "震源在地下，震中在其上方地面。"
+   "explanation": "The focus is underground; the epicentre is on the surface above it."
   },
   {
    "id": "gs2-l5-44",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "海嘯最常由甚麼引發？",
+   "question": "What most commonly triggers a tsunami?",
    "options": [
-    "海底地震",
-    "颱風",
-    "潮汐",
-    "海水蒸發"
+    "An undersea earthquake",
+    "A typhoon",
+    "Tides",
+    "Evaporation of seawater"
    ],
    "visual": "🌊🌍⚠️",
-   "explanation": "海底地震可引發海嘯。"
+   "explanation": "Undersea earthquakes can trigger tsunamis."
   },
   {
    "id": "gs2-l5-45",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "厄爾尼諾現象主要涉及哪個海洋表面水溫異常升高？",
+   "question": "El Niño mainly involves abnormal warming of surface water in which ocean region?",
    "options": [
-    "太平洋赤道一帶",
-    "大西洋北極一帶",
-    "印度洋南部必然",
-    "地中海"
+    "The equatorial Pacific Ocean",
+    "The Arctic region of the Atlantic Ocean",
+    "Necessarily the southern Indian Ocean",
+    "The Mediterranean Sea"
    ],
    "visual": "🌊🌡️🌏",
-   "explanation": "厄爾尼諾是太平洋水溫異常。"
+   "explanation": "El Niño is abnormal warming of Pacific Ocean water."
   },
   {
    "id": "gs2-l5-46",
@@ -20879,115 +20879,115 @@
   },
   {
    "id": "gs2-l5-52",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "mRNA疫苗主要指示人體細胞製造甚麼來刺激免疫？",
+   "question": "What does an mRNA vaccine mainly instruct human cells to make in order to stimulate immunity?",
    "options": [
-    "病原體的特定蛋白質",
-    "完整活病毒",
-    "抗生素",
-    "紅血球"
+    "A specific protein of the pathogen",
+    "A complete live virus",
+    "Antibiotics",
+    "Red blood cells"
    ],
    "visual": "💉🧬🛡️",
-   "explanation": "mRNA令細胞製造抗原蛋白。"
+   "explanation": "mRNA makes cells produce an antigen protein."
   },
   {
    "id": "gs2-l5-53",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "二型糖尿病主要與身體對甚麼反應不足有關？",
+   "question": "Type 2 diabetes is mainly related to the body not responding well enough to what?",
    "options": [
-    "胰島素",
-    "腎上腺素",
-    "甲狀腺素作唯一",
-    "胃酸"
+    "Insulin",
+    "Adrenaline",
+    "Thyroxine as the only cause",
+    "Stomach acid"
    ],
    "visual": "🩸🍬🧬",
-   "explanation": "二型糖尿病涉胰島素抵抗。"
+   "explanation": "Type 2 diabetes involves insulin resistance."
   },
   {
    "id": "gs2-l5-54",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "食物營養標籤上，鈉含量高通常表示甚麼？",
+   "question": "On a food nutrition label, what does a high sodium content usually indicate?",
    "options": [
-    "鹽分較高",
-    "糖分必然高",
-    "蛋白質必然高",
-    "脂肪必然低"
+    "A higher salt content",
+    "Necessarily a high sugar content",
+    "Necessarily a high protein content",
+    "Necessarily a low fat content"
    ],
    "visual": "🧂🏷️🍽️",
-   "explanation": "鈉主要來自鹽。"
+   "explanation": "Sodium mainly comes from salt."
   },
   {
    "id": "gs2-l5-55",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "充足睡眠對學習的主要好處是甚麼？",
+   "question": "What is the main benefit of enough sleep for learning?",
    "options": [
-    "鞏固記憶和恢復精神",
-    "令身高即時增加",
-    "消除所有壓力必然",
-    "代替溫習"
+    "Consolidating memory and restoring alertness",
+    "Making height increase immediately",
+    "Necessarily removing all stress",
+    "Replacing revision"
    ],
    "visual": "😴🧠📚",
-   "explanation": "睡眠助記憶鞏固。"
+   "explanation": "Sleep helps consolidate memory."
   },
   {
    "id": "gs2-l5-56",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "病毒變異可能令疫苗效果改變，主要原因是甚麼？",
+   "question": "Why can virus mutation change how well a vaccine works?",
    "options": [
-    "病毒表面蛋白改變，抗體較難辨認",
-    "病毒變成細菌",
-    "疫苗變成抗生素",
-    "人體停止免疫"
+    "The virus's surface proteins change, making it harder for antibodies to recognise it",
+    "The virus turns into a bacterium",
+    "The vaccine turns into an antibiotic",
+    "The human body stops being immune"
    ],
    "visual": "🦠🧬💉",
-   "explanation": "變異改變抗原。"
+   "explanation": "Mutation changes the antigens."
   },
   {
    "id": "gs2-l5-57",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "心血管疾病風險與哪種血脂過高有關？",
+   "question": "Cardiovascular disease risk is linked to high levels of which blood lipid?",
    "options": [
-    "低密度脂蛋白膽固醇",
-    "高密度脂蛋白作主因",
-    "血小板",
-    "葡萄糖作血脂"
+    "Low-density lipoprotein cholesterol",
+    "High-density lipoprotein as the main cause",
+    "Platelets",
+    "Glucose as a blood lipid"
    ],
    "visual": "❤️🩸📈",
-   "explanation": "LDL過高增加風險。"
+   "explanation": "High LDL increases the risk."
   },
   {
    "id": "gs2-l5-58",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "城市熱島效應是指市區氣溫通常比郊區怎樣？",
+   "question": "The urban heat island effect means temperatures in urban areas are usually how, compared with rural areas?",
    "options": [
-    "較高",
-    "較低",
-    "完全相同",
-    "日夜必然相反"
+    "Higher",
+    "Lower",
+    "Exactly the same",
+    "Necessarily the opposite day and night"
    ],
    "visual": "🏙️🌡️🌳",
-   "explanation": "建築和人類活動令市區較熱。"
+   "explanation": "Buildings and human activity make urban areas warmer."
   },
   {
    "id": "gs2-l5-59",
-   "subject": "常識",
+   "subject": "Science",
    "level": 5,
-   "question": "綠色屋頂有助城市甚麼？",
+   "question": "How do green roofs help a city?",
    "options": [
-    "降溫和吸收雨水",
-    "增加噪音",
-    "製造污染",
-    "阻擋所有陽光"
+    "Cooling it and absorbing rainwater",
+    "Increasing noise",
+    "Producing pollution",
+    "Blocking all sunlight"
    ],
    "visual": "🌿🏢🌧️",
-   "explanation": "綠化屋頂降溫吸水。"
+   "explanation": "Green roofs cool buildings and absorb water."
   },
   {
    "id": "gs2-l5-60",
