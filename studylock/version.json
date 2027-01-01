@@ -1,20 +1,20 @@
 {
   "private": {
-    "versionCode": 26,
-    "versionName": "3.10",
+    "versionCode": 27,
+    "versionName": "3.11",
     "apkUrl": "https://drive.usercontent.google.com/download?id=18wPsR2MJVnwYg9sPENRcpul9UvbET1RL&export=download&confirm=t",
-    "notes": "錯題重學3步每步1秒；難度衰減：30分鐘冇玩降1級。"
+    "notes": "家長設定步驟/權限/診斷全部收埋入PIN之後；離開app即重新鎖定。"
   },
   "public": {
-    "versionCode": 10,
-    "versionName": "1.9",
+    "versionCode": 11,
+    "versionName": "2.0",
     "apkUrl": "https://drive.usercontent.google.com/download?id=1dEKjMJCU1q5NN6YlxIPrbbbZhe8ne_uu&export=download&confirm=t",
-    "notes": "錯題重學3步每步1秒；難度衰減：30分鐘冇玩降1級。"
+    "notes": "家長設定步驟/權限/診斷全部收埋入PIN之後；離開app即重新鎖定。"
   },
   "cloud": {
-    "versionCode": 10,
-    "versionName": "1.9-cloud",
+    "versionCode": 11,
+    "versionName": "2.0-cloud",
     "apkUrl": "https://drive.usercontent.google.com/download?id=1DhaLGEdfNJriDZCTpqaOEs3PRTmmkZJM&export=download&confirm=t",
-    "notes": "錯題重學3步每步1秒；難度衰減：30分鐘冇玩降1級。"
+    "notes": "家長設定步驟/權限/診斷全部收埋入PIN之後；離開app即重新鎖定。"
   }
 }
