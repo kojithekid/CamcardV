@@ -1,20 +1,20 @@
 {
   "private": {
-    "versionCode": 28,
-    "versionName": "3.12",
+    "versionCode": 29,
+    "versionName": "3.13",
     "apkUrl": "https://drive.usercontent.google.com/download?id=18wPsR2MJVnwYg9sPENRcpul9UvbET1RL&export=download&confirm=t",
-    "notes": "五項優化：錯題隔日重溫、每日上限+就寢全鎖、家長遠端設定、弱科加權、連續3日獎勵。"
+    "notes": "修正難度衰減：冇玩30分鐘降1級會永久生效，唔會一玩就彈返上去。"
   },
   "public": {
-    "versionCode": 12,
-    "versionName": "2.1",
+    "versionCode": 13,
+    "versionName": "2.2",
     "apkUrl": "https://drive.usercontent.google.com/download?id=1dEKjMJCU1q5NN6YlxIPrbbbZhe8ne_uu&export=download&confirm=t",
-    "notes": "五項優化：錯題隔日重溫、每日上限+就寢全鎖、家長遠端設定、弱科加權、連續3日獎勵。"
+    "notes": "修正難度衰減：冇玩30分鐘降1級會永久生效，唔會一玩就彈返上去。"
   },
   "cloud": {
-    "versionCode": 12,
-    "versionName": "2.1-cloud",
+    "versionCode": 13,
+    "versionName": "2.2-cloud",
     "apkUrl": "https://drive.usercontent.google.com/download?id=1DhaLGEdfNJriDZCTpqaOEs3PRTmmkZJM&export=download&confirm=t",
-    "notes": "五項優化：錯題隔日重溫、每日上限+就寢全鎖、家長遠端設定、弱科加權、連續3日獎勵。"
+    "notes": "修正難度衰減：冇玩30分鐘降1級會永久生效，唔會一玩就彈返上去。"
   }
 }
