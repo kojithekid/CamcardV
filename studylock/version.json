@@ -1,20 +1,20 @@
 {
   "private": {
-    "versionCode": 30,
-    "versionName": "3.14",
+    "versionCode": 31,
+    "versionName": "3.15",
     "apkUrl": "https://drive.usercontent.google.com/download?id=18wPsR2MJVnwYg9sPENRcpul9UvbET1RL&export=download&confirm=t",
-    "notes": "家長遠端設定自動同步：開app、入家長設定、出題前、背景每5分鐘自動拉，唔使手動。"
+    "notes": "家長遠端設定自動同步（開app/入設定/出題前/背景每5分鐘）+答題草稿紙。"
   },
   "public": {
-    "versionCode": 14,
-    "versionName": "2.3",
+    "versionCode": 15,
+    "versionName": "2.4",
     "apkUrl": "https://drive.usercontent.google.com/download?id=1dEKjMJCU1q5NN6YlxIPrbbbZhe8ne_uu&export=download&confirm=t",
-    "notes": "家長遠端設定自動同步（雲端版）；基本版冇雲端唔適用。"
+    "notes": "答題草稿紙。基本版冇雲端，遠端設定唔適用。"
   },
   "cloud": {
-    "versionCode": 14,
-    "versionName": "2.3-cloud",
+    "versionCode": 15,
+    "versionName": "2.4-cloud",
     "apkUrl": "https://drive.usercontent.google.com/download?id=1DhaLGEdfNJriDZCTpqaOEs3PRTmmkZJM&export=download&confirm=t",
-    "notes": "家長遠端設定自動同步：開app、入家長設定、出題前、背景每5分鐘自動拉，唔使手動。"
+    "notes": "家長遠端設定自動同步（開app/入設定/出題前/背景每5分鐘）+答題草稿紙。"
   }
 }
