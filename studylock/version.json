@@ -1,20 +1,20 @@
 {
   "private": {
-    "versionCode": 29,
-    "versionName": "3.13",
+    "versionCode": 30,
+    "versionName": "3.14",
     "apkUrl": "https://drive.usercontent.google.com/download?id=18wPsR2MJVnwYg9sPENRcpul9UvbET1RL&export=download&confirm=t",
-    "notes": "修正難度衰減：冇玩30分鐘降1級會永久生效，唔會一玩就彈返上去。"
+    "notes": "家長遠端設定自動同步：開app、入家長設定、出題前、背景每5分鐘自動拉，唔使手動。"
   },
   "public": {
-    "versionCode": 13,
-    "versionName": "2.2",
+    "versionCode": 14,
+    "versionName": "2.3",
     "apkUrl": "https://drive.usercontent.google.com/download?id=1dEKjMJCU1q5NN6YlxIPrbbbZhe8ne_uu&export=download&confirm=t",
-    "notes": "修正難度衰減：冇玩30分鐘降1級會永久生效，唔會一玩就彈返上去。"
+    "notes": "家長遠端設定自動同步（雲端版）；基本版冇雲端唔適用。"
   },
   "cloud": {
-    "versionCode": 13,
-    "versionName": "2.2-cloud",
+    "versionCode": 14,
+    "versionName": "2.3-cloud",
     "apkUrl": "https://drive.usercontent.google.com/download?id=1DhaLGEdfNJriDZCTpqaOEs3PRTmmkZJM&export=download&confirm=t",
-    "notes": "修正難度衰減：冇玩30分鐘降1級會永久生效，唔會一玩就彈返上去。"
+    "notes": "家長遠端設定自動同步：開app、入家長設定、出題前、背景每5分鐘自動拉，唔使手動。"
   }
 }
