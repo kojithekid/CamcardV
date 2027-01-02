@@ -1,20 +1,20 @@
 {
   "private": {
-    "versionCode": 27,
-    "versionName": "3.11",
+    "versionCode": 28,
+    "versionName": "3.12",
     "apkUrl": "https://drive.usercontent.google.com/download?id=18wPsR2MJVnwYg9sPENRcpul9UvbET1RL&export=download&confirm=t",
-    "notes": "家長設定步驟/權限/診斷全部收埋入PIN之後；離開app即重新鎖定。"
+    "notes": "五項優化：錯題隔日重溫、每日上限+就寢全鎖、家長遠端設定、弱科加權、連續3日獎勵。"
   },
   "public": {
-    "versionCode": 11,
-    "versionName": "2.0",
+    "versionCode": 12,
+    "versionName": "2.1",
     "apkUrl": "https://drive.usercontent.google.com/download?id=1dEKjMJCU1q5NN6YlxIPrbbbZhe8ne_uu&export=download&confirm=t",
-    "notes": "家長設定步驟/權限/診斷全部收埋入PIN之後；離開app即重新鎖定。"
+    "notes": "五項優化：錯題隔日重溫、每日上限+就寢全鎖、家長遠端設定、弱科加權、連續3日獎勵。"
   },
   "cloud": {
-    "versionCode": 11,
-    "versionName": "2.0-cloud",
+    "versionCode": 12,
+    "versionName": "2.1-cloud",
     "apkUrl": "https://drive.usercontent.google.com/download?id=1DhaLGEdfNJriDZCTpqaOEs3PRTmmkZJM&export=download&confirm=t",
-    "notes": "家長設定步驟/權限/診斷全部收埋入PIN之後；離開app即重新鎖定。"
+    "notes": "五項優化：錯題隔日重溫、每日上限+就寢全鎖、家長遠端設定、弱科加權、連續3日獎勵。"
   }
 }
